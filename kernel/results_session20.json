@@ -1,0 +1,136 @@
+{
+ "torch": "2.10.0+cpu",
+ "device": "Ascend910_9382",
+ "15120x5376": {
+  "rows": 15120,
+  "hidden": 5376,
+  "variants": {
+   "upstream": {
+    "ms_min": 1.2447341810911894,
+    "ms_median": 1.2455658055841923,
+    "ms_max": 1.2549113482236862,
+    "equal_first": [
+     true,
+     true
+    ],
+    "vs_eager_count_and_max": [
+     [
+      0,
+      0.0
+     ],
+     [
+      535,
+      0.03125
+     ]
+    ]
+   },
+   "pr": {
+    "ms_min": 0.7676215935498476,
+    "ms_median": 0.767791997641325,
+    "ms_max": 0.7681292202323675,
+    "equal_first": [
+     true,
+     true
+    ],
+    "vs_eager_count_and_max": [
+     [
+      0,
+      0.0
+     ],
+     [
+      535,
+      0.03125
+     ]
+    ]
+   }
+  }
+ },
+ "6144x5376": {
+  "rows": 6144,
+  "hidden": 5376,
+  "variants": {
+   "upstream": {
+    "ms_min": 0.49741010181605816,
+    "ms_median": 0.49765509553253645,
+    "ms_max": 0.4978528991341591,
+    "equal_first": [
+     true,
+     true
+    ],
+    "vs_eager_count_and_max": [
+     [
+      0,
+      0.0
+     ],
+     [
+      218,
+      0.03125
+     ]
+    ]
+   },
+   "pr": {
+    "ms_min": 0.3130688611418009,
+    "ms_median": 0.313271451741457,
+    "ms_max": 0.313477274030447,
+    "equal_first": [
+     true,
+     true
+    ],
+    "vs_eager_count_and_max": [
+     [
+      0,
+      0.0
+     ],
+     [
+      218,
+      0.03125
+     ]
+    ]
+   }
+  }
+ },
+ "24576x5376": {
+  "rows": 24576,
+  "hidden": 5376,
+  "variants": {
+   "upstream": {
+    "ms_min": 2.015570281073451,
+    "ms_median": 2.017021346837282,
+    "ms_max": 2.017271965742111,
+    "equal_first": [
+     true,
+     true
+    ],
+    "vs_eager_count_and_max": [
+     [
+      0,
+      0.0
+     ],
+     [
+      877,
+      0.0625
+     ]
+    ]
+   },
+   "pr": {
+    "ms_min": 1.239690175279975,
+    "ms_median": 1.240132600069046,
+    "ms_max": 1.240617223083973,
+    "equal_first": [
+     true,
+     true
+    ],
+    "vs_eager_count_and_max": [
+     [
+      0,
+      0.0
+     ],
+     [
+      877,
+      0.0625
+     ]
+    ]
+   }
+  }
+ }
+}

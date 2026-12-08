@@ -6,3 +6,11 @@ SIGTERM sent to 0 process(es); still alive after wait: []
 SIGTERM sent to 0 process(es); still alive after wait: []
 [sup] attempt 1 launched 23:17:34
 [sup] READY attempt 1 23:33:47
+[sup] start 00:45:13 pid=485902 script=pr_mod_gated_e2e/start_xy4_prmod_gated.sh tree=before max=10
+SIGTERM sent to 0 process(es); still alive after wait: []
+[sup] attempt 1 launched 00:45:13
+[sup] READY attempt 1 00:58:44
+[sup] start 01:07:18 pid=489187 script=pr_mod_gated_e2e/start_xy4_prmod_gated.sh tree=after max=10
+SIGTERM sent to 0 process(es); still alive after wait: []
+[sup] attempt 1 launched 01:07:19
+[sup] READY attempt 1 01:20:38

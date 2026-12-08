@@ -1,4 +1,4 @@
-[W1208 22:52:33.358012403 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+[W1209 00:42:24.059262217 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
 ============================= test session starts ==============================
 platform linux -- Python 3.12.13, pytest-9.1.0, pluggy-1.7.0 -- /home/linchaoying6/omni-npu/venv/bin/python
 cachedir: .pytest_cache
@@ -6,10 +6,10 @@ rootdir: /home/linchaoying6/omni-npu/pr_mod/pytest_tree_gated
 configfile: pyproject.toml
 plugins: anyio-4.16.0, platformdirs-4.14.8, asyncio-1.4.0, cov-6.3.0, mock-3.14.0, shard-0.1.2, xdist-3.8.0
 asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
-collecting ... collected 14 items
-Running 14 items in this shard: tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[1], tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[777], tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[3000], tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_matches_the_whole_row_kernel_for_the_tiled_hidden_size, tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_matches_the_whole_row_kernel_across_row_chunks, tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_dispatches_the_tiled_kernel_only_for_three_tiles[5376-1-0], tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_dispatches_the_tiled_kernel_only_for_three_tiles[3584-0-1], tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_dispatches_the_tiled_kernel_only_for_three_tiles[1536-0-1], tests/diffusion/layers/test_indexed_modulation_npu.py::test_other_hidden_sizes_match_the_whole_row_kernel, tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_selects_only_the_measured_parts, tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_reads_the_part_once, tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_resolves_a_part_that_becomes_readable, tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_keeps_the_whole_row_kernel_on_an_unmeasured_part, tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_keeps_the_whole_row_kernel_for_float16
+collecting ... collected 15 items
+Running 15 items in this shard: tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[1], tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[777], tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[3000], tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_matches_the_whole_row_kernel_for_the_tiled_hidden_size, tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_matches_the_whole_row_kernel_across_row_chunks, tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_dispatches_the_tiled_kernel_only_for_three_tiles[5376-1-0], tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_dispatches_the_tiled_kernel_only_for_three_tiles[3584-0-1], tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_dispatches_the_tiled_kernel_only_for_three_tiles[1536-0-1], tests/diffusion/layers/test_indexed_modulation_npu.py::test_other_hidden_sizes_match_the_whole_row_kernel, tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_selects_only_the_measured_part, tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_reads_the_part_once, tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_resolves_a_part_that_becomes_readable, tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_keeps_the_whole_row_kernel_on_an_unmeasured_part, tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_keeps_the_whole_row_kernel_for_other_dtypes[dtype0], tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_keeps_the_whole_row_kernel_for_other_dtypes[dtype1]
 
-tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[1] [W1208 22:55:09.788910523 NPUCachingAllocator.cpp:202] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[1] [W1209 00:44:57.339133447 NPUCachingAllocator.cpp:202] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
 --- Running test: test_tiled_kernel_matches_the_whole_row_kernel[1]
 PASSED
 tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[777] --- Running test: test_tiled_kernel_matches_the_whole_row_kernel[777]
@@ -28,7 +28,7 @@ tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_dispatches_the_ti
 PASSED
 tests/diffusion/layers/test_indexed_modulation_npu.py::test_other_hidden_sizes_match_the_whole_row_kernel --- Running test: test_other_hidden_sizes_match_the_whole_row_kernel
 PASSED
-tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_selects_only_the_measured_parts --- Running test: test_soc_gate_selects_only_the_measured_parts
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_selects_only_the_measured_part --- Running test: test_soc_gate_selects_only_the_measured_part
 PASSED
 tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_reads_the_part_once --- Running test: test_soc_gate_reads_the_part_once
 PASSED
@@ -36,7 +36,9 @@ tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_resolves_a_
 PASSED
 tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_keeps_the_whole_row_kernel_on_an_unmeasured_part --- Running test: test_op_keeps_the_whole_row_kernel_on_an_unmeasured_part
 PASSED
-tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_keeps_the_whole_row_kernel_for_float16 --- Running test: test_op_keeps_the_whole_row_kernel_for_float16
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_keeps_the_whole_row_kernel_for_other_dtypes[dtype0] --- Running test: test_op_keeps_the_whole_row_kernel_for_other_dtypes[dtype0]
+PASSED
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_keeps_the_whole_row_kernel_for_other_dtypes[dtype1] --- Running test: test_op_keeps_the_whole_row_kernel_for_other_dtypes[dtype1]
 PASSED
 
 =============================== warnings summary ===============================
@@ -68,5 +70,5 @@ PASSED
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
 --- Running Summary
-======================= 14 passed, 21 warnings in 42.71s =======================
+======================= 15 passed, 21 warnings in 41.55s =======================
 pytest exit 0

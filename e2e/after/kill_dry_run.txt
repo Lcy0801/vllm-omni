@@ -1,14 +1,14 @@
-   479863 ppid=1       /home/linchaoying6/omni-npu/venv/bin/python /home/linchaoying6/omni-npu/venv/bin/vllm serve /home/ea
-   480359 ppid=479863  vLLM-Omni::DiffusionWorker_TP3
-   480358 ppid=479863  vLLM-Omni::DiffusionWorker_TP2
-   480357 ppid=479863  vLLM-Omni::DiffusionWorker_TP1
-   480356 ppid=479863  vLLM-Omni::DiffusionWorker_TP0
-   480353 ppid=479863  /home/linchaoying6/omni-npu/venv/bin/python -B -c from multiprocessing.resource_tracker import main;
+   489191 ppid=1       /home/linchaoying6/omni-npu/venv/bin/python /home/linchaoying6/omni-npu/venv/bin/vllm serve /home/ea
+   489706 ppid=489191  vLLM-Omni::DiffusionWorker_TP3
+   489705 ppid=489191  vLLM-Omni::DiffusionWorker_TP2
+   489704 ppid=489191  vLLM-Omni::DiffusionWorker_TP1
+   489703 ppid=489191  vLLM-Omni::DiffusionWorker_TP0
+   489700 ppid=489191  /home/linchaoying6/omni-npu/venv/bin/python -B -c from multiprocessing.resource_tracker import main;
 dry-run: 6 process(es) selected, nothing signalled
-   479863 ppid=1       /home/linchaoying6/omni-npu/venv/bin/python /home/linchaoying6/omni-npu/venv/bin/vllm serve /home/ea
-   480359 ppid=479863  vLLM-Omni::DiffusionWorker_TP3
-   480358 ppid=479863  vLLM-Omni::DiffusionWorker_TP2
-   480357 ppid=479863  vLLM-Omni::DiffusionWorker_TP1
-   480356 ppid=479863  vLLM-Omni::DiffusionWorker_TP0
-   480353 ppid=479863  /home/linchaoying6/omni-npu/venv/bin/python -B -c from multiprocessing.resource_tracker import main;
+   489191 ppid=1       /home/linchaoying6/omni-npu/venv/bin/python /home/linchaoying6/omni-npu/venv/bin/vllm serve /home/ea
+   489706 ppid=489191  vLLM-Omni::DiffusionWorker_TP3
+   489705 ppid=489191  vLLM-Omni::DiffusionWorker_TP2
+   489704 ppid=489191  vLLM-Omni::DiffusionWorker_TP1
+   489703 ppid=489191  vLLM-Omni::DiffusionWorker_TP0
+   489700 ppid=489191  /home/linchaoying6/omni-npu/venv/bin/python -B -c from multiprocessing.resource_tracker import main;
 SIGTERM sent to 6 process(es); still alive after wait: []

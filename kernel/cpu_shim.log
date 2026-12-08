@@ -1,8 +1,6 @@
-# CPU Triton shim of the tiled kernel against the whole-row kernel
-# tiled kernel file md5: 6a750eb2154ba461d44702d921bdaa47
-# whole-row reference md5: 46bbded5daecbd1568282eb5dbbd9519
-# date (UTC): 2026-12-08T14:39:30Z
-# command: /opt/anaconda3/bin/python test_segmented_cpu.py
+# whole-row reference: /tmp/dit_pr_ab/base_indexed_modulation.py md5 46bbded5daecbd1568282eb5dbbd9519
+# tiled kernel file: /private/tmp/dit_pr_ab/cpu_check4/npu_modulation_segmented/indexed_modulation_exact_live.py md5 4ef6fdeba5ff77f394171b000ecd34d3
+# started (UTC): 2026-12-08T16:31:04+00:00
 PASS test_segments_of: 9 hidden sizes
 PASS test_reduction_identity: 7 hidden sizes, 64 rows each, 0 ulp
 PASS test_shim_runs_upstream_like_reference: 6 rows x 5376, both outputs bitwise equal
