@@ -1,0 +1,8 @@
+[sup] start 22:55:26 pid=476731 script=pr_mod_gated_e2e/start_xy4_prmod_gated.sh tree=before max=10
+SIGTERM sent to 0 process(es); still alive after wait: []
+[sup] attempt 1 launched 22:55:26
+[sup] READY attempt 1 23:08:57
+[sup] start 23:17:34 pid=479859 script=pr_mod_gated_e2e/start_xy4_prmod_gated.sh tree=after max=10
+SIGTERM sent to 0 process(es); still alive after wait: []
+[sup] attempt 1 launched 23:17:34
+[sup] READY attempt 1 23:33:47

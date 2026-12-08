@@ -1,0 +1,9 @@
+=== tree diff before/after ===
+Files pr_mod_gated_e2e/before/vllm_omni/diffusion/layers/indexed_modulation.py and pr_mod_gated_e2e/after/vllm_omni/diffusion/layers/indexed_modulation.py differ
+=== deployed md5 ===
+46bbded5daecbd1568282eb5dbbd9519  pr_mod_gated_e2e/before/vllm_omni/diffusion/layers/indexed_modulation.py
+6a750eb2154ba461d44702d921bdaa47  pr_mod_gated_e2e/after/vllm_omni/diffusion/layers/indexed_modulation.py
+6a750eb2154ba461d44702d921bdaa47  pr_mod/pytest_tree_gated/vllm_omni/diffusion/layers/indexed_modulation.py
+767c132e03eff3b32a2fa2ee662e556d  pr_mod/pytest_tree_gated/tests/diffusion/layers/test_indexed_modulation_npu.py
+6a750eb2154ba461d44702d921bdaa47  pr_kernel_ab/pr_final/indexed_modulation.py
+46bbded5daecbd1568282eb5dbbd9519  pr_kernel_ab/upstream/indexed_modulation.py

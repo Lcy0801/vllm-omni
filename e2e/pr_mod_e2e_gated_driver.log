@@ -1,0 +1,12 @@
+[pr_mod_e2e_gated 2026-12-08 22:55:26] == before: starting the server
+[pr_mod_e2e_gated 2026-12-08 23:08:58] before service READY: [sup] attempt 1 launched 22:55:26 [sup] READY attempt 1 23:08:57 
+[pr_mod_e2e_gated 2026-12-08 23:09:44] before_warmup: SUMMARY total=3 ok=3 mean=14.81s median=15.18s p90=15.18s min=12.12s max=17.14s
+[pr_mod_e2e_gated 2026-12-08 23:17:11] before: SUMMARY total=28 ok=28 mean=15.89s median=15.55s p90=18.66s min=12.52s max=21.97s
+[pr_mod_e2e_gated 2026-12-08 23:17:33] before done
+[pr_mod_e2e_gated 2026-12-08 23:17:34] == after: starting the server
+[pr_mod_e2e_gated 2026-12-08 23:33:48] after service READY: [sup] attempt 1 launched 23:17:34 [sup] READY attempt 1 23:33:47 
+[pr_mod_e2e_gated 2026-12-08 23:34:32] after_warmup: SUMMARY total=3 ok=3 mean=14.56s median=15.03s p90=15.03s min=11.87s max=16.80s
+[pr_mod_e2e_gated 2026-12-08 23:41:49] after: SUMMARY total=28 ok=28 mean=15.52s median=15.18s p90=18.34s min=12.45s max=21.41s
+[pr_mod_e2e_gated 2026-12-08 23:42:12] after done
+[pr_mod_e2e_gated 2026-12-08 23:42:12] DONE
+e2e driver exit 0

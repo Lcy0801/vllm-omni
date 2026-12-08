@@ -1,0 +1,403 @@
+/usr/local/python3.11.15/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/usr/local/python3.11.15/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/usr/local/python3.11.15/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/usr/local/python3.11.15/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/linchaoying6/omni-npu/env.sh: line 79: hostname: command not found
+[env.sh] host= ASCEND_HOME_PATH=/home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0
+[env.sh] python=/home/linchaoying6/omni-npu/venv/bin/python
+[W1208 15:27:31.720421458 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+2026-12-08 15:29:51,691 - 421576 - ServiceProfiler - INFO - VLLM_USE_V1 not set, auto-detected via vLLM 0.34.0+empty: default 1
+The kv-cache-dtype 'fp8' already exists and will be overwritten by handler <class 'vllm_ascend.core.kv_cache_dtype_handlers.Fp8AscendHandler'>.
+[0;36m(MainProcess pid=421576)[0;0m [32mINFO[0m [90m12-08 15:29:52[0m [90m[serve.py:387][0m Detected diffusion model: /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
+[0;36m(MainProcess pid=421576)[0;0m [32mINFO[0m [90m12-08 15:29:52[0m [90m[logo.py:52][0m        [97m█     █     █▄   ▄█[0m    [34m   ▄▀▀[38;5;208m▀▀▄ [0m[97m█▄   ▄█ █▄    █ ▀█▀ [0m
+[0;36m(MainProcess pid=421576)[0;0m [32mINFO[0m [90m12-08 15:29:52[0m [90m[logo.py:52][0m  [38;5;208m▄▄[0m [34m▄█[0m [97m█     █     █ ▀▄▀ █[0m[97m  ▄▄▄ [0m[34m █    [38;5;208m█ [0m[97m█ ▀▄▀ █ █ ▀▄  █  █  [0m
+[0;36m(MainProcess pid=421576)[0;0m [32mINFO[0m [90m12-08 15:29:52[0m [90m[logo.py:52][0m   [38;5;208m█[0m[34m▄█▀[0m [97m█     █     █     █[0m[97m      [0m[34m █    [38;5;208m█ [0m[97m█     █ █   ▀▄█  █  [0m
+[0;36m(MainProcess pid=421576)[0;0m [32mINFO[0m [90m12-08 15:29:52[0m [90m[logo.py:52][0m    [34m▀▀[0m  [97m▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀[0m      [35m  ▀▀▀▀  [0m[97m▀     ▀ ▀     ▀ ▀▀▀ [0m
+[0;36m(MainProcess pid=421576)[0;0m [32mINFO[0m [90m12-08 15:29:52[0m [90m[logo.py:52][0m 
+[0;36m(APIServer pid=421576)[0;0m [32mINFO[0m [90m12-08 15:29:52[0m [90m[startup.py:38][0m vLLM server version 0.34.0, serving model /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
+[0;36m(APIServer pid=421576)[0;0m [32mINFO[0m [90m12-08 15:29:52[0m [90m[startup.py:96][0m non-default args: {'model_tag': '/home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image', 'host': '127.0.0.1', 'port': 18089, 'model': '/home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image', 'served_model_name': ['MiniMaxAI/MiniMax-H3-Image'], 'tensor_parallel_size': 4}
+[0;36m(APIServer pid=421576)[0;0m [32mINFO[0m [90m12-08 15:29:52[0m [90m[omni_base.py:220][0m [AsyncOmni] Initializing with model /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
+[0;36m(APIServer pid=421576)[0;0m [32mINFO[0m [90m12-08 15:29:52[0m [90m[omni_engine_base.py:207][0m [OmniEngine] Initializing with model /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
+[0;36m(APIServer pid=421576)[0;0m [32mINFO[0m [90m12-08 15:29:52[0m [90m[config_factory.py:711][0m Resolved generic diffusion final_output_type='image' for model_class_name='MiniMaxH3ImagePipeline'.
+[0;36m(APIServer pid=421576)[0;0m [32mINFO[0m [90m12-08 15:29:52[0m [90m[omni_engine_base.py:388][0m [OmniEngine] Launching Orchestrator thread with 1 stages
+[0;36m(APIServer pid=421576)[0;0m [33mWARNING[0m [90m12-08 15:29:53[0m [90m[ring_globals.py:92][0m FlashInfer ring kernels are unavailable. Reason: No module named 'flashinfer'
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m Error in loading model architecture 'MiniMaxH3ImagePipeline'
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m Traceback (most recent call last):
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m   File "/home/linchaoying6/omni-npu/src/vllm/vllm/model_executor/models/registry.py", line 1207, in _try_load_model_cls
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m     return model.load_model_cls()
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m            ^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m   File "/home/linchaoying6/omni-npu/src/vllm/vllm/model_executor/models/registry.py", line 1194, in load_model_cls
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m     mod = importlib.import_module(self.module_name)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m   File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m     return _bootstrap._gcd_import(name[level:], package, level)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m   File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 110, in exec_module
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m     self._exec_module(module)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m   File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 131, in exec_module
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m     hook(module)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m   File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 63, in _hook_pipeline
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m     original_start = cls._start_text_inputs
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m                      ^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[registry.py:1209][0m AttributeError: type object 'MiniMaxH3ImagePipeline' has no attribute '_start_text_inputs'
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m [StageRuntime] Stage initialization failed; shutting down 0 initialized client(s)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m Traceback (most recent call last):
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 345, in initialize
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     initialized_clients = self._initialize_stage_replicas(stage_plans, self._stage_init_timeout)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1185, in _initialize_stage_replicas
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     raise primary_exc
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1139, in _init_group
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     client = self._initialize_replica(
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m              ^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1375, in _initialize_replica
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     return self._initialize_local_diffusion_replica(plan, stage_init_timeout)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1496, in _initialize_local_diffusion_replica
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     client, resources = launch_diffusion_stage_replica(
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_engine_startup.py", line 1725, in launch_diffusion_stage_replica
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     client = initialize_diffusion_stage(
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_init_utils.py", line 2219, in initialize_diffusion_stage
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     return create_diffusion_client(model, od_config, metadata, stage_init_timeout, use_inline)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/stage_diffusion_client.py", line 59, in create_diffusion_client
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     return InlineStageDiffusionClient(model, od_config, metadata)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/inline_stage_diffusion_client.py", line 71, in __init__
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     self._engine = DiffusionEngine.make_engine(self.od_config)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/diffusion_engine.py", line 1567, in make_engine
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     engine = engine_class(config, scheduler=scheduler)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/diffusion_engine.py", line 318, in __init__
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     self._init_process_hooks(od_config)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/diffusion_engine.py", line 366, in _init_process_hooks
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     self.post_process_func = get_diffusion_post_process_func(od_config)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/registry.py", line 1057, in get_diffusion_post_process_func
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     return _load_process_func(od_config, func_name)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/registry.py", line 1044, in _load_process_func
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     module = importlib.import_module(module_name)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     return _bootstrap._gcd_import(name[level:], package, level)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 110, in exec_module
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     self._exec_module(module)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 131, in exec_module
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     hook(module)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m   File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 63, in _hook_pipeline
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m     original_start = cls._start_text_inputs
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m                      ^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[stage_runtime.py:358][0m AttributeError: type object 'MiniMaxH3ImagePipeline' has no attribute '_start_text_inputs'
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m [OmniEngine] Orchestrator thread crashed
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m Traceback (most recent call last):
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/omni_engine_base.py", line 572, in _bootstrap_orchestrator
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     loop.run_until_complete(_run_orchestrator())
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     return future.result()
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m            ^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/omni_engine_base.py", line 537, in _run_orchestrator
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     self._initialize_stages(stage_init_timeout)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/omni_engine_base.py", line 482, in _initialize_stages
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     self._runtime.initialize()
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 364, in initialize
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     raise exc
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 345, in initialize
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     initialized_clients = self._initialize_stage_replicas(stage_plans, self._stage_init_timeout)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1185, in _initialize_stage_replicas
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     raise primary_exc
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1139, in _init_group
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     client = self._initialize_replica(
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m              ^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1375, in _initialize_replica
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     return self._initialize_local_diffusion_replica(plan, stage_init_timeout)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1496, in _initialize_local_diffusion_replica
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     client, resources = launch_diffusion_stage_replica(
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_engine_startup.py", line 1725, in launch_diffusion_stage_replica
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     client = initialize_diffusion_stage(
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_init_utils.py", line 2219, in initialize_diffusion_stage
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     return create_diffusion_client(model, od_config, metadata, stage_init_timeout, use_inline)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/stage_diffusion_client.py", line 59, in create_diffusion_client
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     return InlineStageDiffusionClient(model, od_config, metadata)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/inline_stage_diffusion_client.py", line 71, in __init__
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     self._engine = DiffusionEngine.make_engine(self.od_config)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/diffusion_engine.py", line 1567, in make_engine
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     engine = engine_class(config, scheduler=scheduler)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/diffusion_engine.py", line 318, in __init__
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     self._init_process_hooks(od_config)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/diffusion_engine.py", line 366, in _init_process_hooks
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     self.post_process_func = get_diffusion_post_process_func(od_config)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/registry.py", line 1057, in get_diffusion_post_process_func
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     return _load_process_func(od_config, func_name)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/registry.py", line 1044, in _load_process_func
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     module = importlib.import_module(module_name)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     return _bootstrap._gcd_import(name[level:], package, level)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 110, in exec_module
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     self._exec_module(module)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 131, in exec_module
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     hook(module)
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m   File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 63, in _hook_pipeline
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m     original_start = cls._start_text_inputs
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m                      ^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=421576)[0;0m [31mERROR[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:578][0m AttributeError: type object 'MiniMaxH3ImagePipeline' has no attribute '_start_text_inputs'
+Exception in thread orchestrator:
+[0;36m(APIServer pid=421576)[0;0m [32mINFO[0m [90m12-08 15:30:29[0m [90m[omni_engine_base.py:1010][0m [OmniEngine] Shutting down Orchestrator
+Traceback (most recent call last):
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/omni_engine_base.py", line 572, in _bootstrap_orchestrator
+    loop.run_until_complete(_run_orchestrator())
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/omni_engine_base.py", line 537, in _run_orchestrator
+    self._initialize_stages(stage_init_timeout)
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/omni_engine_base.py", line 482, in _initialize_stages
+    self._runtime.initialize()
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 364, in initialize
+    raise exc
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 345, in initialize
+    initialized_clients = self._initialize_stage_replicas(stage_plans, self._stage_init_timeout)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1185, in _initialize_stage_replicas
+    raise primary_exc
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1139, in _init_group
+    client = self._initialize_replica(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1375, in _initialize_replica
+    return self._initialize_local_diffusion_replica(plan, stage_init_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1496, in _initialize_local_diffusion_replica
+    client, resources = launch_diffusion_stage_replica(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_engine_startup.py", line 1725, in launch_diffusion_stage_replica
+    client = initialize_diffusion_stage(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_init_utils.py", line 2219, in initialize_diffusion_stage
+    return create_diffusion_client(model, od_config, metadata, stage_init_timeout, use_inline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/stage_diffusion_client.py", line 59, in create_diffusion_client
+    return InlineStageDiffusionClient(model, od_config, metadata)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/inline_stage_diffusion_client.py", line 71, in __init__
+    self._engine = DiffusionEngine.make_engine(self.od_config)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/diffusion_engine.py", line 1567, in make_engine
+    engine = engine_class(config, scheduler=scheduler)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/diffusion_engine.py", line 318, in __init__
+    self._init_process_hooks(od_config)
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/diffusion_engine.py", line 366, in _init_process_hooks
+    self.post_process_func = get_diffusion_post_process_func(od_config)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/registry.py", line 1057, in get_diffusion_post_process_func
+    return _load_process_func(od_config, func_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/registry.py", line 1044, in _load_process_func
+    module = importlib.import_module(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 110, in exec_module
+    self._exec_module(module)
+  File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 131, in exec_module
+    hook(module)
+  File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 63, in _hook_pipeline
+    original_start = cls._start_text_inputs
+                     ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'MiniMaxH3ImagePipeline' has no attribute '_start_text_inputs'
+Traceback (most recent call last):
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/omni_engine_base.py", line 572, in _bootstrap_orchestrator
+    loop.run_until_complete(_run_orchestrator())
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/omni_engine_base.py", line 537, in _run_orchestrator
+    self._initialize_stages(stage_init_timeout)
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/omni_engine_base.py", line 482, in _initialize_stages
+    self._runtime.initialize()
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 364, in initialize
+    raise exc
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 345, in initialize
+    initialized_clients = self._initialize_stage_replicas(stage_plans, self._stage_init_timeout)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1185, in _initialize_stage_replicas
+    raise primary_exc
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1139, in _init_group
+    client = self._initialize_replica(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1375, in _initialize_replica
+    return self._initialize_local_diffusion_replica(plan, stage_init_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_runtime.py", line 1496, in _initialize_local_diffusion_replica
+    client, resources = launch_diffusion_stage_replica(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_engine_startup.py", line 1725, in launch_diffusion_stage_replica
+    client = initialize_diffusion_stage(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/stage_init_utils.py", line 2219, in initialize_diffusion_stage
+    return create_diffusion_client(model, od_config, metadata, stage_init_timeout, use_inline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/stage_diffusion_client.py", line 59, in create_diffusion_client
+    return InlineStageDiffusionClient(model, od_config, metadata)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/inline_stage_diffusion_client.py", line 71, in __init__
+    self._engine = DiffusionEngine.make_engine(self.od_config)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/diffusion_engine.py", line 1567, in make_engine
+    engine = engine_class(config, scheduler=scheduler)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/diffusion_engine.py", line 318, in __init__
+    self._init_process_hooks(od_config)
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/diffusion_engine.py", line 366, in _init_process_hooks
+    self.post_process_func = get_diffusion_post_process_func(od_config)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/registry.py", line 1057, in get_diffusion_post_process_func
+    return _load_process_func(od_config, func_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/diffusion/registry.py", line 1044, in _load_process_func
+    module = importlib.import_module(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 110, in exec_module
+    self._exec_module(module)
+  File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 131, in exec_module
+    hook(module)
+  File "/home/linchaoying6/omni-npu/pr_1207/instrument/sitecustomize.py", line 63, in _hook_pipeline
+    original_start = cls._start_text_inputs
+                     ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'MiniMaxH3ImagePipeline' has no attribute '_start_text_inputs'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/linchaoying6/omni-npu/venv/bin/vllm", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/linchaoying6/omni-npu/src/vllm/vllm/entrypoints/cli/main.py", line 40, in main
+    if maybe_run_omni():
+       ^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/src/vllm/vllm/entrypoints/cli/main.py", line 34, in maybe_run_omni
+    omni_main()
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/entrypoints/cli/main.py", line 77, in main
+    args.dispatch_function(args)
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/entrypoints/cli/serve.py", line 204, in cmd
+    uvloop.run(omni_run_server(args))
+  File "/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/uvloop/__init__.py", line 96, in run
+    return __asyncio.run(
+           ^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 1515, in uvloop.loop.Loop.run_until_complete
+  File "/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/uvloop/__init__.py", line 48, in wrapper
+    return await main
+           ^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/entrypoints/openai/api_server.py", line 299, in omni_run_server
+    await omni_run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/entrypoints/openai/api_server.py", line 431, in omni_run_server_worker
+    build_async_omni(
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/entrypoints/openai/api_server.py", line 729, in build_async_omni
+    async_omni = await stack.enter_async_context(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/contextlib.py", line 659, in enter_async_context
+    result = await _enter(cm)
+             ^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/entrypoints/openai/api_server.py", line 848, in build_async_omni_from_stage_config
+    async_omni = AsyncOmni(model=model, **kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/entrypoints/async_omni.py", line 137, in __init__
+    AsyncOmniBase.__init__(self, *args, model=model, **kwargs)
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/entrypoints/async_omni_base.py", line 121, in __init__
+    OmniBase.__init__(self, model=model, **kwargs)
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/entrypoints/omni_base.py", line 227, in __init__
+    self.engine = self._create_engine(
+                  ^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/entrypoints/async_omni.py", line 133, in _create_engine
+    return AsyncOmniEngine(**engine_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/omni_engine_base.py", line 404, in __init__
+    self._wait_for_orchestrator_init(startup_future, startup_timeout)
+  File "/home/linchaoying6/omni-npu/pr_mod/before/vllm_omni/engine/omni_engine_base.py", line 636, in _wait_for_orchestrator_init
+    self.orchestrator_loop = startup_future.result(timeout=min(remaining, _STARTUP_POLL_INTERVAL_S))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+RuntimeError: Orchestrator initialization failed: type object 'MiniMaxH3ImagePipeline' has no attribute '_start_text_inputs'
+[ERROR] 2026-12-08-15:30:30 (PID:421576, Device:-1, RankID:-1) ERR99999 UNKNOWN applicaiton exception

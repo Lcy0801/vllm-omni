@@ -1,15 +1,22 @@
-/usr/local/python3.11.15/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
+[W1208 23:19:51.301945080 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
   warnings.warn(f"Warning: The {path} owner does not match the current owner.")
-/usr/local/python3.11.15/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
   warnings.warn(f"Warning: The {path} owner does not match the current owner.")
-/usr/local/python3.11.15/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
   warnings.warn(f"Warning: The {path} owner does not match the current owner.")
-/usr/local/python3.11.15/lib/python3.11/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
   warnings.warn(f"Warning: The {path} owner does not match the current owner.")
 /home/linchaoying6/omni-npu/env.sh: line 79: hostname: command not found
 [env.sh] host= ASCEND_HOME_PATH=/home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0
 [env.sh] python=/home/linchaoying6/omni-npu/venv/bin/python
-[W1208 16:17:01.387403752 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+[W1208 23:21:39.226028740 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
   @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
@@ -24,26 +31,26 @@
   warnings.warn(f"Warning: The {path} owner does not match the current owner.")
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
   warnings.warn(f"Warning: The {path} owner does not match the current owner.")
-2026-12-08 16:19:26,894 - 427954 - ServiceProfiler - INFO - VLLM_USE_V1 not set, auto-detected via vLLM 0.34.0+empty: default 1
+2026-12-08 23:23:58,443 - 479863 - ServiceProfiler - INFO - VLLM_USE_V1 not set, auto-detected via vLLM 0.34.0+empty: default 1
 The kv-cache-dtype 'fp8' already exists and will be overwritten by handler <class 'vllm_ascend.core.kv_cache_dtype_handlers.Fp8AscendHandler'>.
-[0;36m(MainProcess pid=427954)[0;0m [32mINFO[0m [90m12-08 16:19:27[0m [90m[serve.py:387][0m Detected diffusion model: /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
-[0;36m(MainProcess pid=427954)[0;0m [32mINFO[0m [90m12-08 16:19:27[0m [90m[logo.py:52][0m        [97m█     █     █▄   ▄█[0m    [34m   ▄▀▀[38;5;208m▀▀▄ [0m[97m█▄   ▄█ █▄    █ ▀█▀ [0m
-[0;36m(MainProcess pid=427954)[0;0m [32mINFO[0m [90m12-08 16:19:27[0m [90m[logo.py:52][0m  [38;5;208m▄▄[0m [34m▄█[0m [97m█     █     █ ▀▄▀ █[0m[97m  ▄▄▄ [0m[34m █    [38;5;208m█ [0m[97m█ ▀▄▀ █ █ ▀▄  █  █  [0m
-[0;36m(MainProcess pid=427954)[0;0m [32mINFO[0m [90m12-08 16:19:27[0m [90m[logo.py:52][0m   [38;5;208m█[0m[34m▄█▀[0m [97m█     █     █     █[0m[97m      [0m[34m █    [38;5;208m█ [0m[97m█     █ █   ▀▄█  █  [0m
-[0;36m(MainProcess pid=427954)[0;0m [32mINFO[0m [90m12-08 16:19:27[0m [90m[logo.py:52][0m    [34m▀▀[0m  [97m▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀[0m      [35m  ▀▀▀▀  [0m[97m▀     ▀ ▀     ▀ ▀▀▀ [0m
-[0;36m(MainProcess pid=427954)[0;0m [32mINFO[0m [90m12-08 16:19:27[0m [90m[logo.py:52][0m 
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:19:27[0m [90m[startup.py:38][0m vLLM server version 0.34.0, serving model /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:19:27[0m [90m[startup.py:96][0m non-default args: {'model_tag': '/home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image', 'host': '127.0.0.1', 'port': 18089, 'model': '/home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image', 'served_model_name': ['MiniMaxAI/MiniMax-H3-Image'], 'tensor_parallel_size': 4}
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:19:27[0m [90m[omni_base.py:220][0m [AsyncOmni] Initializing with model /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:19:27[0m [90m[omni_engine_base.py:207][0m [OmniEngine] Initializing with model /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:19:27[0m [90m[config_factory.py:711][0m Resolved generic diffusion final_output_type='image' for model_class_name='MiniMaxH3ImagePipeline'.
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:19:27[0m [90m[omni_engine_base.py:388][0m [OmniEngine] Launching Orchestrator thread with 1 stages
-[0;36m(APIServer pid=427954)[0;0m [33mWARNING[0m [90m12-08 16:19:28[0m [90m[ring_globals.py:92][0m FlashInfer ring kernels are unavailable. Reason: No module named 'flashinfer'
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:20:02[0m [90m[multiproc_executor.py:352][0m Starting server...
-[W1208 16:20:26.928252833 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
-[W1208 16:20:26.928252923 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
-[W1208 16:20:26.928252703 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
-[W1208 16:20:26.928252733 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+[0;36m(MainProcess pid=479863)[0;0m [32mINFO[0m [90m12-08 23:23:59[0m [90m[serve.py:387][0m Detected diffusion model: /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
+[0;36m(MainProcess pid=479863)[0;0m [32mINFO[0m [90m12-08 23:23:59[0m [90m[logo.py:52][0m        [97m█     █     █▄   ▄█[0m    [34m   ▄▀▀[38;5;208m▀▀▄ [0m[97m█▄   ▄█ █▄    █ ▀█▀ [0m
+[0;36m(MainProcess pid=479863)[0;0m [32mINFO[0m [90m12-08 23:23:59[0m [90m[logo.py:52][0m  [38;5;208m▄▄[0m [34m▄█[0m [97m█     █     █ ▀▄▀ █[0m[97m  ▄▄▄ [0m[34m █    [38;5;208m█ [0m[97m█ ▀▄▀ █ █ ▀▄  █  █  [0m
+[0;36m(MainProcess pid=479863)[0;0m [32mINFO[0m [90m12-08 23:23:59[0m [90m[logo.py:52][0m   [38;5;208m█[0m[34m▄█▀[0m [97m█     █     █     █[0m[97m      [0m[34m █    [38;5;208m█ [0m[97m█     █ █   ▀▄█  █  [0m
+[0;36m(MainProcess pid=479863)[0;0m [32mINFO[0m [90m12-08 23:23:59[0m [90m[logo.py:52][0m    [34m▀▀[0m  [97m▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀[0m      [35m  ▀▀▀▀  [0m[97m▀     ▀ ▀     ▀ ▀▀▀ [0m
+[0;36m(MainProcess pid=479863)[0;0m [32mINFO[0m [90m12-08 23:23:59[0m [90m[logo.py:52][0m 
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:23:59[0m [90m[startup.py:38][0m vLLM server version 0.34.0, serving model /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:23:59[0m [90m[startup.py:96][0m non-default args: {'model_tag': '/home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image', 'host': '127.0.0.1', 'port': 18089, 'model': '/home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image', 'served_model_name': ['MiniMaxAI/MiniMax-H3-Image'], 'tensor_parallel_size': 4}
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:23:59[0m [90m[omni_base.py:220][0m [AsyncOmni] Initializing with model /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:23:59[0m [90m[omni_engine_base.py:207][0m [OmniEngine] Initializing with model /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:23:59[0m [90m[config_factory.py:711][0m Resolved generic diffusion final_output_type='image' for model_class_name='MiniMaxH3ImagePipeline'.
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:23:59[0m [90m[omni_engine_base.py:388][0m [OmniEngine] Launching Orchestrator thread with 1 stages
+[0;36m(APIServer pid=479863)[0;0m [33mWARNING[0m [90m12-08 23:24:00[0m [90m[ring_globals.py:92][0m FlashInfer ring kernels are unavailable. Reason: No module named 'flashinfer'
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:24:33[0m [90m[multiproc_executor.py:352][0m Starting server...
+[W1208 23:24:58.025295137 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+[W1208 23:24:58.025295167 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+[W1208 23:24:58.025295137 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+[W1208 23:24:58.025295147 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
   @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
@@ -54,18 +61,18 @@ The kv-cache-dtype 'fp8' already exists and will be overwritten by handler <clas
   @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
   @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
-/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
-  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
-/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
-  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
-/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
-  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
-/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
-  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
   @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
   @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
   @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
@@ -86,9 +93,9 @@ The kv-cache-dtype 'fp8' already exists and will be overwritten by handler <clas
   warnings.warn(f"Warning: The {path} owner does not match the current owner.")
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
   warnings.warn(f"Warning: The {path} owner does not match the current owner.")
-/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
-  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
   warnings.warn(f"Warning: The {path} owner does not match the current owner.")
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
   warnings.warn(f"Warning: The {path} owner does not match the current owner.")
@@ -104,214 +111,218 @@ FlashInfer ring kernels are unavailable. Reason: No module named 'flashinfer'
 FlashInfer ring kernels are unavailable. Reason: No module named 'flashinfer'
 FlashInfer ring kernels are unavailable. Reason: No module named 'flashinfer'
 FlashInfer ring kernels are unavailable. Reason: No module named 'flashinfer'
-2026-12-08 16:22:54,891 - 428317 - ServiceProfiler - INFO - VLLM_USE_V1 not set, auto-detected via vLLM 0.34.0+empty: default 1
-2026-12-08 16:22:54,947 - 428318 - ServiceProfiler - INFO - VLLM_USE_V1 not set, auto-detected via vLLM 0.34.0+empty: default 1
-[0;36m(DiffusionWorker pid=428317)[0;0m [32mINFO[0m [90m12-08 16:22:54[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.bigtensorloader.bigtensorloader.BigTensorLoader'>` with load format `bigtensorloader`
-2026-12-08 16:22:54,983 - 428316 - ServiceProfiler - INFO - VLLM_USE_V1 not set, auto-detected via vLLM 0.34.0+empty: default 1
-[0;36m(DiffusionWorker pid=428317)[0;0m [32mINFO[0m [90m12-08 16:22:54[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.netloader.netloader.ModelNetLoaderElastic'>` with load format `netloader`
-2026-12-08 16:22:54,993 - 428315 - ServiceProfiler - INFO - VLLM_USE_V1 not set, auto-detected via vLLM 0.34.0+empty: default 1
-[0;36m(DiffusionWorker pid=428318)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.bigtensorloader.bigtensorloader.BigTensorLoader'>` with load format `bigtensorloader`
-[0;36m(DiffusionWorker pid=428317)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.rfork.rfork_loader.RForkModelLoader'>` with load format `rfork`
-[0;36m(DiffusionWorker pid=428318)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.netloader.netloader.ModelNetLoaderElastic'>` with load format `netloader`
-[0;36m(DiffusionWorker pid=428316)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.bigtensorloader.bigtensorloader.BigTensorLoader'>` with load format `bigtensorloader`
-[0;36m(DiffusionWorker pid=428315)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.bigtensorloader.bigtensorloader.BigTensorLoader'>` with load format `bigtensorloader`
-[0;36m(DiffusionWorker pid=428316)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.netloader.netloader.ModelNetLoaderElastic'>` with load format `netloader`
-[0;36m(DiffusionWorker pid=428315)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.netloader.netloader.ModelNetLoaderElastic'>` with load format `netloader`
-[0;36m(DiffusionWorker pid=428318)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.rfork.rfork_loader.RForkModelLoader'>` with load format `rfork`
-[0;36m(DiffusionWorker pid=428316)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.rfork.rfork_loader.RForkModelLoader'>` with load format `rfork`
-[0;36m(DiffusionWorker pid=428315)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.rfork.rfork_loader.RForkModelLoader'>` with load format `rfork`
-[0;36m(DiffusionWorker pid=428317)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[diffusion_worker.py:1891][0m Worker 2 created result MessageQueue
-[0;36m(DiffusionWorker pid=428318)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[diffusion_worker.py:1891][0m Worker 3 created result MessageQueue
-[0;36m(DiffusionWorker pid=428316)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[diffusion_worker.py:1891][0m Worker 1 created result MessageQueue
-[0;36m(DiffusionWorker pid=428315)[0;0m [32mINFO[0m [90m12-08 16:22:55[0m [90m[diffusion_worker.py:1891][0m Worker 0 created result MessageQueue
-[0;36m(DiffusionWorker pid=428317)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[scheduler.py:354][0m Chunked prefill is enabled with max_num_batched_tokens=2048.
-[0;36m(DiffusionWorker pid=428318)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[scheduler.py:354][0m Chunked prefill is enabled with max_num_batched_tokens=2048.
-[0;36m(DiffusionWorker pid=428317)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[kernel.py:517][0m Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
-[0;36m(DiffusionWorker pid=428318)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[kernel.py:517][0m Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
-[0;36m(DiffusionWorker pid=428317)[0;0m [33mWARNING[0m [90m12-08 16:23:35[0m [90m[platform.py:775][0m Model config is missing. Skipping Ascend-specific config updates.
-[0;36m(DiffusionWorker pid=428318)[0;0m [33mWARNING[0m [90m12-08 16:23:35[0m [90m[platform.py:775][0m Model config is missing. Skipping Ascend-specific config updates.
-[0;36m(DiffusionWorker pid=428316)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[scheduler.py:354][0m Chunked prefill is enabled with max_num_batched_tokens=2048.
-[0;36m(DiffusionWorker pid=428316)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[kernel.py:517][0m Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
-[0;36m(DiffusionWorker pid=428316)[0;0m [33mWARNING[0m [90m12-08 16:23:35[0m [90m[platform.py:775][0m Model config is missing. Skipping Ascend-specific config updates.
-[0;36m(DiffusionWorker pid=428315)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[scheduler.py:354][0m Chunked prefill is enabled with max_num_batched_tokens=2048.
-[0;36m(DiffusionWorker pid=428318)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[compilation.py:393][0m Enabled custom fusions: norm_quant, act_quant
-[0;36m(DiffusionWorker pid=428318)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[diffusion_worker.py:600][0m Final IR op priority after setting vLLM-Omni overrides: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
-[0;36m(DiffusionWorker pid=428315)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[kernel.py:517][0m Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
-[0;36m(DiffusionWorker pid=428317)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[compilation.py:393][0m Enabled custom fusions: norm_quant, act_quant
-[0;36m(DiffusionWorker pid=428317)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[diffusion_worker.py:600][0m Final IR op priority after setting vLLM-Omni overrides: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
-[0;36m(DiffusionWorker pid=428315)[0;0m [33mWARNING[0m [90m12-08 16:23:35[0m [90m[platform.py:775][0m Model config is missing. Skipping Ascend-specific config updates.
-[0;36m(DiffusionWorker pid=428316)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[compilation.py:393][0m Enabled custom fusions: norm_quant, act_quant
-[0;36m(DiffusionWorker pid=428316)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[diffusion_worker.py:600][0m Final IR op priority after setting vLLM-Omni overrides: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
-[0;36m(DiffusionWorker pid=428315)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[compilation.py:393][0m Enabled custom fusions: norm_quant, act_quant
-[0;36m(DiffusionWorker pid=428315)[0;0m [32mINFO[0m [90m12-08 16:23:35[0m [90m[diffusion_worker.py:600][0m Final IR op priority after setting vLLM-Omni overrides: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
-[0;36m(DiffusionWorker pid=428317)[0;0m [33mWARNING[0m [90m12-08 16:23:43[0m [90m[patch_triton.py:69][0m NPU Triton causal_conv1d_update is unavailable (cannot import name 'causal_conv1d_update_npu' from 'vllm_ascend.ops.triton.mamba.causal_conv1d' (/home/linchaoying6/omni-npu/src/vllm-ascend/vllm_ascend/ops/triton/mamba/causal_conv1d.py)); falling back to the PyTorch implementation, which syncs per request and therefore stalls ACL graph capture at decode-FULL.
-[0;36m(DiffusionWorker pid=428318)[0;0m [33mWARNING[0m [90m12-08 16:23:43[0m [90m[patch_triton.py:69][0m NPU Triton causal_conv1d_update is unavailable (cannot import name 'causal_conv1d_update_npu' from 'vllm_ascend.ops.triton.mamba.causal_conv1d' (/home/linchaoying6/omni-npu/src/vllm-ascend/vllm_ascend/ops/triton/mamba/causal_conv1d.py)); falling back to the PyTorch implementation, which syncs per request and therefore stalls ACL graph capture at decode-FULL.
-[0;36m(DiffusionWorker pid=428315)[0;0m [33mWARNING[0m [90m12-08 16:23:43[0m [90m[patch_triton.py:69][0m NPU Triton causal_conv1d_update is unavailable (cannot import name 'causal_conv1d_update_npu' from 'vllm_ascend.ops.triton.mamba.causal_conv1d' (/home/linchaoying6/omni-npu/src/vllm-ascend/vllm_ascend/ops/triton/mamba/causal_conv1d.py)); falling back to the PyTorch implementation, which syncs per request and therefore stalls ACL graph capture at decode-FULL.
-[0;36m(DiffusionWorker pid=428316)[0;0m [33mWARNING[0m [90m12-08 16:23:43[0m [90m[patch_triton.py:69][0m NPU Triton causal_conv1d_update is unavailable (cannot import name 'causal_conv1d_update_npu' from 'vllm_ascend.ops.triton.mamba.causal_conv1d' (/home/linchaoying6/omni-npu/src/vllm-ascend/vllm_ascend/ops/triton/mamba/causal_conv1d.py)); falling back to the PyTorch implementation, which syncs per request and therefore stalls ACL graph capture at decode-FULL.
-[0;36m(DiffusionWorker pid=428317)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[ascend_config.py:863][0m FlashComm1 is disabled. Using flashinfer_all2allv as the all2all backend.
-[0;36m(DiffusionWorker pid=428315)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[ascend_config.py:863][0m FlashComm1 is disabled. Using flashinfer_all2allv as the all2all backend.
-[0;36m(DiffusionWorker pid=428318)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[ascend_config.py:863][0m FlashComm1 is disabled. Using flashinfer_all2allv as the all2all backend.
-[0;36m(DiffusionWorker pid=428316)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[ascend_config.py:863][0m FlashComm1 is disabled. Using flashinfer_all2allv as the all2all backend.
-[Gloo] Rank 2 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
-[Gloo] Rank 0 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
-[Gloo] Rank 1 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
-[Gloo] Rank 3 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
-[Gloo] Rank 2 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
-[Gloo] Rank 1 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
-[Gloo] Rank 0 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
-[Gloo] Rank 3 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
-[0;36m(DiffusionWorker pid=428315)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[diffusion_worker.py:617][0m Worker 0: Initialized device and distributed environment.
-[0;36m(DiffusionWorker pid=428317)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[diffusion_worker.py:617][0m Worker 2: Initialized device and distributed environment.
-[0;36m(DiffusionWorker pid=428318)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[diffusion_worker.py:617][0m Worker 3: Initialized device and distributed environment.
-[0;36m(DiffusionWorker pid=428316)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[diffusion_worker.py:617][0m Worker 1: Initialized device and distributed environment.
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[0;36m(DiffusionWorker pid=428318)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[parallel_state.py:759][0m Building SP subgroups from explicit sp_group_ranks (sp_size=1, ulysses=1, ring=1, use_ulysses_low=True).
-[0;36m(DiffusionWorker pid=428317)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[parallel_state.py:759][0m Building SP subgroups from explicit sp_group_ranks (sp_size=1, ulysses=1, ring=1, use_ulysses_low=True).
-[0;36m(DiffusionWorker pid=428316)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[parallel_state.py:759][0m Building SP subgroups from explicit sp_group_ranks (sp_size=1, ulysses=1, ring=1, use_ulysses_low=True).
-[0;36m(DiffusionWorker pid=428315)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[parallel_state.py:759][0m Building SP subgroups from explicit sp_group_ranks (sp_size=1, ulysses=1, ring=1, use_ulysses_low=True).
-[0;36m(DiffusionWorker pid=428318)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[parallel_state.py:801][0m SP group details for rank 3: sp_group=[3], ulysses_group=[3], ring_group=[3]
-[0;36m(DiffusionWorker pid=428317)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[parallel_state.py:801][0m SP group details for rank 2: sp_group=[2], ulysses_group=[2], ring_group=[2]
-[0;36m(DiffusionWorker pid=428316)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[parallel_state.py:801][0m SP group details for rank 1: sp_group=[1], ulysses_group=[1], ring_group=[1]
-[0;36m(DiffusionWorker pid=428315)[0;0m [32mINFO[0m [90m12-08 16:23:46[0m [90m[parallel_state.py:801][0m SP group details for rank 0: sp_group=[0], ulysses_group=[0], ring_group=[0]
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
-[Gloo] Rank 0 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
-[Gloo] Rank 2 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
-[Gloo] Rank 3 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
-[Gloo] Rank 1 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:23:48[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.token_refiner' (role_category='self') via platform default
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:23:48[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.token_refiner' (role_category='self') via platform default
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:23:48[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.token_refiner' (role_category='self') via platform default
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:23:48[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.token_refiner' (role_category='self') via platform default
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:23:48[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.dit' (role_category='self') via platform default
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:23:48[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.dit' (role_category='self') via platform default
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:23:48[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.dit' (role_category='self') via platform default
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:23:48[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.dit' (role_category='self') via platform default
+2026-12-08 23:27:22,116 - 480358 - ServiceProfiler - INFO - VLLM_USE_V1 not set, auto-detected via vLLM 0.34.0+empty: default 1
+2026-12-08 23:27:22,168 - 480359 - ServiceProfiler - INFO - VLLM_USE_V1 not set, auto-detected via vLLM 0.34.0+empty: default 1
+[0;36m(DiffusionWorker pid=480358)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.bigtensorloader.bigtensorloader.BigTensorLoader'>` with load format `bigtensorloader`
+2026-12-08 23:27:22,216 - 480357 - ServiceProfiler - INFO - VLLM_USE_V1 not set, auto-detected via vLLM 0.34.0+empty: default 1
+[0;36m(DiffusionWorker pid=480358)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.netloader.netloader.ModelNetLoaderElastic'>` with load format `netloader`
+2026-12-08 23:27:22,224 - 480356 - ServiceProfiler - INFO - VLLM_USE_V1 not set, auto-detected via vLLM 0.34.0+empty: default 1
+[0;36m(DiffusionWorker pid=480359)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.bigtensorloader.bigtensorloader.BigTensorLoader'>` with load format `bigtensorloader`
+[0;36m(DiffusionWorker pid=480359)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.netloader.netloader.ModelNetLoaderElastic'>` with load format `netloader`
+[0;36m(DiffusionWorker pid=480358)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.rfork.rfork_loader.RForkModelLoader'>` with load format `rfork`
+[0;36m(DiffusionWorker pid=480357)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.bigtensorloader.bigtensorloader.BigTensorLoader'>` with load format `bigtensorloader`
+[0;36m(DiffusionWorker pid=480356)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.bigtensorloader.bigtensorloader.BigTensorLoader'>` with load format `bigtensorloader`
+[0;36m(DiffusionWorker pid=480357)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.netloader.netloader.ModelNetLoaderElastic'>` with load format `netloader`
+[0;36m(DiffusionWorker pid=480359)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.rfork.rfork_loader.RForkModelLoader'>` with load format `rfork`
+[0;36m(DiffusionWorker pid=480356)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.netloader.netloader.ModelNetLoaderElastic'>` with load format `netloader`
+[0;36m(DiffusionWorker pid=480357)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.rfork.rfork_loader.RForkModelLoader'>` with load format `rfork`
+[0;36m(DiffusionWorker pid=480356)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[__init__.py:113][0m Registered model loader `<class 'vllm_ascend.model_loader.rfork.rfork_loader.RForkModelLoader'>` with load format `rfork`
+[0;36m(DiffusionWorker pid=480359)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[diffusion_worker.py:1891][0m Worker 3 created result MessageQueue
+[0;36m(DiffusionWorker pid=480358)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[diffusion_worker.py:1891][0m Worker 2 created result MessageQueue
+[0;36m(DiffusionWorker pid=480357)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[diffusion_worker.py:1891][0m Worker 1 created result MessageQueue
+[0;36m(DiffusionWorker pid=480356)[0;0m [32mINFO[0m [90m12-08 23:27:22[0m [90m[diffusion_worker.py:1891][0m Worker 0 created result MessageQueue
+[0;36m(DiffusionWorker pid=480357)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[scheduler.py:354][0m Chunked prefill is enabled with max_num_batched_tokens=2048.
+[0;36m(DiffusionWorker pid=480359)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[scheduler.py:354][0m Chunked prefill is enabled with max_num_batched_tokens=2048.
+[0;36m(DiffusionWorker pid=480358)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[scheduler.py:354][0m Chunked prefill is enabled with max_num_batched_tokens=2048.
+[0;36m(DiffusionWorker pid=480357)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[kernel.py:517][0m Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
+[0;36m(DiffusionWorker pid=480359)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[kernel.py:517][0m Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
+[0;36m(DiffusionWorker pid=480358)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[kernel.py:517][0m Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
+[0;36m(DiffusionWorker pid=480357)[0;0m [33mWARNING[0m [90m12-08 23:27:58[0m [90m[platform.py:775][0m Model config is missing. Skipping Ascend-specific config updates.
+[0;36m(DiffusionWorker pid=480359)[0;0m [33mWARNING[0m [90m12-08 23:27:58[0m [90m[platform.py:775][0m Model config is missing. Skipping Ascend-specific config updates.
+[0;36m(DiffusionWorker pid=480358)[0;0m [33mWARNING[0m [90m12-08 23:27:58[0m [90m[platform.py:775][0m Model config is missing. Skipping Ascend-specific config updates.
+[0;36m(DiffusionWorker pid=480356)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[scheduler.py:354][0m Chunked prefill is enabled with max_num_batched_tokens=2048.
+[0;36m(DiffusionWorker pid=480356)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[kernel.py:517][0m Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
+[0;36m(DiffusionWorker pid=480356)[0;0m [33mWARNING[0m [90m12-08 23:27:58[0m [90m[platform.py:775][0m Model config is missing. Skipping Ascend-specific config updates.
+[0;36m(DiffusionWorker pid=480358)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[compilation.py:393][0m Enabled custom fusions: norm_quant, act_quant
+[0;36m(DiffusionWorker pid=480359)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[compilation.py:393][0m Enabled custom fusions: norm_quant, act_quant
+[0;36m(DiffusionWorker pid=480358)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[diffusion_worker.py:600][0m Final IR op priority after setting vLLM-Omni overrides: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
+[0;36m(DiffusionWorker pid=480359)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[diffusion_worker.py:600][0m Final IR op priority after setting vLLM-Omni overrides: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
+[0;36m(DiffusionWorker pid=480356)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[compilation.py:393][0m Enabled custom fusions: norm_quant, act_quant
+[0;36m(DiffusionWorker pid=480357)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[compilation.py:393][0m Enabled custom fusions: norm_quant, act_quant
+[0;36m(DiffusionWorker pid=480356)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[diffusion_worker.py:600][0m Final IR op priority after setting vLLM-Omni overrides: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
+[0;36m(DiffusionWorker pid=480357)[0;0m [32mINFO[0m [90m12-08 23:27:58[0m [90m[diffusion_worker.py:600][0m Final IR op priority after setting vLLM-Omni overrides: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
+[0;36m(DiffusionWorker pid=480358)[0;0m [33mWARNING[0m [90m12-08 23:28:05[0m [90m[patch_triton.py:69][0m NPU Triton causal_conv1d_update is unavailable (cannot import name 'causal_conv1d_update_npu' from 'vllm_ascend.ops.triton.mamba.causal_conv1d' (/home/linchaoying6/omni-npu/src/vllm-ascend/vllm_ascend/ops/triton/mamba/causal_conv1d.py)); falling back to the PyTorch implementation, which syncs per request and therefore stalls ACL graph capture at decode-FULL.
+[0;36m(DiffusionWorker pid=480356)[0;0m [33mWARNING[0m [90m12-08 23:28:05[0m [90m[patch_triton.py:69][0m NPU Triton causal_conv1d_update is unavailable (cannot import name 'causal_conv1d_update_npu' from 'vllm_ascend.ops.triton.mamba.causal_conv1d' (/home/linchaoying6/omni-npu/src/vllm-ascend/vllm_ascend/ops/triton/mamba/causal_conv1d.py)); falling back to the PyTorch implementation, which syncs per request and therefore stalls ACL graph capture at decode-FULL.
+[0;36m(DiffusionWorker pid=480359)[0;0m [33mWARNING[0m [90m12-08 23:28:05[0m [90m[patch_triton.py:69][0m NPU Triton causal_conv1d_update is unavailable (cannot import name 'causal_conv1d_update_npu' from 'vllm_ascend.ops.triton.mamba.causal_conv1d' (/home/linchaoying6/omni-npu/src/vllm-ascend/vllm_ascend/ops/triton/mamba/causal_conv1d.py)); falling back to the PyTorch implementation, which syncs per request and therefore stalls ACL graph capture at decode-FULL.
+[0;36m(DiffusionWorker pid=480357)[0;0m [33mWARNING[0m [90m12-08 23:28:05[0m [90m[patch_triton.py:69][0m NPU Triton causal_conv1d_update is unavailable (cannot import name 'causal_conv1d_update_npu' from 'vllm_ascend.ops.triton.mamba.causal_conv1d' (/home/linchaoying6/omni-npu/src/vllm-ascend/vllm_ascend/ops/triton/mamba/causal_conv1d.py)); falling back to the PyTorch implementation, which syncs per request and therefore stalls ACL graph capture at decode-FULL.
+[0;36m(DiffusionWorker pid=480356)[0;0m [32mINFO[0m [90m12-08 23:28:08[0m [90m[ascend_config.py:863][0m FlashComm1 is disabled. Using flashinfer_all2allv as the all2all backend.
+[0;36m(DiffusionWorker pid=480358)[0;0m [32mINFO[0m [90m12-08 23:28:08[0m [90m[ascend_config.py:863][0m FlashComm1 is disabled. Using flashinfer_all2allv as the all2all backend.
+[0;36m(DiffusionWorker pid=480359)[0;0m [32mINFO[0m [90m12-08 23:28:08[0m [90m[ascend_config.py:863][0m FlashComm1 is disabled. Using flashinfer_all2allv as the all2all backend.
+[0;36m(DiffusionWorker pid=480357)[0;0m [32mINFO[0m [90m12-08 23:28:08[0m [90m[ascend_config.py:863][0m FlashComm1 is disabled. Using flashinfer_all2allv as the all2all backend.
 [Gloo] Rank 0 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
 [Gloo] Rank 1 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
 [Gloo] Rank 2 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
 [Gloo] Rank 3 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:23:49[0m [90m[pipeline_minimax_h3_image.py:560][0m MiniMax-H3-Image: using bundled text_encoder/ instead of MiniMaxAI/MiniMax-H3
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:23:49[0m [90m[pipeline_minimax_h3_image.py:560][0m MiniMax-H3-Image: using bundled text_encoder/ instead of MiniMaxAI/MiniMax-H3
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:23:49[0m [90m[pipeline_minimax_h3_image.py:560][0m MiniMax-H3-Image: using bundled text_encoder/ instead of MiniMaxAI/MiniMax-H3
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:23:49[0m [90m[pipeline_minimax_h3_image.py:560][0m MiniMax-H3-Image: using bundled text_encoder/ instead of MiniMaxAI/MiniMax-H3
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:23:52[0m [90m[encoder.py:1208][0m MiniMax H3 Qwen3-VL encoder: 50 retained decoder layers, text_encoder_tp_size=4, vision replicated
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:23:52[0m [90m[encoder.py:1208][0m MiniMax H3 Qwen3-VL encoder: 50 retained decoder layers, text_encoder_tp_size=4, vision replicated
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:23:53[0m [90m[encoder.py:1208][0m MiniMax H3 Qwen3-VL encoder: 50 retained decoder layers, text_encoder_tp_size=4, vision replicated
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:23:53[0m [90m[encoder.py:1208][0m MiniMax H3 Qwen3-VL encoder: 50 retained decoder layers, text_encoder_tp_size=4, vision replicated
-[rank0]:[W1208 16:24:01.784253159 NPUCachingAllocator.cpp:202] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
-[rank2]:[W1208 16:24:01.784253289 NPUCachingAllocator.cpp:202] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
-[rank1]:[W1208 16:24:01.784993946 NPUCachingAllocator.cpp:202] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
-[rank3]:[W1208 16:24:01.786068255 NPUCachingAllocator.cpp:202] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
+[Gloo] Rank 0 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 1 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 2 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 3 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[0;36m(DiffusionWorker pid=480356)[0;0m [32mINFO[0m [90m12-08 23:28:09[0m [90m[diffusion_worker.py:617][0m Worker 0: Initialized device and distributed environment.
+[0;36m(DiffusionWorker pid=480357)[0;0m [32mINFO[0m [90m12-08 23:28:09[0m [90m[diffusion_worker.py:617][0m Worker 1: Initialized device and distributed environment.
+[0;36m(DiffusionWorker pid=480359)[0;0m [32mINFO[0m [90m12-08 23:28:09[0m [90m[diffusion_worker.py:617][0m Worker 3: Initialized device and distributed environment.
+[0;36m(DiffusionWorker pid=480358)[0;0m [32mINFO[0m [90m12-08 23:28:09[0m [90m[diffusion_worker.py:617][0m Worker 2: Initialized device and distributed environment.
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[0;36m(DiffusionWorker pid=480358)[0;0m [32mINFO[0m [90m12-08 23:28:09[0m [90m[parallel_state.py:759][0m Building SP subgroups from explicit sp_group_ranks (sp_size=1, ulysses=1, ring=1, use_ulysses_low=True).
+[0;36m(DiffusionWorker pid=480357)[0;0m [32mINFO[0m [90m12-08 23:28:09[0m [90m[parallel_state.py:759][0m Building SP subgroups from explicit sp_group_ranks (sp_size=1, ulysses=1, ring=1, use_ulysses_low=True).
+[0;36m(DiffusionWorker pid=480356)[0;0m [32mINFO[0m [90m12-08 23:28:09[0m [90m[parallel_state.py:759][0m Building SP subgroups from explicit sp_group_ranks (sp_size=1, ulysses=1, ring=1, use_ulysses_low=True).
+[0;36m(DiffusionWorker pid=480359)[0;0m [32mINFO[0m [90m12-08 23:28:09[0m [90m[parallel_state.py:759][0m Building SP subgroups from explicit sp_group_ranks (sp_size=1, ulysses=1, ring=1, use_ulysses_low=True).
+[0;36m(DiffusionWorker pid=480358)[0;0m [32mINFO[0m [90m12-08 23:28:09[0m [90m[parallel_state.py:801][0m SP group details for rank 2: sp_group=[2], ulysses_group=[2], ring_group=[2]
+[0;36m(DiffusionWorker pid=480357)[0;0m [32mINFO[0m [90m12-08 23:28:09[0m [90m[parallel_state.py:801][0m SP group details for rank 1: sp_group=[1], ulysses_group=[1], ring_group=[1]
+[0;36m(DiffusionWorker pid=480356)[0;0m [32mINFO[0m [90m12-08 23:28:09[0m [90m[parallel_state.py:801][0m SP group details for rank 0: sp_group=[0], ulysses_group=[0], ring_group=[0]
+[0;36m(DiffusionWorker pid=480359)[0;0m [32mINFO[0m [90m12-08 23:28:09[0m [90m[parallel_state.py:801][0m SP group details for rank 3: sp_group=[3], ulysses_group=[3], ring_group=[3]
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 3 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 1 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 0 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 2 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:28:10[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.token_refiner' (role_category='self') via platform default
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:28:10[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.token_refiner' (role_category='self') via platform default
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:28:10[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.token_refiner' (role_category='self') via platform default
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:28:10[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.token_refiner' (role_category='self') via platform default
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:28:10[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.dit' (role_category='self') via platform default
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:28:10[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.dit' (role_category='self') via platform default
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:28:10[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.dit' (role_category='self') via platform default
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:28:10[0m [90m[selector.py:84][0m Resolved diffusion attention backend 'SDPA' for role='minimax_h3.dit' (role_category='self') via platform default
+[Gloo] Rank 0 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 1 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 2 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[Gloo] Rank 3 is connected to 3 peer ranks. Expected number of connected peer ranks is : 3
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:28:11[0m [90m[pipeline_minimax_h3_image.py:560][0m MiniMax-H3-Image: using bundled text_encoder/ instead of MiniMaxAI/MiniMax-H3
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:28:11[0m [90m[pipeline_minimax_h3_image.py:560][0m MiniMax-H3-Image: using bundled text_encoder/ instead of MiniMaxAI/MiniMax-H3
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:28:11[0m [90m[pipeline_minimax_h3_image.py:560][0m MiniMax-H3-Image: using bundled text_encoder/ instead of MiniMaxAI/MiniMax-H3
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:28:11[0m [90m[pipeline_minimax_h3_image.py:560][0m MiniMax-H3-Image: using bundled text_encoder/ instead of MiniMaxAI/MiniMax-H3
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:28:15[0m [90m[encoder.py:1208][0m MiniMax H3 Qwen3-VL encoder: 50 retained decoder layers, text_encoder_tp_size=4, vision replicated
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:28:15[0m [90m[encoder.py:1208][0m MiniMax H3 Qwen3-VL encoder: 50 retained decoder layers, text_encoder_tp_size=4, vision replicated
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:28:15[0m [90m[encoder.py:1208][0m MiniMax H3 Qwen3-VL encoder: 50 retained decoder layers, text_encoder_tp_size=4, vision replicated
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:28:15[0m [90m[encoder.py:1208][0m MiniMax H3 Qwen3-VL encoder: 50 retained decoder layers, text_encoder_tp_size=4, vision replicated
+[rank0]:[W1208 23:28:24.127781510 NPUCachingAllocator.cpp:202] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
+[rank2]:[W1208 23:28:24.127781620 NPUCachingAllocator.cpp:202] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
+[rank1]:[W1208 23:28:24.128834388 NPUCachingAllocator.cpp:202] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
+[rank3]:[W1208 23:28:24.129880166 NPUCachingAllocator.cpp:202] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
 Multi-thread loading shards:   0% Completed | 0/12 [00:00<?, ?it/s]
-Multi-thread loading shards:   8% Completed | 1/12 [00:06<01:07,  6.13s/it]
-Multi-thread loading shards:  17% Completed | 2/12 [00:10<00:51,  5.18s/it]
-Multi-thread loading shards:  25% Completed | 3/12 [00:12<00:31,  3.51s/it]
-Multi-thread loading shards:  33% Completed | 4/12 [00:15<00:27,  3.47s/it]
-Multi-thread loading shards:  42% Completed | 5/12 [00:20<00:27,  4.00s/it]
-Multi-thread loading shards:  50% Completed | 6/12 [00:22<00:19,  3.27s/it]
-Multi-thread loading shards:  58% Completed | 7/12 [00:24<00:14,  2.88s/it]
-Multi-thread loading shards:  67% Completed | 8/12 [00:29<00:14,  3.54s/it]
-Multi-thread loading shards:  75% Completed | 9/12 [00:34<00:11,  3.88s/it]
-Multi-thread loading shards:  83% Completed | 10/12 [00:35<00:06,  3.19s/it]
-Multi-thread loading shards:  92% Completed | 11/12 [00:37<00:02,  2.64s/it]
-Multi-thread loading shards: 100% Completed | 12/12 [00:41<00:00,  3.05s/it]
-Multi-thread loading shards: 100% Completed | 12/12 [00:41<00:00,  3.42s/it]
+Multi-thread loading shards:   8% Completed | 1/12 [00:06<01:09,  6.34s/it]
+Multi-thread loading shards:  17% Completed | 2/12 [00:10<00:53,  5.33s/it]
+Multi-thread loading shards:  25% Completed | 3/12 [00:12<00:32,  3.60s/it]
+Multi-thread loading shards:  33% Completed | 4/12 [00:16<00:28,  3.59s/it]
+Multi-thread loading shards:  42% Completed | 5/12 [00:20<00:26,  3.85s/it]
+Multi-thread loading shards:  50% Completed | 6/12 [00:25<00:25,  4.24s/it]
+Multi-thread loading shards:  58% Completed | 7/12 [00:27<00:16,  3.39s/it]
+Multi-thread loading shards:  67% Completed | 8/12 [00:30<00:13,  3.30s/it]
+Multi-thread loading shards:  75% Completed | 9/12 [00:34<00:10,  3.60s/it]
+Multi-thread loading shards:  83% Completed | 10/12 [00:36<00:06,  3.00s/it]
+Multi-thread loading shards:  92% Completed | 11/12 [00:40<00:03,  3.32s/it]
+Multi-thread loading shards: 100% Completed | 12/12 [00:41<00:00,  2.83s/it]
+Multi-thread loading shards: 100% Completed | 12/12 [00:41<00:00,  3.48s/it]
 
 Multi-thread loading shards:   0% Completed | 0/14 [00:00<?, ?it/s]
-Multi-thread loading shards:   7% Completed | 1/14 [00:04<01:02,  4.83s/it]
-Multi-thread loading shards:  14% Completed | 2/14 [00:09<00:54,  4.54s/it]
-Multi-thread loading shards:  21% Completed | 3/14 [00:10<00:35,  3.23s/it]
-Multi-thread loading shards:  29% Completed | 4/14 [00:12<00:26,  2.69s/it]
-Multi-thread loading shards:  36% Completed | 5/14 [00:16<00:27,  3.07s/it]
-Multi-thread loading shards:  43% Completed | 6/14 [00:20<00:27,  3.42s/it]
-Multi-thread loading shards:  50% Completed | 7/14 [00:22<00:20,  2.87s/it]
-Multi-thread loading shards:  57% Completed | 8/14 [00:26<00:19,  3.33s/it]
-Multi-thread loading shards:  64% Completed | 9/14 [00:30<00:17,  3.44s/it]
-Multi-thread loading shards:  71% Completed | 10/14 [00:31<00:10,  2.74s/it]
-Multi-thread loading shards:  86% Completed | 12/14 [00:34<00:04,  2.07s/it]
-Multi-thread loading shards: 100% Completed | 14/14 [00:37<00:00,  1.99s/it]
-Multi-thread loading shards: 100% Completed | 14/14 [00:37<00:00,  2.70s/it]
+Multi-thread loading shards:   7% Completed | 1/14 [00:05<01:05,  5.04s/it]
+Multi-thread loading shards:  14% Completed | 2/14 [00:08<00:52,  4.37s/it]
+Multi-thread loading shards:  21% Completed | 3/14 [00:13<00:48,  4.41s/it]
+Multi-thread loading shards:  29% Completed | 4/14 [00:14<00:32,  3.30s/it]
+Multi-thread loading shards:  36% Completed | 5/14 [00:17<00:25,  2.87s/it]
+Multi-thread loading shards:  43% Completed | 6/14 [00:21<00:27,  3.40s/it]
+Multi-thread loading shards:  50% Completed | 7/14 [00:26<00:26,  3.84s/it]
+Multi-thread loading shards:  57% Completed | 8/14 [00:27<00:18,  3.12s/it]
+Multi-thread loading shards:  64% Completed | 9/14 [00:30<00:14,  2.94s/it]
+Multi-thread loading shards:  71% Completed | 10/14 [00:34<00:12,  3.24s/it]
+Multi-thread loading shards:  86% Completed | 12/14 [00:35<00:03,  2.00s/it]
+Multi-thread loading shards: 100% Completed | 14/14 [00:39<00:00,  1.93s/it]
+Multi-thread loading shards: 100% Completed | 14/14 [00:39<00:00,  2.80s/it]
 
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:25:21[0m [90m[pipeline_minimax_h3_image.py:591][0m MiniMax-H3-Image: 6 fused PDD output heads loaded from /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image/pdd_fused_heads.safetensors
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:25:21[0m [90m[pipeline_minimax_h3_image.py:591][0m MiniMax-H3-Image: 6 fused PDD output heads loaded from /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image/pdd_fused_heads.safetensors
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:25:21[0m [90m[pipeline_minimax_h3_image.py:591][0m MiniMax-H3-Image: 6 fused PDD output heads loaded from /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image/pdd_fused_heads.safetensors
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:25:21[0m [90m[pipeline_minimax_h3_image.py:591][0m MiniMax-H3-Image: 6 fused PDD output heads loaded from /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image/pdd_fused_heads.safetensors
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [33mWARNING[0m [90m12-08 16:25:21[0m [90m[torch_utils.py:289][0m OMP_NUM_THREADS=12 is set; leaving Torch threads at 12 for serving. Multi-threaded torch CPU ops during serving can degrade performance through spin-wait contention and cgroup CPU-quota throttling.
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:25:21[0m [90m[diffusers_loader.py:1268][0m Loading weights took 79.07 seconds
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:25:22[0m [90m[diffusion_model_runner.py:481][0m Model loading took 2.1766 GiB and 94.556373 seconds
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:25:22[0m [90m[diffusion_model_runner.py:487][0m Model runner: Model loaded successfully.
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:25:22[0m [90m[diffusion_model_runner.py:481][0m Model loading took 2.1766 GiB and 94.556980 seconds
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:25:22[0m [90m[diffusion_model_runner.py:487][0m Model runner: Model loaded successfully.
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:25:22[0m [90m[diffusion_model_runner.py:481][0m Model loading took 2.1766 GiB and 94.563846 seconds
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:25:22[0m [90m[diffusion_model_runner.py:487][0m Model runner: Model loaded successfully.
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:25:22[0m [90m[diffusion_model_runner.py:481][0m Model loading took 2.1766 GiB and 94.570921 seconds
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:25:22[0m [90m[diffusion_model_runner.py:487][0m Model runner: Model loaded successfully.
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:25:22[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:25:22[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:25:22[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:25:22[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:25:23[0m [90m[layerwise_backend.py:363][0m Enabled rank-local layerwise offload for encoder text_encoder (77 blocks across 2 stacks)
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:25:23[0m [90m[layerwise_backend.py:363][0m Enabled rank-local layerwise offload for encoder text_encoder (77 blocks across 2 stacks)
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:25:23[0m [90m[component_utils.py:156][0m Prepared text_encoder for pipeline-managed staged offload
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:25:23[0m [90m[component_utils.py:156][0m Prepared text_encoder for pipeline-managed staged offload
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:25:23[0m [90m[layerwise_backend.py:363][0m Enabled rank-local layerwise offload for encoder text_encoder (77 blocks across 2 stacks)
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:25:23[0m [90m[layerwise_backend.py:363][0m Enabled rank-local layerwise offload for encoder text_encoder (77 blocks across 2 stacks)
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:25:23[0m [90m[component_utils.py:156][0m Prepared text_encoder for pipeline-managed staged offload
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:25:23[0m [90m[component_utils.py:156][0m Prepared text_encoder for pipeline-managed staged offload
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:25:25[0m [90m[layerwise_backend.py:454][0m Applying layer-wise offloading on ['transformer']
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [33mWARNING[0m [90m12-08 16:25:25[0m [90m[diffusion_model_runner.py:543][0m Model runner: Platform npu does not support torch inductor, skipping torch.compile.
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:25:25[0m [90m[diffusion_model_runner.py:596][0m Model runner: Initialization complete.
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:25:25[0m [90m[layerwise_backend.py:454][0m Applying layer-wise offloading on ['transformer']
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [33mWARNING[0m [90m12-08 16:25:25[0m [90m[diffusion_model_runner.py:543][0m Model runner: Platform npu does not support torch inductor, skipping torch.compile.
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:25:25[0m [90m[diffusion_model_runner.py:596][0m Model runner: Initialization complete.
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:25:25[0m [90m[layerwise_backend.py:454][0m Applying layer-wise offloading on ['transformer']
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [33mWARNING[0m [90m12-08 16:25:25[0m [90m[diffusion_model_runner.py:543][0m Model runner: Platform npu does not support torch inductor, skipping torch.compile.
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:25:25[0m [90m[diffusion_model_runner.py:596][0m Model runner: Initialization complete.
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:25:25[0m [90m[layerwise_backend.py:454][0m Applying layer-wise offloading on ['transformer']
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [33mWARNING[0m [90m12-08 16:25:25[0m [90m[diffusion_model_runner.py:543][0m Model runner: Platform npu does not support torch inductor, skipping torch.compile.
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:25:25[0m [90m[diffusion_model_runner.py:596][0m Model runner: Initialization complete.
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [33mWARNING[0m [90m12-08 16:25:26[0m [90m[gpu_memory_utils.py:88][0m NVML init failed, will use profiling fallback: NVML Shared Library Not Found
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [33mWARNING[0m [90m12-08 16:25:26[0m [90m[gpu_memory_utils.py:88][0m NVML init failed, will use profiling fallback: NVML Shared Library Not Found
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[manager.py:233][0m Initializing LoRAManager: device=npu:0, dtype=torch.bfloat16, max_cached_adapters=1, static_lora_path=None
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_worker.py:545][0m Worker 0: Initialization complete.
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_worker.py:2503][0m Worker 0: Scheduler loop started.
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_worker.py:2330][0m Worker 0 ready to receive requests via shared memory
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[manager.py:233][0m Initializing LoRAManager: device=npu:3, dtype=torch.bfloat16, max_cached_adapters=1, static_lora_path=None
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_worker.py:545][0m Worker 3: Initialization complete.
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_worker.py:2503][0m Worker 3: Scheduler loop started.
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_worker.py:2330][0m Worker 3 ready to receive requests via shared memory
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [33mWARNING[0m [90m12-08 16:25:26[0m [90m[gpu_memory_utils.py:88][0m NVML init failed, will use profiling fallback: NVML Shared Library Not Found
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[manager.py:233][0m Initializing LoRAManager: device=npu:2, dtype=torch.bfloat16, max_cached_adapters=1, static_lora_path=None
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [33mWARNING[0m [90m12-08 16:25:26[0m [90m[gpu_memory_utils.py:88][0m NVML init failed, will use profiling fallback: NVML Shared Library Not Found
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_worker.py:545][0m Worker 2: Initialization complete.
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_worker.py:2503][0m Worker 2: Scheduler loop started.
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_worker.py:2330][0m Worker 2 ready to receive requests via shared memory
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[manager.py:233][0m Initializing LoRAManager: device=npu:1, dtype=torch.bfloat16, max_cached_adapters=1, static_lora_path=None
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_worker.py:545][0m Worker 1: Initialization complete.
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_worker.py:2503][0m Worker 1: Scheduler loop started.
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_worker.py:2330][0m Worker 1 ready to receive requests via shared memory
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[multiproc_executor.py:921][0m Async result pump started for 4 worker queue(s)
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_engine.py:531][0m [RequestBatch] engine init max_num_seqs=1 max_wait_ms=0.0
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:25:26[0m [90m[diffusion_engine.py:2091][0m dummy run to warm up the model
-[rank2]:[W1208 16:26:09.690847468 TensorFactories.cpp:423] Warning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (function operator())
-[rank1]:[W1208 16:26:09.691000154 TensorFactories.cpp:423] Warning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (function operator())
-[rank0]:[W1208 16:26:09.691147279 TensorFactories.cpp:423] Warning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (function operator())
-[rank3]:[W1208 16:26:09.691292244 TensorFactories.cpp:423] Warning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (function operator())
-  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:08<00:08,  8.96s/it]100%|██████████| 2/2 [00:09<00:00,  4.08s/it]100%|██████████| 2/2 [00:09<00:00,  4.82s/it]
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:29:45[0m [90m[pipeline_minimax_h3_image.py:591][0m MiniMax-H3-Image: 6 fused PDD output heads loaded from /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image/pdd_fused_heads.safetensors
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:29:45[0m [90m[pipeline_minimax_h3_image.py:591][0m MiniMax-H3-Image: 6 fused PDD output heads loaded from /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image/pdd_fused_heads.safetensors
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:29:45[0m [90m[pipeline_minimax_h3_image.py:591][0m MiniMax-H3-Image: 6 fused PDD output heads loaded from /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image/pdd_fused_heads.safetensors
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:29:45[0m [90m[pipeline_minimax_h3_image.py:591][0m MiniMax-H3-Image: 6 fused PDD output heads loaded from /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image/pdd_fused_heads.safetensors
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [33mWARNING[0m [90m12-08 23:29:45[0m [90m[torch_utils.py:289][0m OMP_NUM_THREADS=12 is set; leaving Torch threads at 12 for serving. Multi-threaded torch CPU ops during serving can degrade performance through spin-wait contention and cgroup CPU-quota throttling.
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:29:45[0m [90m[diffusers_loader.py:1268][0m Loading weights took 81.16 seconds
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:29:46[0m [90m[diffusion_model_runner.py:481][0m Model loading took 2.1766 GiB and 96.611620 seconds
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:29:46[0m [90m[diffusion_model_runner.py:487][0m Model runner: Model loaded successfully.
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:29:46[0m [90m[diffusion_model_runner.py:481][0m Model loading took 2.1766 GiB and 96.578744 seconds
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:29:46[0m [90m[diffusion_model_runner.py:487][0m Model runner: Model loaded successfully.
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:29:46[0m [90m[diffusion_model_runner.py:481][0m Model loading took 2.1766 GiB and 96.642462 seconds
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:29:46[0m [90m[diffusion_model_runner.py:487][0m Model runner: Model loaded successfully.
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:29:46[0m [90m[diffusion_model_runner.py:481][0m Model loading took 2.1766 GiB and 96.628306 seconds
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:29:46[0m [90m[diffusion_model_runner.py:487][0m Model runner: Model loaded successfully.
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:29:46[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:29:46[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:29:46[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:29:46[0m [90m[__init__.py:187][0m Enabling offloader backend: LayerWiseOffloadBackend
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:29:47[0m [90m[layerwise_backend.py:363][0m Enabled rank-local layerwise offload for encoder text_encoder (77 blocks across 2 stacks)
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:29:47[0m [90m[component_utils.py:156][0m Prepared text_encoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:29:47[0m [90m[layerwise_backend.py:363][0m Enabled rank-local layerwise offload for encoder text_encoder (77 blocks across 2 stacks)
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:29:47[0m [90m[component_utils.py:156][0m Prepared text_encoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:29:47[0m [90m[layerwise_backend.py:363][0m Enabled rank-local layerwise offload for encoder text_encoder (77 blocks across 2 stacks)
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:29:47[0m [90m[component_utils.py:156][0m Prepared text_encoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:29:47[0m [90m[layerwise_backend.py:363][0m Enabled rank-local layerwise offload for encoder text_encoder (77 blocks across 2 stacks)
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:29:47[0m [90m[component_utils.py:156][0m Prepared text_encoder for pipeline-managed staged offload
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:29:49[0m [90m[layerwise_backend.py:454][0m Applying layer-wise offloading on ['transformer']
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [33mWARNING[0m [90m12-08 23:29:49[0m [90m[diffusion_model_runner.py:543][0m Model runner: Platform npu does not support torch inductor, skipping torch.compile.
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:29:49[0m [90m[diffusion_model_runner.py:596][0m Model runner: Initialization complete.
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:29:49[0m [90m[layerwise_backend.py:454][0m Applying layer-wise offloading on ['transformer']
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [33mWARNING[0m [90m12-08 23:29:49[0m [90m[diffusion_model_runner.py:543][0m Model runner: Platform npu does not support torch inductor, skipping torch.compile.
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:29:49[0m [90m[diffusion_model_runner.py:596][0m Model runner: Initialization complete.
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:29:49[0m [90m[layerwise_backend.py:454][0m Applying layer-wise offloading on ['transformer']
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [33mWARNING[0m [90m12-08 23:29:49[0m [90m[diffusion_model_runner.py:543][0m Model runner: Platform npu does not support torch inductor, skipping torch.compile.
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:29:49[0m [90m[diffusion_model_runner.py:596][0m Model runner: Initialization complete.
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:29:49[0m [90m[layerwise_backend.py:454][0m Applying layer-wise offloading on ['transformer']
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [33mWARNING[0m [90m12-08 23:29:49[0m [90m[diffusion_model_runner.py:543][0m Model runner: Platform npu does not support torch inductor, skipping torch.compile.
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:29:49[0m [90m[diffusion_model_runner.py:596][0m Model runner: Initialization complete.
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [33mWARNING[0m [90m12-08 23:29:50[0m [90m[gpu_memory_utils.py:88][0m NVML init failed, will use profiling fallback: NVML Shared Library Not Found
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[manager.py:233][0m Initializing LoRAManager: device=npu:2, dtype=torch.bfloat16, max_cached_adapters=1, static_lora_path=None
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_worker.py:545][0m Worker 2: Initialization complete.
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_worker.py:2503][0m Worker 2: Scheduler loop started.
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_worker.py:2330][0m Worker 2 ready to receive requests via shared memory
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [33mWARNING[0m [90m12-08 23:29:50[0m [90m[gpu_memory_utils.py:88][0m NVML init failed, will use profiling fallback: NVML Shared Library Not Found
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [33mWARNING[0m [90m12-08 23:29:50[0m [90m[gpu_memory_utils.py:88][0m NVML init failed, will use profiling fallback: NVML Shared Library Not Found
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[manager.py:233][0m Initializing LoRAManager: device=npu:3, dtype=torch.bfloat16, max_cached_adapters=1, static_lora_path=None
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_worker.py:545][0m Worker 3: Initialization complete.
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_worker.py:2503][0m Worker 3: Scheduler loop started.
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_worker.py:2330][0m Worker 3 ready to receive requests via shared memory
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[manager.py:233][0m Initializing LoRAManager: device=npu:0, dtype=torch.bfloat16, max_cached_adapters=1, static_lora_path=None
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_worker.py:545][0m Worker 0: Initialization complete.
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_worker.py:2503][0m Worker 0: Scheduler loop started.
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_worker.py:2330][0m Worker 0 ready to receive requests via shared memory
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [33mWARNING[0m [90m12-08 23:29:50[0m [90m[gpu_memory_utils.py:88][0m NVML init failed, will use profiling fallback: NVML Shared Library Not Found
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[manager.py:233][0m Initializing LoRAManager: device=npu:1, dtype=torch.bfloat16, max_cached_adapters=1, static_lora_path=None
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_worker.py:545][0m Worker 1: Initialization complete.
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_worker.py:2503][0m Worker 1: Scheduler loop started.
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_worker.py:2330][0m Worker 1 ready to receive requests via shared memory
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[multiproc_executor.py:921][0m Async result pump started for 4 worker queue(s)
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_engine.py:531][0m [RequestBatch] engine init max_num_seqs=1 max_wait_ms=0.0
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:29:50[0m [90m[diffusion_engine.py:2091][0m dummy run to warm up the model
+[rank3]:[W1208 23:30:33.633380331 TensorFactories.cpp:423] Warning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (function operator())
+[rank1]:[W1208 23:30:33.633380511 TensorFactories.cpp:423] Warning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (function operator())
+[rank0]:[W1208 23:30:33.633414692 TensorFactories.cpp:423] Warning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (function operator())
+[rank2]:[W1208 23:30:33.633596488 TensorFactories.cpp:423] Warning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (function operator())
+  0%|          | 0/2 [00:00<?, ?it/s][0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:31:41[0m [90m[indexed_modulation.py:408][0m NPU modulation kernel: part 'ascend910_9382' uses the tiled kernel
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:31:41[0m [90m[indexed_modulation.py:408][0m NPU modulation kernel: part 'ascend910_9382' uses the tiled kernel
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:31:41[0m [90m[indexed_modulation.py:408][0m NPU modulation kernel: part 'ascend910_9382' uses the tiled kernel
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:31:42[0m [90m[indexed_modulation.py:408][0m NPU modulation kernel: part 'ascend910_9382' uses the tiled kernel
+ 50%|█████     | 1/2 [02:43<02:43, 163.21s/it]100%|██████████| 2/2 [02:43<00:00, 67.58s/it] 100%|██████████| 2/2 [02:43<00:00, 81.93s/it]
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = float, weight dtype = c10::BFloat16, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
   return torch.rms_norm(input, normalized_shape, weight, eps)
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = float, weight dtype = c10::BFloat16, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
@@ -320,172 +331,172 @@ FlashInfer ring kernels are unavailable. Reason: No module named 'flashinfer'
   return torch.rms_norm(input, normalized_shape, weight, eps)
 /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch/nn/functional.py:2954: UserWarning: Mismatch dtype between input and weight: input dtype = float, weight dtype = c10::BFloat16, Cannot dispatch to fused implementation. (Triggered internally at /pytorch/aten/src/ATen/native/layer_norm.cpp:344.)
   return torch.rms_norm(input, normalized_shape, weight, eps)
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:26:35[0m [90m[graph_tools.py:207][0m MiniMax H3 image VAE tile captured NPUGraph 1/4 for decode
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:26:35[0m [90m[graph_tools.py:207][0m MiniMax H3 image VAE tile captured NPUGraph 1/4 for decode
-[0;36m(DiffusionWorker_TP1 pid=428316)[0;0m [32mINFO[0m [90m12-08 16:26:35[0m [90m[graph_tools.py:167][0m MiniMax H3 image VAE tile started NPUGraph replay
-[0;36m(DiffusionWorker_TP2 pid=428317)[0;0m [32mINFO[0m [90m12-08 16:26:35[0m [90m[graph_tools.py:167][0m MiniMax H3 image VAE tile started NPUGraph replay
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:26:35[0m [90m[graph_tools.py:207][0m MiniMax H3 image VAE tile captured NPUGraph 1/4 for decode
-[0;36m(DiffusionWorker_TP0 pid=428315)[0;0m [32mINFO[0m [90m12-08 16:26:35[0m [90m[graph_tools.py:167][0m MiniMax H3 image VAE tile started NPUGraph replay
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:26:35[0m [90m[graph_tools.py:207][0m MiniMax H3 image VAE tile captured NPUGraph 1/4 for decode
-[0;36m(DiffusionWorker_TP3 pid=428318)[0;0m [32mINFO[0m [90m12-08 16:26:35[0m [90m[graph_tools.py:167][0m MiniMax H3 image VAE tile started NPUGraph replay
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:37[0m [90m[inline_stage_diffusion_client.py:83][0m [InlineStageDiffusionClient] stage-0 [rep-0] initialized inline (max_num_seqs=1)
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:37[0m [90m[stage_runtime.py:1510][0m [StageRuntime] Stage 0 replica 0 initialized (diffusion)
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:37[0m [90m[orchestrator.py:663][0m [Orchestrator] Starting event loop
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:37[0m [90m[orchestrator.py:1832][0m [Orchestrator] Event-driven orchestration loop enabled (VLLM_OMNI_EVENT_DRIVEN_ORCH): 0 LLM replica readers, 1 diffusion pollers
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:37[0m [90m[omni_engine_base.py:421][0m [OmniEngine] Orchestrator ready with 1 stages
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:37[0m [90m[omni_base.py:241][0m [AsyncOmni] AsyncOmniEngine initialized in 429.54 seconds
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:37[0m [90m[omni_base.py:259][0m [AsyncOmni] Initialized with 1 stages for model /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[api_server.py:1109][0m Detected diffusion mode (1 diffusion stage(s))
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[api_server.py:1115][0m Supported tasks: {'x2i'}
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[serving.py:109][0m Robot OpenPI serving disabled for model MiniMaxAI/MiniMax-H3-Image
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[api_server.py:1233][0m Pure diffusion API server initialized for model: MiniMaxAI/MiniMax-H3-Image
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[api_server.py:584][0m Starting vLLM API server without a frontend LLM configuration on http://127.0.0.1:18089
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:188][0m Available routes are:
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /openapi.json, Methods: GET, HEAD
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /docs, Methods: GET, HEAD
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /docs/oauth2-redirect, Methods: GET, HEAD
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /redoc, Methods: GET, HEAD
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /load, Methods: GET
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /version, Methods: GET
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /kv_event_sources, Methods: GET
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /metrics, Methods: GET
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /set_metrics_level, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/systemone, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/decisions, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /ping, Methods: GET
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /ping, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /invocations, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/chat/completions, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/chat/completions/batch, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/audio/speech, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/audio/speech/batch, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/audio/generate, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/audio/voices, Methods: GET
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/audio/voices, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/audio/voices/{name}, Methods: DELETE
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions/{session_id}/step, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions/{session_id}/reset, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions/{session_id}/close, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions/{session_id}/status, Methods: GET
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /health, Methods: GET
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/models, Methods: GET
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/images/generations, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/images/edits, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/images/segmentations, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/videos/segmentations, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/videos/depth, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/videos/bodies, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/videos, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/videos/sync, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/videos, Methods: GET
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/videos/{video_id}, Methods: GET
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/videos/{video_id}, Methods: DELETE
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/videos/{video_id}/content, Methods: GET
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/omni/sleep, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/omni/wakeup, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:197][0m Route: /v1/run, Methods: POST
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:208][0m Route: /v1/audio/speech/stream, Endpoint: streaming_speech
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:208][0m Route: /v1/video/chat/stream, Endpoint: streaming_video_chat
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:208][0m Route: /v1/realtime/video, Endpoint: streaming_video_output
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:208][0m Route: /v1/realtime, Endpoint: realtime_websocket
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:208][0m Route: /v1/duplex, Endpoint: duplex_websocket
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:26:38[0m [90m[launcher.py:208][0m Route: /v1/realtime/robot/openpi, Endpoint: realtime_robot_openpi
-INFO:     Started server process [427954]
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:33:33[0m [90m[graph_tools.py:207][0m MiniMax H3 image VAE tile captured NPUGraph 1/4 for decode
+[0;36m(DiffusionWorker_TP1 pid=480357)[0;0m [32mINFO[0m [90m12-08 23:33:33[0m [90m[graph_tools.py:167][0m MiniMax H3 image VAE tile started NPUGraph replay
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:33:33[0m [90m[graph_tools.py:207][0m MiniMax H3 image VAE tile captured NPUGraph 1/4 for decode
+[0;36m(DiffusionWorker_TP3 pid=480359)[0;0m [32mINFO[0m [90m12-08 23:33:33[0m [90m[graph_tools.py:167][0m MiniMax H3 image VAE tile started NPUGraph replay
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:33:34[0m [90m[graph_tools.py:207][0m MiniMax H3 image VAE tile captured NPUGraph 1/4 for decode
+[0;36m(DiffusionWorker_TP0 pid=480356)[0;0m [32mINFO[0m [90m12-08 23:33:34[0m [90m[graph_tools.py:167][0m MiniMax H3 image VAE tile started NPUGraph replay
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:33:34[0m [90m[graph_tools.py:207][0m MiniMax H3 image VAE tile captured NPUGraph 1/4 for decode
+[0;36m(DiffusionWorker_TP2 pid=480358)[0;0m [32mINFO[0m [90m12-08 23:33:34[0m [90m[graph_tools.py:167][0m MiniMax H3 image VAE tile started NPUGraph replay
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:36[0m [90m[inline_stage_diffusion_client.py:83][0m [InlineStageDiffusionClient] stage-0 [rep-0] initialized inline (max_num_seqs=1)
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:36[0m [90m[stage_runtime.py:1510][0m [StageRuntime] Stage 0 replica 0 initialized (diffusion)
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:36[0m [90m[orchestrator.py:663][0m [Orchestrator] Starting event loop
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:36[0m [90m[orchestrator.py:1832][0m [Orchestrator] Event-driven orchestration loop enabled (VLLM_OMNI_EVENT_DRIVEN_ORCH): 0 LLM replica readers, 1 diffusion pollers
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:36[0m [90m[omni_engine_base.py:421][0m [OmniEngine] Orchestrator ready with 1 stages
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:36[0m [90m[omni_base.py:241][0m [AsyncOmni] AsyncOmniEngine initialized in 577.10 seconds
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:36[0m [90m[omni_base.py:259][0m [AsyncOmni] Initialized with 1 stages for model /home/ea-techdata-yyjs-arvr-offline-1/aialgo/models_hub/MiniMax/MiniMax-H3-Image
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[api_server.py:1109][0m Detected diffusion mode (1 diffusion stage(s))
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[api_server.py:1115][0m Supported tasks: {'x2i'}
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[serving.py:109][0m Robot OpenPI serving disabled for model MiniMaxAI/MiniMax-H3-Image
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[api_server.py:1233][0m Pure diffusion API server initialized for model: MiniMaxAI/MiniMax-H3-Image
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[api_server.py:584][0m Starting vLLM API server without a frontend LLM configuration on http://127.0.0.1:18089
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:188][0m Available routes are:
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /openapi.json, Methods: GET, HEAD
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /docs, Methods: GET, HEAD
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /docs/oauth2-redirect, Methods: GET, HEAD
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /redoc, Methods: GET, HEAD
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /load, Methods: GET
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /version, Methods: GET
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /kv_event_sources, Methods: GET
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /metrics, Methods: GET
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /set_metrics_level, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/systemone, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/decisions, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /ping, Methods: GET
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /ping, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /invocations, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/chat/completions, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/chat/completions/batch, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/audio/speech, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/audio/speech/batch, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/audio/generate, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/audio/voices, Methods: GET
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/audio/voices, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/audio/voices/{name}, Methods: DELETE
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions/{session_id}/step, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions/{session_id}/reset, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions/{session_id}/close, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/realtime/sessions/{session_id}/status, Methods: GET
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /health, Methods: GET
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/models, Methods: GET
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/images/generations, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/images/edits, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/images/segmentations, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/videos/segmentations, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/videos/depth, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/videos/bodies, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/videos, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/videos/sync, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/videos, Methods: GET
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/videos/{video_id}, Methods: GET
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/videos/{video_id}, Methods: DELETE
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/videos/{video_id}/content, Methods: GET
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/omni/sleep, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/omni/wakeup, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:197][0m Route: /v1/run, Methods: POST
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:208][0m Route: /v1/audio/speech/stream, Endpoint: streaming_speech
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:208][0m Route: /v1/video/chat/stream, Endpoint: streaming_video_chat
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:208][0m Route: /v1/realtime/video, Endpoint: streaming_video_output
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:208][0m Route: /v1/realtime, Endpoint: realtime_websocket
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:208][0m Route: /v1/duplex, Endpoint: duplex_websocket
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:33:37[0m [90m[launcher.py:208][0m Route: /v1/realtime/robot/openpi, Endpoint: realtime_robot_openpi
+INFO:     Started server process [479863]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.
-INFO:     127.0.0.1:42972 - "GET /health HTTP/1.1" 200 OK
-INFO:     127.0.0.1:42986 - "GET /health HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.56s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.52s/it] 50%|█████     | 3/6 [00:04<00:04,  1.56s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.58s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.58s/it]100%|██████████| 6/6 [00:09<00:00,  1.56s/it]100%|██████████| 6/6 [00:09<00:00,  1.56s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:27:02[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-985295711c5d859d-8143f7fe total=14.68s engine=14.68s stages=[0:14.68s]
-INFO:     127.0.0.1:37928 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:06,  1.33s/it] 33%|███▎      | 2/6 [00:02<00:05,  1.33s/it] 50%|█████     | 3/6 [00:03<00:03,  1.32s/it] 67%|██████▋   | 4/6 [00:05<00:02,  1.32s/it] 83%|████████▎ | 5/6 [00:06<00:01,  1.32s/it]100%|██████████| 6/6 [00:07<00:00,  1.32s/it]100%|██████████| 6/6 [00:07<00:00,  1.32s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:27:14[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-ad2b1ff855a4bccc-88a79f39 total=11.81s engine=11.81s stages=[0:11.81s]
-INFO:     127.0.0.1:47958 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.98s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.96s/it] 50%|█████     | 3/6 [00:05<00:05,  1.97s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.96s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.95s/it]100%|██████████| 6/6 [00:11<00:00,  1.97s/it]100%|██████████| 6/6 [00:11<00:00,  1.96s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:27:30[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-971d2863130a4c8a-bd21e4f0 total=16.84s engine=16.84s stages=[0:16.84s]
-INFO:     127.0.0.1:33110 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.51s/it] 33%|███▎      | 2/6 [00:02<00:05,  1.50s/it] 50%|█████     | 3/6 [00:04<00:04,  1.49s/it] 67%|██████▋   | 4/6 [00:05<00:03,  1.50s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:27:44[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-b8bb7e5b4ebfdce9-9c9e77dc total=13.32s engine=13.32s stages=[0:13.32s]
-INFO:     127.0.0.1:43306 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:10,  2.05s/it] 33%|███▎      | 2/6 [00:04<00:07,  2.00s/it] 50%|█████     | 3/6 [00:05<00:05,  1.99s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.98s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.98s/it]100%|██████████| 6/6 [00:11<00:00,  1.98s/it]100%|██████████| 6/6 [00:11<00:00,  1.99s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:28:02[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-85859d01986c8f61-99db988c total=17.44s engine=17.44s stages=[0:17.44s]
-INFO:     127.0.0.1:47910 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.51s/it] 33%|███▎      | 2/6 [00:02<00:05,  1.50s/it] 50%|█████     | 3/6 [00:04<00:04,  1.49s/it] 67%|██████▋   | 4/6 [00:05<00:02,  1.50s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:28:15[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-899e0123d4cbd6c1-9b0b6431 total=13.38s engine=13.38s stages=[0:13.38s]
-INFO:     127.0.0.1:49404 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.50s/it] 33%|███▎      | 2/6 [00:02<00:05,  1.50s/it] 50%|█████     | 3/6 [00:04<00:04,  1.49s/it] 67%|██████▋   | 4/6 [00:05<00:02,  1.49s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:28:29[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-961610e4e80f603e-a904deb3 total=13.14s engine=13.14s stages=[0:13.14s]
-INFO:     127.0.0.1:49234 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.60s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.57s/it] 50%|█████     | 3/6 [00:04<00:04,  1.56s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.57s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.56s/it]100%|██████████| 6/6 [00:09<00:00,  1.56s/it]100%|██████████| 6/6 [00:09<00:00,  1.57s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:28:43[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-bd4336d329c79c85-a4973877 total=13.88s engine=13.88s stages=[0:13.88s]
-INFO:     127.0.0.1:52170 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.94s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.92s/it] 50%|█████     | 3/6 [00:05<00:05,  1.93s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.92s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.92s/it]100%|██████████| 6/6 [00:11<00:00,  1.92s/it]100%|██████████| 6/6 [00:11<00:00,  1.92s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:28:59[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-8ba58d6caa9feb0d-8acc90c8 total=16.63s engine=16.63s stages=[0:16.63s]
-INFO:     127.0.0.1:44850 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.55s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.52s/it] 50%|█████     | 3/6 [00:04<00:04,  1.51s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.52s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.51s/it]100%|██████████| 6/6 [00:09<00:00,  1.51s/it]100%|██████████| 6/6 [00:09<00:00,  1.52s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:29:13[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-b2368a48fcd2f774-93fe7f62 total=13.53s engine=13.53s stages=[0:13.53s]
-INFO:     127.0.0.1:59500 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:08,  1.79s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.77s/it] 50%|█████     | 3/6 [00:05<00:05,  1.78s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.77s/it] 83%|████████▎ | 5/6 [00:08<00:01,  1.76s/it]100%|██████████| 6/6 [00:10<00:00,  1.77s/it]100%|██████████| 6/6 [00:10<00:00,  1.77s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:29:28[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-b1535257a9cbc5bc-ab50520b total=15.36s engine=15.36s stages=[0:15.36s]
-INFO:     127.0.0.1:48392 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:06,  1.40s/it] 33%|███▎      | 2/6 [00:02<00:05,  1.37s/it] 50%|█████     | 3/6 [00:04<00:04,  1.36s/it] 67%|██████▋   | 4/6 [00:05<00:02,  1.37s/it] 83%|████████▎ | 5/6 [00:06<00:01,  1.36s/it]100%|██████████| 6/6 [00:08<00:00,  1.36s/it]100%|██████████| 6/6 [00:08<00:00,  1.37s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:29:41[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-9eeab5872f1e3182-b74ea367 total=12.22s engine=12.22s stages=[0:12.22s]
-INFO:     127.0.0.1:56650 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:10,  2.19s/it] 33%|███▎      | 2/6 [00:04<00:08,  2.17s/it] 50%|█████     | 3/6 [00:06<00:06,  2.17s/it] 67%|██████▋   | 4/6 [00:08<00:04,  2.16s/it] 83%|████████▎ | 5/6 [00:10<00:02,  2.17s/it]100%|██████████| 6/6 [00:13<00:00,  2.17s/it]100%|██████████| 6/6 [00:13<00:00,  2.17s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:29:59[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-9cb812ed5b487218-82ea64fd total=18.64s engine=18.64s stages=[0:18.64s]
-INFO:     127.0.0.1:35450 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:13,  2.70s/it] 33%|███▎      | 2/6 [00:05<00:10,  2.58s/it] 50%|█████     | 3/6 [00:07<00:07,  2.53s/it] 67%|██████▋   | 4/6 [00:10<00:05,  2.51s/it] 83%|████████▎ | 5/6 [00:12<00:02,  2.50s/it]100%|██████████| 6/6 [00:15<00:00,  2.49s/it]100%|██████████| 6/6 [00:15<00:00,  2.51s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:30:21[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-9f55a77348a9c0c4-bbee9f18 total=21.34s engine=21.34s stages=[0:21.33s]
-INFO:     127.0.0.1:54494 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.53s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.51s/it] 50%|█████     | 3/6 [00:04<00:04,  1.50s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.50s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.50s/it]100%|██████████| 6/6 [00:09<00:00,  1.50s/it]100%|██████████| 6/6 [00:09<00:00,  1.50s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:30:34[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-a9fc43d05e37a62c-a02a05ab total=13.31s engine=13.31s stages=[0:13.31s]
-INFO:     127.0.0.1:49572 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.82s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.80s/it] 50%|█████     | 3/6 [00:05<00:05,  1.80s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.80s/it] 83%|████████▎ | 5/6 [00:08<00:01,  1.79s/it]100%|██████████| 6/6 [00:10<00:00,  1.80s/it]100%|██████████| 6/6 [00:10<00:00,  1.80s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:30:50[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-adbed63ca41ef260-a7a36bb8 total=15.82s engine=15.82s stages=[0:15.82s]
-INFO:     127.0.0.1:55636 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:08,  1.73s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.72s/it] 50%|█████     | 3/6 [00:05<00:05,  1.72s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.71s/it] 83%|████████▎ | 5/6 [00:08<00:01,  1.71s/it]100%|██████████| 6/6 [00:10<00:00,  1.71s/it]100%|██████████| 6/6 [00:10<00:00,  1.72s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:31:05[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-b6d38781592b0c30-b07bc793 total=15.02s engine=15.02s stages=[0:15.02s]
-INFO:     127.0.0.1:52058 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.89s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.87s/it] 50%|█████     | 3/6 [00:05<00:05,  1.87s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.87s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.86s/it]100%|██████████| 6/6 [00:11<00:00,  1.87s/it]100%|██████████| 6/6 [00:11<00:00,  1.87s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:31:22[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-a0d784db93962619-b10b2047 total=16.58s engine=16.58s stages=[0:16.58s]
-INFO:     127.0.0.1:55256 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.52s/it] 33%|███▎      | 2/6 [00:03<00:05,  1.50s/it] 50%|█████     | 3/6 [00:04<00:04,  1.49s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.50s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.50s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.50s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:31:35[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-ac4a27c568e0e060-ab9c35e3 total=13.33s engine=13.33s stages=[0:13.33s]
-INFO:     127.0.0.1:52952 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.56s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.53s/it] 50%|█████     | 3/6 [00:04<00:04,  1.52s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.52s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.52s/it]100%|██████████| 6/6 [00:09<00:00,  1.51s/it]100%|██████████| 6/6 [00:09<00:00,  1.52s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:31:49[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-824c0a9685938b5e-8f7f98bf total=13.53s engine=13.53s stages=[0:13.53s]
-INFO:     127.0.0.1:57292 - "POST /v1/images/edits HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36966 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36974 - "GET /health HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.59s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.53s/it] 50%|█████     | 3/6 [00:04<00:04,  1.57s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.58s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.56s/it]100%|██████████| 6/6 [00:09<00:00,  1.58s/it]100%|██████████| 6/6 [00:09<00:00,  1.57s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:34:03[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-9038a2c3270f7da6-ad9b3f00 total=14.76s engine=14.76s stages=[0:14.76s]
+INFO:     127.0.0.1:36986 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:06,  1.33s/it] 33%|███▎      | 2/6 [00:02<00:05,  1.32s/it] 50%|█████     | 3/6 [00:03<00:03,  1.32s/it] 67%|██████▋   | 4/6 [00:05<00:02,  1.32s/it] 83%|████████▎ | 5/6 [00:06<00:01,  1.32s/it]100%|██████████| 6/6 [00:07<00:00,  1.32s/it]100%|██████████| 6/6 [00:07<00:00,  1.32s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:34:15[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-9329c1c1d79ed50c-a951d35e total=11.82s engine=11.82s stages=[0:11.82s]
+INFO:     127.0.0.1:39708 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.96s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.95s/it] 50%|█████     | 3/6 [00:05<00:05,  1.95s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.95s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.95s/it]100%|██████████| 6/6 [00:11<00:00,  1.95s/it]100%|██████████| 6/6 [00:11<00:00,  1.95s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:34:32[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-a73e7ead7586573c-baa35ffc total=16.76s engine=16.76s stages=[0:16.76s]
+INFO:     127.0.0.1:43458 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.51s/it] 33%|███▎      | 2/6 [00:02<00:05,  1.49s/it] 50%|█████     | 3/6 [00:04<00:04,  1.49s/it] 67%|██████▋   | 4/6 [00:05<00:02,  1.49s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:34:46[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-8c23cf99439a41b9-97cf08c4 total=13.34s engine=13.34s stages=[0:13.34s]
+INFO:     127.0.0.1:39946 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.99s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.97s/it] 50%|█████     | 3/6 [00:05<00:05,  1.98s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.98s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.97s/it]100%|██████████| 6/6 [00:11<00:00,  1.98s/it]100%|██████████| 6/6 [00:11<00:00,  1.98s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:35:04[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-804a101a8486bbe2-85e0dcd3 total=17.29s engine=17.29s stages=[0:17.29s]
+INFO:     127.0.0.1:56186 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.50s/it] 33%|███▎      | 2/6 [00:02<00:05,  1.49s/it] 50%|█████     | 3/6 [00:04<00:04,  1.49s/it] 67%|██████▋   | 4/6 [00:05<00:02,  1.49s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:35:17[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-bb722a9b8bd5e0a8-94756446 total=13.28s engine=13.28s stages=[0:13.28s]
+INFO:     127.0.0.1:49582 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.50s/it] 33%|███▎      | 2/6 [00:02<00:05,  1.49s/it] 50%|█████     | 3/6 [00:04<00:04,  1.48s/it] 67%|██████▋   | 4/6 [00:05<00:02,  1.49s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.48s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:35:30[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-bbd765e62713a1c9-a1ea78d5 total=13.11s engine=13.11s stages=[0:13.11s]
+INFO:     127.0.0.1:57312 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.57s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.56s/it] 50%|█████     | 3/6 [00:04<00:04,  1.56s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.56s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.56s/it]100%|██████████| 6/6 [00:09<00:00,  1.56s/it]100%|██████████| 6/6 [00:09<00:00,  1.56s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:35:44[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-be810a9808b4aa53-9e28aa03 total=13.77s engine=13.77s stages=[0:13.77s]
+INFO:     127.0.0.1:34636 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.93s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.92s/it] 50%|█████     | 3/6 [00:05<00:05,  1.92s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.92s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.91s/it]100%|██████████| 6/6 [00:11<00:00,  1.92s/it]100%|██████████| 6/6 [00:11<00:00,  1.92s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:36:01[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-a49dba2ec92f77d7-a5a0a420 total=16.65s engine=16.65s stages=[0:16.65s]
+INFO:     127.0.0.1:52894 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.53s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.51s/it] 50%|█████     | 3/6 [00:04<00:04,  1.51s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.51s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.51s/it]100%|██████████| 6/6 [00:09<00:00,  1.51s/it]100%|██████████| 6/6 [00:09<00:00,  1.51s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:36:14[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-814744eaaf53c86c-910dfb1f total=13.48s engine=13.48s stages=[0:13.48s]
+INFO:     127.0.0.1:39630 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:08,  1.77s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.76s/it] 50%|█████     | 3/6 [00:05<00:05,  1.76s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.76s/it] 83%|████████▎ | 5/6 [00:08<00:01,  1.76s/it]100%|██████████| 6/6 [00:10<00:00,  1.76s/it]100%|██████████| 6/6 [00:10<00:00,  1.76s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:36:30[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-a7b415c090f6a423-be58bbe7 total=15.31s engine=15.31s stages=[0:15.31s]
+INFO:     127.0.0.1:45322 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:06,  1.38s/it] 33%|███▎      | 2/6 [00:02<00:05,  1.37s/it] 50%|█████     | 3/6 [00:04<00:04,  1.36s/it] 67%|██████▋   | 4/6 [00:05<00:02,  1.36s/it] 83%|████████▎ | 5/6 [00:06<00:01,  1.36s/it]100%|██████████| 6/6 [00:08<00:00,  1.36s/it]100%|██████████| 6/6 [00:08<00:00,  1.36s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:36:42[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-a22a299d771be976-9e962539 total=12.41s engine=12.41s stages=[0:12.41s]
+INFO:     127.0.0.1:57376 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:10,  2.18s/it] 33%|███▎      | 2/6 [00:04<00:08,  2.17s/it] 50%|█████     | 3/6 [00:06<00:06,  2.17s/it] 67%|██████▋   | 4/6 [00:08<00:04,  2.17s/it] 83%|████████▎ | 5/6 [00:10<00:02,  2.17s/it]100%|██████████| 6/6 [00:13<00:00,  2.17s/it]100%|██████████| 6/6 [00:13<00:00,  2.17s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:37:01[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-9c86bc21191215a4-a6e7392e total=18.48s engine=18.48s stages=[0:18.48s]
+INFO:     127.0.0.1:43246 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:13,  2.68s/it] 33%|███▎      | 2/6 [00:05<00:10,  2.56s/it] 50%|█████     | 3/6 [00:07<00:07,  2.52s/it] 67%|██████▋   | 4/6 [00:10<00:05,  2.50s/it] 83%|████████▎ | 5/6 [00:12<00:02,  2.49s/it]100%|██████████| 6/6 [00:15<00:00,  2.48s/it]100%|██████████| 6/6 [00:15<00:00,  2.51s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:37:22[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-bb73fc1d4a1f8479-955b4afe total=21.37s engine=21.37s stages=[0:21.37s]
+INFO:     127.0.0.1:57798 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.52s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.51s/it] 50%|█████     | 3/6 [00:04<00:04,  1.50s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.51s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.50s/it]100%|██████████| 6/6 [00:09<00:00,  1.50s/it]100%|██████████| 6/6 [00:09<00:00,  1.50s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:37:36[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-a6159ebf6b4bc578-883e0363 total=13.25s engine=13.25s stages=[0:13.25s]
+INFO:     127.0.0.1:42922 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.82s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.80s/it] 50%|█████     | 3/6 [00:05<00:05,  1.80s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.80s/it] 83%|████████▎ | 5/6 [00:08<00:01,  1.80s/it]100%|██████████| 6/6 [00:10<00:00,  1.80s/it]100%|██████████| 6/6 [00:10<00:00,  1.80s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:37:52[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-8e8ec76ef5c25d7f-be1ab9e1 total=15.79s engine=15.79s stages=[0:15.79s]
+INFO:     127.0.0.1:42298 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:08,  1.73s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.72s/it] 50%|█████     | 3/6 [00:05<00:05,  1.72s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.72s/it] 83%|████████▎ | 5/6 [00:08<00:01,  1.71s/it]100%|██████████| 6/6 [00:10<00:00,  1.71s/it]100%|██████████| 6/6 [00:10<00:00,  1.72s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:38:07[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-8b2b9337454b0915-ad27dbb5 total=14.97s engine=14.97s stages=[0:14.97s]
+INFO:     127.0.0.1:38424 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.87s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.86s/it] 50%|█████     | 3/6 [00:05<00:05,  1.86s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.86s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.86s/it]100%|██████████| 6/6 [00:11<00:00,  1.86s/it]100%|██████████| 6/6 [00:11<00:00,  1.86s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:38:23[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-b789291f683e7a8b-a988f0d0 total=16.55s engine=16.55s stages=[0:16.55s]
+INFO:     127.0.0.1:39522 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.51s/it] 33%|███▎      | 2/6 [00:02<00:05,  1.49s/it] 50%|█████     | 3/6 [00:04<00:04,  1.49s/it] 67%|██████▋   | 4/6 [00:05<00:02,  1.50s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]100%|██████████| 6/6 [00:08<00:00,  1.49s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:38:37[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-ab28f5581e7a861b-aef98752 total=13.25s engine=13.25s stages=[0:13.25s]
+INFO:     127.0.0.1:37346 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.53s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.51s/it] 50%|█████     | 3/6 [00:04<00:04,  1.51s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.51s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.51s/it]100%|██████████| 6/6 [00:09<00:00,  1.51s/it]100%|██████████| 6/6 [00:09<00:00,  1.51s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:38:50[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-b50076eb597ec934-bae9307b total=13.45s engine=13.45s stages=[0:13.45s]
+INFO:     127.0.0.1:41056 - "POST /v1/images/edits HTTP/1.1" 200 OK
   0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.59s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.56s/it] 50%|█████     | 3/6 [00:04<00:04,  1.56s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.56s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.56s/it]100%|██████████| 6/6 [00:09<00:00,  1.55s/it]100%|██████████| 6/6 [00:09<00:00,  1.56s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:32:03[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-a7098976165cc5e3-84afc7e9 total=13.80s engine=13.80s stages=[0:13.80s]
-INFO:     127.0.0.1:53546 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:08,  1.79s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.81s/it] 50%|█████     | 3/6 [00:05<00:05,  1.80s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.80s/it] 83%|████████▎ | 5/6 [00:08<00:01,  1.79s/it]100%|██████████| 6/6 [00:10<00:00,  1.79s/it]100%|██████████| 6/6 [00:10<00:00,  1.79s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:32:19[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-8f8237bd85f7a09c-9d5ae91c total=15.81s engine=15.81s stages=[0:15.81s]
-INFO:     127.0.0.1:57456 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.57s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.57s/it] 50%|█████     | 3/6 [00:04<00:04,  1.56s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.56s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.56s/it]100%|██████████| 6/6 [00:09<00:00,  1.56s/it]100%|██████████| 6/6 [00:09<00:00,  1.56s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:32:33[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-8a16823fc670631a-ae57cf8e total=13.87s engine=13.87s stages=[0:13.87s]
-INFO:     127.0.0.1:36780 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.89s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.87s/it] 50%|█████     | 3/6 [00:05<00:05,  1.89s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.87s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.87s/it]100%|██████████| 6/6 [00:11<00:00,  1.87s/it]100%|██████████| 6/6 [00:11<00:00,  1.87s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:32:49[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-92dc4829827f5bde-a5b1bff3 total=16.42s engine=16.42s stages=[0:16.42s]
-INFO:     127.0.0.1:56302 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.95s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.92s/it] 50%|█████     | 3/6 [00:05<00:05,  1.92s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.91s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.91s/it]100%|██████████| 6/6 [00:11<00:00,  1.92s/it]100%|██████████| 6/6 [00:11<00:00,  1.92s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:33:06[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-95b49526acbdf935-ba64ff43 total=16.98s engine=16.98s stages=[0:16.98s]
-INFO:     127.0.0.1:43390 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.97s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.95s/it] 50%|█████     | 3/6 [00:05<00:05,  1.96s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.95s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.95s/it]100%|██████████| 6/6 [00:11<00:00,  1.95s/it]100%|██████████| 6/6 [00:11<00:00,  1.95s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:33:24[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-b31701d787f98a70-9d91b76e total=16.97s engine=16.97s stages=[0:16.97s]
-INFO:     127.0.0.1:43212 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:08,  1.61s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.59s/it] 50%|█████     | 3/6 [00:04<00:04,  1.58s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.59s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.59s/it]100%|██████████| 6/6 [00:09<00:00,  1.58s/it]100%|██████████| 6/6 [00:09<00:00,  1.59s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:33:38[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-bc201427669365e9-8d51d1bd total=14.06s engine=14.06s stages=[0:14.06s]
-INFO:     127.0.0.1:50840 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:10,  2.15s/it] 33%|███▎      | 2/6 [00:04<00:08,  2.12s/it] 50%|█████     | 3/6 [00:06<00:06,  2.13s/it] 67%|██████▋   | 4/6 [00:08<00:04,  2.12s/it] 83%|████████▎ | 5/6 [00:10<00:02,  2.13s/it]100%|██████████| 6/6 [00:12<00:00,  2.12s/it]100%|██████████| 6/6 [00:12<00:00,  2.12s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:33:56[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-a3ca9638718da710-b618de18 total=18.23s engine=18.23s stages=[0:18.23s]
-INFO:     127.0.0.1:53996 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:10,  2.13s/it] 33%|███▎      | 2/6 [00:04<00:08,  2.10s/it] 50%|█████     | 3/6 [00:06<00:06,  2.11s/it] 67%|██████▋   | 4/6 [00:08<00:04,  2.11s/it] 83%|████████▎ | 5/6 [00:10<00:02,  2.11s/it]100%|██████████| 6/6 [00:12<00:00,  2.10s/it]100%|██████████| 6/6 [00:12<00:00,  2.11s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:34:15[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-986b0b9ecfbb92ab-8e64440d total=18.39s engine=18.39s stages=[0:18.39s]
-INFO:     127.0.0.1:40810 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.48s/it] 33%|███▎      | 2/6 [00:02<00:05,  1.46s/it] 50%|█████     | 3/6 [00:04<00:04,  1.45s/it] 67%|██████▋   | 4/6 [00:05<00:02,  1.46s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.46s/it]100%|██████████| 6/6 [00:08<00:00,  1.45s/it]100%|██████████| 6/6 [00:08<00:00,  1.46s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:34:27[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-ae498e7b0cd14fd8-8eec4633 total=12.84s engine=12.84s stages=[0:12.84s]
-INFO:     127.0.0.1:49730 - "POST /v1/images/edits HTTP/1.1" 200 OK
-  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:12,  2.44s/it] 33%|███▎      | 2/6 [00:04<00:09,  2.43s/it] 50%|█████     | 3/6 [00:07<00:07,  2.43s/it] 67%|██████▋   | 4/6 [00:09<00:04,  2.42s/it] 83%|████████▎ | 5/6 [00:12<00:02,  2.43s/it]100%|██████████| 6/6 [00:14<00:00,  2.42s/it]100%|██████████| 6/6 [00:14<00:00,  2.42s/it]
-[0;36m(APIServer pid=427954)[0;0m [32mINFO[0m [90m12-08 16:34:48[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-ab90a475a348991c-beb38c8f total=20.63s engine=20.63s stages=[0:20.63s]
-INFO:     127.0.0.1:52556 - "POST /v1/images/edits HTTP/1.1" 200 OK
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:39:04[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-930426be100fc476-af2c6fbe total=13.77s engine=13.77s stages=[0:13.77s]
+INFO:     127.0.0.1:55228 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:08,  1.79s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.78s/it] 50%|█████     | 3/6 [00:05<00:05,  1.79s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.78s/it] 83%|████████▎ | 5/6 [00:08<00:01,  1.78s/it]100%|██████████| 6/6 [00:10<00:00,  1.79s/it]100%|██████████| 6/6 [00:10<00:00,  1.79s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:39:20[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-a922d2d50ebf0af7-b59aef75 total=15.73s engine=15.73s stages=[0:15.73s]
+INFO:     127.0.0.1:38114 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.57s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.56s/it] 50%|█████     | 3/6 [00:04<00:04,  1.56s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.57s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.56s/it]100%|██████████| 6/6 [00:09<00:00,  1.56s/it]100%|██████████| 6/6 [00:09<00:00,  1.56s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:39:34[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-bead85f28e0b2805-a1529abe total=13.93s engine=13.93s stages=[0:13.93s]
+INFO:     127.0.0.1:34556 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.88s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.87s/it] 50%|█████     | 3/6 [00:05<00:05,  1.87s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.86s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.86s/it]100%|██████████| 6/6 [00:11<00:00,  1.86s/it]100%|██████████| 6/6 [00:11<00:00,  1.87s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:39:50[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-8a0d924a6ef3abec-a0ccb76c total=16.38s engine=16.38s stages=[0:16.38s]
+INFO:     127.0.0.1:49358 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.92s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.91s/it] 50%|█████     | 3/6 [00:05<00:05,  1.91s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.91s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.90s/it]100%|██████████| 6/6 [00:11<00:00,  1.91s/it]100%|██████████| 6/6 [00:11<00:00,  1.91s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:40:08[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-b4f6962bc8388470-bc78c40d total=17.05s engine=17.05s stages=[0:17.05s]
+INFO:     127.0.0.1:34606 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:09,  1.96s/it] 33%|███▎      | 2/6 [00:03<00:07,  1.96s/it] 50%|█████     | 3/6 [00:05<00:05,  1.95s/it] 67%|██████▋   | 4/6 [00:07<00:03,  1.95s/it] 83%|████████▎ | 5/6 [00:09<00:01,  1.95s/it]100%|██████████| 6/6 [00:11<00:00,  1.95s/it]100%|██████████| 6/6 [00:11<00:00,  1.95s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:40:25[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-9ca13f18ba59ea87-8612ecef total=16.88s engine=16.88s stages=[0:16.88s]
+INFO:     127.0.0.1:37958 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.59s/it] 33%|███▎      | 2/6 [00:03<00:06,  1.58s/it] 50%|█████     | 3/6 [00:04<00:04,  1.58s/it] 67%|██████▋   | 4/6 [00:06<00:03,  1.58s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.58s/it]100%|██████████| 6/6 [00:09<00:00,  1.58s/it]100%|██████████| 6/6 [00:09<00:00,  1.58s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:40:39[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-84b04d6cea8f10a7-aea0ee70 total=14.12s engine=14.12s stages=[0:14.12s]
+INFO:     127.0.0.1:42202 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:10,  2.13s/it] 33%|███▎      | 2/6 [00:04<00:08,  2.11s/it] 50%|█████     | 3/6 [00:06<00:06,  2.11s/it] 67%|██████▋   | 4/6 [00:08<00:04,  2.11s/it] 83%|████████▎ | 5/6 [00:10<00:02,  2.11s/it]100%|██████████| 6/6 [00:12<00:00,  2.11s/it]100%|██████████| 6/6 [00:12<00:00,  2.11s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:40:57[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-9868db3de74d6837-8af157b1 total=18.30s engine=18.30s stages=[0:18.30s]
+INFO:     127.0.0.1:57318 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:10,  2.12s/it] 33%|███▎      | 2/6 [00:04<00:08,  2.10s/it] 50%|█████     | 3/6 [00:06<00:06,  2.11s/it] 67%|██████▋   | 4/6 [00:08<00:04,  2.10s/it] 83%|████████▎ | 5/6 [00:10<00:02,  2.11s/it]100%|██████████| 6/6 [00:12<00:00,  2.10s/it]100%|██████████| 6/6 [00:12<00:00,  2.10s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:41:16[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-a0e45fc66889a808-87608a36 total=18.25s engine=18.25s stages=[0:18.25s]
+INFO:     127.0.0.1:35010 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:01<00:07,  1.46s/it] 33%|███▎      | 2/6 [00:02<00:05,  1.45s/it] 50%|█████     | 3/6 [00:04<00:04,  1.45s/it] 67%|██████▋   | 4/6 [00:05<00:02,  1.45s/it] 83%|████████▎ | 5/6 [00:07<00:01,  1.45s/it]100%|██████████| 6/6 [00:08<00:00,  1.45s/it]100%|██████████| 6/6 [00:08<00:00,  1.45s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:41:28[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-802451758f187ca7-9607612e total=12.77s engine=12.77s stages=[0:12.76s]
+INFO:     127.0.0.1:45586 - "POST /v1/images/edits HTTP/1.1" 200 OK
+  0%|          | 0/6 [00:00<?, ?it/s] 17%|█▋        | 1/6 [00:02<00:12,  2.43s/it] 33%|███▎      | 2/6 [00:04<00:09,  2.42s/it] 50%|█████     | 3/6 [00:07<00:07,  2.42s/it] 67%|██████▋   | 4/6 [00:09<00:04,  2.41s/it] 83%|████████▎ | 5/6 [00:12<00:02,  2.41s/it]100%|██████████| 6/6 [00:14<00:00,  2.41s/it]100%|██████████| 6/6 [00:14<00:00,  2.42s/it]
+[0;36m(APIServer pid=479863)[0;0m [32mINFO[0m [90m12-08 23:41:49[0m [90m[stats.py:1058][0m [OmniTiming] req=img_edit-b4516063dca77830-a8c06e39 total=20.62s engine=20.62s stages=[0:20.62s]
+INFO:     127.0.0.1:40968 - "POST /v1/images/edits HTTP/1.1" 200 OK
