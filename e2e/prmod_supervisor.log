@@ -1,0 +1,20 @@
+[sup] start 15:22:33 pid=421572 script=pr_mod/start_xy4_prmod.sh tree=before max=10
+SIGTERM sent to 0 process(es); still alive after wait: []
+[sup] attempt 1 launched 15:22:33
+[sup] fatal attempt 1 15:30:35
+SIGTERM sent to 0 process(es); still alive after wait: []
+[sup] attempt 2 launched 15:30:45
+[sup] fatal attempt 2 15:38:36
+SIGTERM sent to 0 process(es); still alive after wait: []
+[sup] attempt 3 launched 15:38:46
+[sup] fatal attempt 3 15:46:37
+SIGTERM sent to 0 process(es); still alive after wait: []
+[sup] attempt 4 launched 15:46:47
+[sup] start 15:48:55 pid=423267 script=pr_mod/start_xy4_prmod.sh tree=before max=10
+SIGTERM sent to 0 process(es); still alive after wait: []
+[sup] attempt 1 launched 15:48:55
+[sup] READY attempt 1 16:03:27
+[sup] start 16:12:04 pid=427950 script=pr_mod/start_xy4_prmod.sh tree=after max=10
+SIGTERM sent to 0 process(es); still alive after wait: []
+[sup] attempt 1 launched 16:12:04
+[sup] READY attempt 1 16:26:46

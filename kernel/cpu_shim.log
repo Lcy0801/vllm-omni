@@ -1,0 +1,16 @@
+PASS test_segments_of: 9 hidden sizes
+PASS test_reduction_identity: 7 hidden sizes, 64 rows each, 0 ulp
+PASS test_shim_runs_upstream_like_reference: 6 rows x 5376, both outputs bitwise equal
+PASS test_segmented_matches_upstream: 6 hidden sizes, 6 rows each, both outputs bitwise equal
+PASS test_live_matches_upstream: 6 rows x 5376, both outputs bitwise equal
+PASS test_livejoin_matches_upstream: 6 rows x 5376, both outputs bitwise equal
+PASS test_livejoin2048_matches_upstream: 6 rows x 5376, both outputs bitwise equal
+PASS test_livejoin4096_matches_upstream: 6 rows x 5376, both outputs bitwise equal
+PASS test_integrated_exact_live_matches_upstream: 6 rows x 5376, both outputs bitwise equal
+PASS test_integrated_branch_exact_live_matches_upstream: 6 rows x 5376, both outputs bitwise equal
+PASS test_livejoin_tail_matches_upstream: 6 rows x 5376, both outputs bitwise equal
+PASS test_livejoin_tail3_matches_upstream: 6 rows x 5376, both outputs bitwise equal
+PASS test_tile2d_block_sums_are_not_the_device_association: 2 of 344064 modulated elements differ
+PASS test_left_association_is_not_bit_exact: 9 of 1376256 modulated elements differ
+PASS test_sequential_model_differs: 8 of 344064 modulated elements differ
+15 passed, 0 failed

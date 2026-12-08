@@ -1,0 +1,27 @@
+[W1208 15:05:30.470956346 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+/home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+  warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+[W1208 15:07:32.209998278 NPUCachingAllocator.cpp:202] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
+rows 1 tiled kernel bit-identical to the whole-row kernel
+rows 777 tiled kernel bit-identical to the whole-row kernel
+rows 3000 tiled kernel bit-identical to the whole-row kernel
+op at the tiled hidden size matches the whole-row kernel
+op across row chunks matches the whole-row kernel
+hidden 1536 keeps the whole-row kernel and matches it
+dispatch hidden 5376 tiled 1 whole-row 0
+dispatch hidden 3584 tiled 0 whole-row 1
+dispatch hidden 1536 tiled 0 whole-row 1
+MIRROR PASSED
+mirror exit 0

@@ -1,0 +1,11 @@
+[pr_mod_e2e 2026-12-08 15:48:55] == before: starting the server
+[pr_mod_e2e 2026-12-08 16:03:27] before service READY: [sup] attempt 1 launched 15:48:55 [sup] READY attempt 1 16:03:27 
+[pr_mod_e2e 2026-12-08 16:04:12] before_warmup: SUMMARY total=3 ok=3 mean=14.88s median=15.18s p90=15.18s min=12.16s max=17.29s
+[pr_mod_e2e 2026-12-08 16:11:39] before: SUMMARY total=28 ok=28 mean=15.89s median=15.66s p90=18.70s min=12.73s max=21.68s
+[pr_mod_e2e 2026-12-08 16:12:04] before done
+[pr_mod_e2e 2026-12-08 16:12:04] == after: starting the server
+[pr_mod_e2e 2026-12-08 16:26:46] after service READY: [sup] attempt 1 launched 16:12:04 [sup] READY attempt 1 16:26:46 
+[pr_mod_e2e 2026-12-08 16:27:31] after_warmup: SUMMARY total=3 ok=3 mean=14.57s median=14.97s p90=14.97s min=11.86s max=16.88s
+[pr_mod_e2e 2026-12-08 16:34:48] after: SUMMARY total=28 ok=28 mean=15.56s median=15.23s p90=18.43s min=12.26s max=21.37s
+[pr_mod_e2e 2026-12-08 16:35:12] after done
+[pr_mod_e2e 2026-12-08 16:35:12] DONE

@@ -1,0 +1,4 @@
+common cases: 28
+pixel-identical: 28
+mean abs pixel diff: min 0.000, median 0.000, max 0.000 (0-255)
+cases with diff > 1.0: 0; largest: (0.0, '8_1_01b52342-c780-4f2f-bbd1-c1dd35249d06')
