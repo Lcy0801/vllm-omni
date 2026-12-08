@@ -1,0 +1,14 @@
+[W1208 22:13:44.211109349 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+device: Ascend910_9382
+torch: 2.7.1+cpu torch_npu: 2.7.1.post5 triton: 3.2.0
+gate: real device part is verified
+gate: measured names accepted, other names rejected
+gate: the part is read once per device
+gate: an unreadable part keeps the whole-row kernel and is not cached
+[W1208 22:13:48.452503771 NPUCachingAllocator.cpp:196] Warning: The current CANN and Soc Version require processing for 32 padding size, with memory allocation. (function operator())
+rows 1 op and direct tiled launch bit-identical to the whole-row kernel
+rows 777 op and direct tiled launch bit-identical to the whole-row kernel
+rows 3000 op and direct tiled launch bit-identical to the whole-row kernel
+hidden 1536 keeps the whole-row kernel and matches it
+HC PARITY CHECK PASSED
+exit 0

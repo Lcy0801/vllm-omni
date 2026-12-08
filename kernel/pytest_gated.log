@@ -1,0 +1,70 @@
+[W1208 22:07:04.745962698 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-9.1.0, pluggy-1.7.0 -- /home/linchaoying6/omni-npu/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/linchaoying6/omni-npu/pr_mod/pytest_tree_gated
+configfile: pyproject.toml
+plugins: anyio-4.16.0, platformdirs-4.14.8, asyncio-1.4.0, cov-6.3.0, mock-3.14.0, shard-0.1.2, xdist-3.8.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 13 items
+Running 13 items in this shard: tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[1], tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[777], tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[3000], tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_matches_the_whole_row_kernel_for_the_tiled_hidden_size, tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_matches_the_whole_row_kernel_across_row_chunks, tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_dispatches_the_tiled_kernel_only_for_three_tiles[5376-1-0], tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_dispatches_the_tiled_kernel_only_for_three_tiles[3584-0-1], tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_dispatches_the_tiled_kernel_only_for_three_tiles[1536-0-1], tests/diffusion/layers/test_indexed_modulation_npu.py::test_other_hidden_sizes_match_the_whole_row_kernel, tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_selects_only_the_measured_parts, tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_reads_the_part_once, tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_resolves_a_part_that_becomes_readable, tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_keeps_the_whole_row_kernel_on_an_unmeasured_part
+
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[1] [W1208 22:09:41.626109783 NPUCachingAllocator.cpp:202] Warning: The current CANN and HDK(driver) versions require processing for 32 padding size, with memory allocation. (function operator())
+--- Running test: test_tiled_kernel_matches_the_whole_row_kernel[1]
+PASSED
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[777] --- Running test: test_tiled_kernel_matches_the_whole_row_kernel[777]
+PASSED
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_tiled_kernel_matches_the_whole_row_kernel[3000] --- Running test: test_tiled_kernel_matches_the_whole_row_kernel[3000]
+PASSED
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_matches_the_whole_row_kernel_for_the_tiled_hidden_size --- Running test: test_op_matches_the_whole_row_kernel_for_the_tiled_hidden_size
+PASSED
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_matches_the_whole_row_kernel_across_row_chunks --- Running test: test_op_matches_the_whole_row_kernel_across_row_chunks
+PASSED
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_dispatches_the_tiled_kernel_only_for_three_tiles[5376-1-0] --- Running test: test_op_dispatches_the_tiled_kernel_only_for_three_tiles[5376-1-0]
+PASSED
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_dispatches_the_tiled_kernel_only_for_three_tiles[3584-0-1] --- Running test: test_op_dispatches_the_tiled_kernel_only_for_three_tiles[3584-0-1]
+PASSED
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_dispatches_the_tiled_kernel_only_for_three_tiles[1536-0-1] --- Running test: test_op_dispatches_the_tiled_kernel_only_for_three_tiles[1536-0-1]
+PASSED
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_other_hidden_sizes_match_the_whole_row_kernel --- Running test: test_other_hidden_sizes_match_the_whole_row_kernel
+PASSED
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_selects_only_the_measured_parts --- Running test: test_soc_gate_selects_only_the_measured_parts
+PASSED
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_reads_the_part_once --- Running test: test_soc_gate_reads_the_part_once
+PASSED
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_soc_gate_resolves_a_part_that_becomes_readable --- Running test: test_soc_gate_resolves_a_part_that_becomes_readable
+PASSED
+tests/diffusion/layers/test_indexed_modulation_npu.py::test_op_keeps_the_whole_row_kernel_on_an_unmeasured_part --- Running test: test_op_keeps_the_whole_row_kernel_on_an_unmeasured_part
+PASSED
+
+=============================== warnings summary ===============================
+../../venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+
+../../venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+
+../../venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
+    warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+    warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+
+../../venv/lib/python3.12/site-packages/torch/jit/_script.py:362: 14 warnings
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch/jit/_script.py:362: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+================= 13 passed, 21 warnings in 207.31s (0:03:27) ==================
+pytest exit 0
