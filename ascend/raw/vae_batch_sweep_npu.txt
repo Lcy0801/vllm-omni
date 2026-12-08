@@ -1,0 +1,5 @@
+# package tree: md5 of the sorted per-file md5 list of vllm_omni/**/*.py = 11e36df757389b2ceb7400285e9e7d1a
+# 2026-12-08T03:03:39Z Ascend 910C; script vae_batch_sweep.py; one 1760x2048 image, encoder_mode conv2d_batched
+batch of  8 tiles: encode_image_latent 0.561 s, peak memory above weights 1.81 GiB
+batch of 16 tiles: encode_image_latent 0.554 s, peak memory above weights 3.57 GiB
+batch of 32 tiles: encode_image_latent 0.552 s, peak memory above weights 7.10 GiB

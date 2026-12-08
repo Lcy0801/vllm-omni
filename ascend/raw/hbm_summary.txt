@@ -1,0 +1,6 @@
+samples: 287 over 22.4 min
+  die 0000:85:00.0: HBM min  21.8 GB, max  26.5 GB of 64 GB; AICore max 100%
+  die 0000:87:00.0: HBM min  21.5 GB, max  26.3 GB of 64 GB; AICore max 100%
+  die 0000:8D:00.0: HBM min  21.7 GB, max  26.5 GB of 64 GB; AICore max 100%
+  die 0000:8F:00.0: HBM min  21.7 GB, max  26.3 GB of 64 GB; AICore max 100%
+  sum of the per-die HBM peaks: 105.6 GB

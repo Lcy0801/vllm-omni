@@ -1,0 +1,26 @@
+# package tree: md5 of the sorted per-file md5 list of vllm_omni/**/*.py = 11e36df757389b2ceb7400285e9e7d1a (command: find vllm_omni -type f -name "*.py" | LC_ALL=C sort | xargs md5sum | awk "{print $1}" | md5sum)
+# 2026-12-08T03:10:49Z NVIDIA H200, torch 2.14.0+cu130, CUDA 13.0; script final_vae_checks.py <package tree hash above> released VAE weights; encoder modes are set through MiniMaxH3ImageVAE.encoder_mode
+device: NVIDIA H200 | torch 2.14.0+cu130 | torch_cuda 
+device: NVIDIA H200 | torch 2.14.0+cu130 | torch_cuda 
+default on this platform: encoder mode conv2d
+default on this platform: encoder mode conv2d
+1024x1024 TF32 True  | conv2d vs conv3d: identical False, rel RMS 2.8e-04, max |diff| 0.129 | conv2d_batched vs conv3d: identical False, rel RMS 1.4e-04, max |diff| 0.0369 |
+1024x1024 TF32 True  | conv2d vs conv3d: identical False, rel RMS 2.8e-04, max |diff| 0.129 | conv2d_batched vs conv3d: identical False, rel RMS 1.4e-04, max |diff| 0.0369 |
+1024x1024 TF32 False | conv2d vs conv3d: identical True, rel RMS 0.0e+00, max |diff| 0 | conv2d_batched vs conv3d: identical True, rel RMS 0.0e+00, max |diff| 0 |
+1024x1024 TF32 False | conv2d vs conv3d: identical True, rel RMS 0.0e+00, max |diff| 0 | conv2d_batched vs conv3d: identical True, rel RMS 0.0e+00, max |diff| 0 |
+1024x1024 encode_image_latent conv3d                   | min 0.185 s, median 0.185 s | peak memory above weights 0.38 GiB
+1024x1024 encode_image_latent conv3d                   | min 0.185 s, median 0.185 s | peak memory above weights 0.38 GiB
+1024x1024 encode_image_latent conv2d                   | min 0.121 s, median 0.121 s | peak memory above weights 0.25 GiB
+1024x1024 encode_image_latent conv2d                   | min 0.121 s, median 0.121 s | peak memory above weights 0.25 GiB
+1024x1024 encode_image_latent conv2d_batched           | min 0.059 s, median 0.059 s | peak memory above weights 3.55 GiB
+1024x1024 encode_image_latent conv2d_batched           | min 0.059 s, median 0.059 s | peak memory above weights 3.55 GiB
+1760x2048 TF32 True  | conv2d vs conv3d: identical False, rel RMS 2.3e-04, max |diff| 0.174 | conv2d_batched vs conv3d: identical False, rel RMS 1.4e-04, max |diff| 0.076 |
+1760x2048 TF32 True  | conv2d vs conv3d: identical False, rel RMS 2.3e-04, max |diff| 0.174 | conv2d_batched vs conv3d: identical False, rel RMS 1.4e-04, max |diff| 0.076 |
+1760x2048 TF32 False | conv2d vs conv3d: identical True, rel RMS 0.0e+00, max |diff| 0 | conv2d_batched vs conv3d: identical True, rel RMS 0.0e+00, max |diff| 0 |
+1760x2048 TF32 False | conv2d vs conv3d: identical True, rel RMS 0.0e+00, max |diff| 0 | conv2d_batched vs conv3d: identical True, rel RMS 0.0e+00, max |diff| 0 |
+1760x2048 encode_image_latent conv3d                   | min 0.733 s, median 0.734 s | peak memory above weights 0.44 GiB
+1760x2048 encode_image_latent conv3d                   | min 0.733 s, median 0.734 s | peak memory above weights 0.44 GiB
+1760x2048 encode_image_latent conv2d                   | min 0.480 s, median 0.481 s | peak memory above weights 0.32 GiB
+1760x2048 encode_image_latent conv2d                   | min 0.480 s, median 0.481 s | peak memory above weights 0.32 GiB
+1760x2048 encode_image_latent conv2d_batched           | min 0.230 s, median 0.230 s | peak memory above weights 3.62 GiB
+1760x2048 encode_image_latent conv2d_batched           | min 0.230 s, median 0.230 s | peak memory above weights 3.62 GiB

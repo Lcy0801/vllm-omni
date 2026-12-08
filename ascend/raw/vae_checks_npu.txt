@@ -1,0 +1,12 @@
+# package tree: md5 of the sorted per-file md5 list of vllm_omni/**/*.py = 11e36df757389b2ceb7400285e9e7d1a
+# 2026-12-08T03:03:39Z Ascend 910C, torch 2.10.0, torch_npu 2.10.0.post6, CANN 9.1.0; script final_vae_checks.py <package tree hash above> released VAE weights; encoder modes are set through MiniMaxH3ImageVAE.encoder_mode
+device: Ascend NPU | torch 2.10.0+cpu | torch_npu 
+default on this platform: encoder mode conv2d_batched
+1024x1024 TF32 None  | conv2d vs conv3d: identical True, rel RMS 0.0e+00, max |diff| 0 | conv2d_batched vs conv3d: identical True, rel RMS 0.0e+00, max |diff| 0 |
+1024x1024 encode_image_latent conv3d                   | min 0.695 s, median 0.695 s | peak memory above weights 0.39 GiB
+1024x1024 encode_image_latent conv2d                   | min 0.254 s, median 0.255 s | peak memory above weights 0.25 GiB
+1024x1024 encode_image_latent conv2d_batched           | min 0.143 s, median 0.143 s | peak memory above weights 3.55 GiB
+1760x2048 TF32 None  | conv2d vs conv3d: identical True, rel RMS 0.0e+00, max |diff| 0 | conv2d_batched vs conv3d: identical True, rel RMS 0.0e+00, max |diff| 0 |
+1760x2048 encode_image_latent conv3d                   | min 2.758 s, median 2.758 s | peak memory above weights 0.46 GiB
+1760x2048 encode_image_latent conv2d                   | min 1.005 s, median 1.005 s | peak memory above weights 0.32 GiB
+1760x2048 encode_image_latent conv2d_batched           | min 0.552 s, median 0.552 s | peak memory above weights 3.62 GiB

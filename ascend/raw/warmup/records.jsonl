@@ -1,0 +1,3 @@
+{"caseId": "2_1_06e90610-5322-4bf4-8ebe-fc83eb9cac8f", "status": "ok", "latencyS": 14.628, "width": 1664, "height": 2496, "reqWidth": 1664, "reqHeight": 2496}
+{"caseId": "4_2_09e2c9b1-de79-4b60-9c0e-e85cfd4de6bb", "status": "ok", "latencyS": 11.592, "width": 1760, "height": 2368, "reqWidth": 1760, "reqHeight": 2368}
+{"caseId": "9_2_052ef7aa-ed46-4242-b7df-0ece1e7d82ca", "status": "ok", "latencyS": 16.189, "width": 1760, "height": 2368, "reqWidth": 1760, "reqHeight": 2368}

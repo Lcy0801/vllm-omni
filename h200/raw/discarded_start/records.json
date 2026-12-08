@@ -1,0 +1,422 @@
+[
+ {
+  "label": "warmup",
+  "seed": 1,
+  "encoder_mode": null,
+  "overlap": true,
+  "wall_s": 10.563132993876934,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "45407ade00d1d796",
+  "denoise_s": 7.838985733687878,
+  "encode_stage_s": 2.4256210066378117,
+  "pipeline_s": 10.544274393469095,
+  "text_encode_s": 1.4562057964503765,
+  "text_prep_start_s": 0.0011473186314105988,
+  "vae_decode_s": 0.21884800866246223,
+  "vae_encode_s": 0.9131090044975281,
+  "other_s": -12.833910949528217
+ },
+ {
+  "label": "released_s1",
+  "seed": 1,
+  "encoder_mode": "conv3d",
+  "overlap": false,
+  "wall_s": 10.283560317009687,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "9872eaaf6be8556a",
+  "denoise_s": 7.7842613607645035,
+  "encode_stage_s": 2.218046624213457,
+  "pipeline_s": 10.266777362674475,
+  "text_encode_s": 0.5911284163594246,
+  "text_prep_start_s": 0.2780035398900509,
+  "vae_decode_s": 0.22434698045253754,
+  "vae_encode_s": 1.297597724944353,
+  "other_s": -12.098598152399063
+ },
+ {
+  "label": "encoder_s1",
+  "seed": 1,
+  "encoder_mode": "conv2d",
+  "overlap": false,
+  "wall_s": 9.812823455780745,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "45407ade00d1d796",
+  "denoise_s": 7.801093582063913,
+  "encode_stage_s": 1.738401222974062,
+  "pipeline_s": 9.79721562191844,
+  "text_encode_s": 0.5829823985695839,
+  "text_prep_start_s": 0.268317062407732,
+  "vae_decode_s": 0.21843940764665604,
+  "vae_encode_s": 0.8371570631861687,
+  "other_s": -11.16246584057808
+ },
+ {
+  "label": "overlap_s1",
+  "seed": 1,
+  "encoder_mode": "conv3d",
+  "overlap": true,
+  "wall_s": 9.980481833219528,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "9872eaaf6be8556a",
+  "denoise_s": 7.795012105256319,
+  "encode_stage_s": 1.9095978774130344,
+  "pipeline_s": 9.965231470763683,
+  "text_encode_s": 0.5775953121483326,
+  "text_prep_start_s": 0.0011657141149044037,
+  "vae_decode_s": 0.2211483009159565,
+  "vae_encode_s": 1.280221238732338,
+  "other_s": -11.768324472010136
+ },
+ {
+  "label": "default_s1",
+  "seed": 1,
+  "encoder_mode": null,
+  "overlap": true,
+  "wall_s": 9.541851360350847,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "45407ade00d1d796",
+  "denoise_s": 7.7993028946220875,
+  "encode_stage_s": 1.4633996561169624,
+  "pipeline_s": 9.525703720748425,
+  "text_encode_s": 0.5740485712885857,
+  "text_prep_start_s": 0.0011718235909938812,
+  "vae_decode_s": 0.22255220264196396,
+  "vae_encode_s": 0.8384131416678429,
+  "other_s": -10.88156882673502
+ },
+ {
+  "label": "batched_s1",
+  "seed": 1,
+  "encoder_mode": "conv2d_batched",
+  "overlap": true,
+  "wall_s": 9.093798223882914,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "f270c2873581b9c8",
+  "denoise_s": 7.7954268008470535,
+  "encode_stage_s": 1.0261309146881104,
+  "pipeline_s": 9.078549265861511,
+  "text_encode_s": 0.5753835551440716,
+  "text_prep_start_s": 0.0010785013437271118,
+  "vae_decode_s": 0.21907997131347656,
+  "vae_encode_s": 0.39953217655420303,
+  "other_s": -10.000304460525513
+ },
+ {
+  "label": "released_s2",
+  "seed": 2,
+  "encoder_mode": "conv3d",
+  "overlap": false,
+  "wall_s": 10.25642203912139,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "ed7064d5056c97eb",
+  "denoise_s": 7.8018458634614944,
+  "encode_stage_s": 2.1763674914836884,
+  "pipeline_s": 10.240999303758144,
+  "text_encode_s": 0.5735811106860638,
+  "text_prep_start_s": 0.2744784317910671,
+  "vae_decode_s": 0.22223852574825287,
+  "vae_encode_s": 1.27677296474576,
+  "other_s": -12.035383220762014
+ },
+ {
+  "label": "encoder_s2",
+  "seed": 2,
+  "encoder_mode": "conv2d",
+  "overlap": false,
+  "wall_s": 9.837104350328445,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "77383f8851992209",
+  "denoise_s": 7.833307344466448,
+  "encode_stage_s": 1.7338912934064865,
+  "pipeline_s": 9.82449721172452,
+  "text_encode_s": 0.5811989717185497,
+  "text_prep_start_s": 0.2648582048714161,
+  "vae_decode_s": 0.2176334150135517,
+  "vae_encode_s": 0.838408038020134,
+  "other_s": -11.191831924021244
+ },
+ {
+  "label": "overlap_s2",
+  "seed": 2,
+  "encoder_mode": "conv3d",
+  "overlap": true,
+  "wall_s": 9.979732781648636,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "ed7064d5056c97eb",
+  "denoise_s": 7.797148488461971,
+  "encode_stage_s": 1.9095600880682468,
+  "pipeline_s": 9.964778546243906,
+  "text_encode_s": 0.5783134736120701,
+  "text_prep_start_s": 0.001067429780960083,
+  "vae_decode_s": 0.22167524695396423,
+  "vae_encode_s": 1.278064340353012,
+  "other_s": -11.769807402044535
+ },
+ {
+  "label": "default_s2",
+  "seed": 2,
+  "encoder_mode": null,
+  "overlap": true,
+  "wall_s": 9.524195946753025,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "77383f8851992209",
+  "denoise_s": 7.800569504499435,
+  "encode_stage_s": 1.45488915219903,
+  "pipeline_s": 9.513593468815088,
+  "text_encode_s": 0.5673054717481136,
+  "text_prep_start_s": 0.0010607987642288208,
+  "vae_decode_s": 0.2204035073518753,
+  "vae_encode_s": 0.8370697014033794,
+  "other_s": -10.869634859263897
+ },
+ {
+  "label": "batched_s2",
+  "seed": 2,
+  "encoder_mode": "conv2d_batched",
+  "overlap": true,
+  "wall_s": 9.090691778808832,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "a1819fa4e26b8dee",
+  "denoise_s": 7.797094441950321,
+  "encode_stage_s": 1.0224861837923527,
+  "pipeline_s": 9.078132823109627,
+  "text_encode_s": 0.5733150690793991,
+  "text_prep_start_s": 0.001088697463274002,
+  "vae_decode_s": 0.2212889865040779,
+  "vae_encode_s": 0.3978218361735344,
+  "other_s": -9.99944756180048
+ },
+ {
+  "label": "released_s3",
+  "seed": 3,
+  "encoder_mode": "conv3d",
+  "overlap": false,
+  "wall_s": 10.231743771582842,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "980244cf1095360c",
+  "denoise_s": 7.795497190207243,
+  "encode_stage_s": 2.16527034714818,
+  "pipeline_s": 10.221702437847853,
+  "text_encode_s": 0.5733709000051022,
+  "text_prep_start_s": 0.26549870893359184,
+  "vae_decode_s": 0.22477924823760986,
+  "vae_encode_s": 1.2753445953130722,
+  "other_s": -12.024220947176218
+ },
+ {
+  "label": "encoder_s3",
+  "seed": 3,
+  "encoder_mode": "conv2d",
+  "overlap": false,
+  "wall_s": 9.812396109104156,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "cac1a35564a43795",
+  "denoise_s": 7.802866991609335,
+  "encode_stage_s": 1.7331392765045166,
+  "pipeline_s": 9.79841323941946,
+  "text_encode_s": 0.5756728015840054,
+  "text_prep_start_s": 0.27239155024290085,
+  "vae_decode_s": 0.22251321375370026,
+  "vae_encode_s": 0.8359820432960987,
+  "other_s": -11.15619145706296
+ },
+ {
+  "label": "overlap_s3",
+  "seed": 3,
+  "encoder_mode": "conv3d",
+  "overlap": true,
+  "wall_s": 9.980537794530392,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "980244cf1095360c",
+  "denoise_s": 7.805127628147602,
+  "encode_stage_s": 1.9047900475561619,
+  "pipeline_s": 9.970265321433544,
+  "text_encode_s": 0.5757282599806786,
+  "text_prep_start_s": 0.001081366091966629,
+  "vae_decode_s": 0.2215142324566841,
+  "vae_encode_s": 1.2786240726709366,
+  "other_s": -11.775511767715216
+ },
+ {
+  "label": "default_s3",
+  "seed": 3,
+  "encoder_mode": null,
+  "overlap": true,
+  "wall_s": 9.537593398243189,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "cac1a35564a43795",
+  "denoise_s": 7.799951300024986,
+  "encode_stage_s": 1.463588546961546,
+  "pipeline_s": 9.523367915302515,
+  "text_encode_s": 0.5769539214670658,
+  "text_prep_start_s": 0.0009864158928394318,
+  "vae_decode_s": 0.22324146330356598,
+  "vae_encode_s": 0.8357111662626266,
+  "other_s": -10.885220915079117
+ },
+ {
+  "label": "batched_s3",
+  "seed": 3,
+  "encoder_mode": "conv2d_batched",
+  "overlap": true,
+  "wall_s": 9.114560395479202,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "748b060aab8506c1",
+  "denoise_s": 7.809962585568428,
+  "encode_stage_s": 1.0301830656826496,
+  "pipeline_s": 9.103473983705044,
+  "text_encode_s": 0.5778571180999279,
+  "text_prep_start_s": 0.001076027750968933,
+  "vae_decode_s": 0.22384893149137497,
+  "vae_encode_s": 0.4007505588233471,
+  "other_s": -10.03151584789157
+ },
+ {
+  "label": "released_s4",
+  "seed": 4,
+  "encoder_mode": "conv3d",
+  "overlap": false,
+  "wall_s": 10.213301245123148,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "e61abdd2b8345147",
+  "denoise_s": 7.808403581380844,
+  "encode_stage_s": 2.1375457271933556,
+  "pipeline_s": 10.200650665909052,
+  "text_encode_s": 0.5325049757957458,
+  "text_prep_start_s": 0.27674752846360207,
+  "vae_decode_s": 0.22093255072832108,
+  "vae_encode_s": 1.278447013348341,
+  "other_s": -11.965183269232512
+ },
+ {
+  "label": "encoder_s4",
+  "seed": 4,
+  "encoder_mode": "conv2d",
+  "overlap": false,
+  "wall_s": 9.83371652290225,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "79efc7094d7a16bc",
+  "denoise_s": 7.832025609910488,
+  "encode_stage_s": 1.7272570244967937,
+  "pipeline_s": 9.822183556854725,
+  "text_encode_s": 0.5809372551739216,
+  "text_prep_start_s": 0.2585354894399643,
+  "vae_decode_s": 0.22166693583130836,
+  "vae_encode_s": 0.8382502980530262,
+  "other_s": -11.188604157418013
+ },
+ {
+  "label": "overlap_s4",
+  "seed": 4,
+  "encoder_mode": "conv3d",
+  "overlap": true,
+  "wall_s": 9.990330807864666,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "e61abdd2b8345147",
+  "denoise_s": 7.79611187055707,
+  "encode_stage_s": 1.9146284945309162,
+  "pipeline_s": 9.97495786473155,
+  "text_encode_s": 0.58142464235425,
+  "text_prep_start_s": 0.0011240430176258087,
+  "vae_decode_s": 0.22326642274856567,
+  "vae_encode_s": 1.281892903149128,
+  "other_s": -11.781951390206814
+ },
+ {
+  "label": "default_s4",
+  "seed": 4,
+  "encoder_mode": null,
+  "overlap": true,
+  "wall_s": 9.56400366127491,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "79efc7094d7a16bc",
+  "denoise_s": 7.830150406807661,
+  "encode_stage_s": 1.4626284018158913,
+  "pipeline_s": 9.553128734230995,
+  "text_encode_s": 0.5763094499707222,
+  "text_prep_start_s": 0.0009615384042263031,
+  "vae_decode_s": 0.22482061013579369,
+  "vae_encode_s": 0.8359959945082664,
+  "other_s": -10.91902993619442
+ },
+ {
+  "label": "batched_s4",
+  "seed": 4,
+  "encoder_mode": "conv2d_batched",
+  "overlap": true,
+  "wall_s": 9.092751935124397,
+  "output_size": [
+   2368,
+   1760
+  ],
+  "sha256": "e3a2cbe4b21542ea",
+  "denoise_s": 7.804142776876688,
+  "encode_stage_s": 1.0212916508316994,
+  "pipeline_s": 9.080328084528446,
+  "text_encode_s": 0.5747044123709202,
+  "text_prep_start_s": 0.0010516904294490814,
+  "vae_decode_s": 0.21703828871250153,
+  "vae_encode_s": 0.3960220329463482,
+  "other_s": -10.000775311142206
+ }
+]

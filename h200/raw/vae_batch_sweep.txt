@@ -1,0 +1,8 @@
+# package tree: md5 of the sorted per-file md5 list of vllm_omni/**/*.py = 11e36df757389b2ceb7400285e9e7d1a (command: find vllm_omni -type f -name "*.py" | LC_ALL=C sort | xargs md5sum | awk "{print $1}" | md5sum)
+# 2026-12-08T03:11:34Z NVIDIA H200; script vae_batch_sweep.py; one 1760x2048 image, encoder_mode conv2d_batched
+batch of  8 tiles: encode_image_latent 0.268 s, peak memory above weights 1.81 GiB
+batch of 16 tiles: encode_image_latent 0.235 s, peak memory above weights 3.57 GiB
+batch of 32 tiles: encode_image_latent 0.225 s, peak memory above weights 7.10 GiB
+batch of  8 tiles: encode_image_latent 0.268 s, peak memory above weights 1.81 GiB
+batch of 16 tiles: encode_image_latent 0.235 s, peak memory above weights 3.57 GiB
+batch of 32 tiles: encode_image_latent 0.225 s, peak memory above weights 7.10 GiB

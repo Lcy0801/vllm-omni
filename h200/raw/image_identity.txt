@@ -1,0 +1,7 @@
+seeds per configuration: {'released': 4, 'encoder': 4, 'overlap': 4, 'default': 4, 'batched': 4}
+released: images identical to conv3d with the overlap in this run 4 of 4; identical to the same configuration of the earlier runs 4 of 4
+encoder: images identical to conv3d with the overlap in this run 0 of 4; identical to the same configuration of the earlier runs 4 of 4
+overlap: images identical to conv3d with the overlap in this run 4 of 4; identical to the same configuration of the earlier runs 4 of 4
+default: images identical to conv3d with the overlap in this run 0 of 4; identical to the same configuration of the earlier runs 4 of 4
+batched: images identical to conv3d with the overlap in this run 0 of 4; identical to the same configuration of the earlier runs 4 of 4
+GPU memory in use during the run: peak 122865 MiB (120.0 GiB), 689 samples

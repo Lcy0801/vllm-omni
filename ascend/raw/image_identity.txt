@@ -1,0 +1,6 @@
+conv3d (released path): 28 cases
+default vs conv3d: 28 paired cases, client latency -0.95 s on average (-5.9%), faster on 24 of 28; mean absolute pixel difference against conv3d: max 0.0000 of 255
+no_overlap vs conv3d: 28 paired cases, client latency -0.89 s on average (-5.6%), faster on 25 of 28; mean absolute pixel difference against conv3d: max 0.0000 of 255
+default: images identical to the same configuration of the previous run: 28 of 28
+released: images identical to the same configuration of the previous run: 28 of 28
+no_overlap: images identical to the same configuration of the previous run: 28 of 28

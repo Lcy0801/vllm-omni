@@ -1,0 +1,247 @@
+# package tree: md5 of the sorted per-file md5 list of vllm_omni/**/*.py = 11e36df757389b2ceb7400285e9e7d1a (command: find vllm_omni -type f -name "*.py" | LC_ALL=C sort | xargs md5sum | awk "{print $1}" | md5sum)
+# 2026-12-08T04:40:22Z start; driver e2e_pr2_gpu.py --seeds 1,2,3,4; references bench_imageedit/images/row0_{0,1,2}.png; prompt: 将参考图中的主体合成到一张新的产品海报中，保持主体外观一致; output 1760x2368
+/home/linchaoying6/gpu_opt_1205/repo_pr/vllm_omni/__init__.py:22: RuntimeWarning: Failed to import version from _version.py: No module named 'vllm_omni._version'
+This typically happens in development mode before building.
+Using fallback version 'dev'.
+  from .version import __version__, __version_tuple__  # isort:skip # noqa: F401
+W1208 12:40:31.193000 514490 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1208 12:40:31.194000 514490 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1208 12:40:31.194000 514490 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+FlashInfer kernels are disabled: flashinfer-cubin is not installed and nvcc (CUDA_HOME, CUDA_PATH, PATH or /usr/local/cuda) or ninja (PATH) is missing. Set CUDA_HOME to a CUDA toolkit and put ninja on PATH, or run `vllm download-kernels`.
+Multiple distributions found for package flashinfer. Picked distribution: flashinfer-python
+references: [(1536, 2048), (1136, 1515), (750, 925)] output 1760x2368
+package: /home/linchaoying6/gpu_opt_1205/repo_pr/vllm_omni/diffusion/models/minimax_h3/image_vae.py
+Multi-thread loading shards:   0% Completed | 0/12 [00:00<?, ?it/s]
+Multi-thread loading shards:   8% Completed | 1/12 [00:45<08:17, 45.20s/it]
+Multi-thread loading shards:  17% Completed | 2/12 [01:24<06:57, 41.79s/it]
+Multi-thread loading shards:  25% Completed | 3/12 [02:05<06:13, 41.47s/it]
+Multi-thread loading shards:  33% Completed | 4/12 [02:53<05:51, 43.98s/it]
+Multi-thread loading shards:  42% Completed | 5/12 [03:39<05:12, 44.63s/it]
+Multi-thread loading shards:  50% Completed | 6/12 [04:20<04:20, 43.42s/it]
+Multi-thread loading shards:  58% Completed | 7/12 [05:03<03:36, 43.35s/it]
+Multi-thread loading shards:  67% Completed | 8/12 [05:48<02:55, 43.95s/it]
+Multi-thread loading shards:  75% Completed | 9/12 [06:30<02:10, 43.34s/it]
+Multi-thread loading shards:  83% Completed | 10/12 [07:13<01:26, 43.28s/it]
+Multi-thread loading shards:  92% Completed | 11/12 [07:52<00:41, 41.71s/it]
+Multi-thread loading shards: 100% Completed | 12/12 [08:38<00:00, 43.18s/it]
+Multi-thread loading shards: 100% Completed | 12/12 [08:38<00:00, 43.22s/it]
+
+Multi-thread loading shards:   0% Completed | 0/14 [00:00<?, ?it/s]
+Multi-thread loading shards:   7% Completed | 1/14 [00:31<06:43, 31.03s/it]
+Multi-thread loading shards:  14% Completed | 2/14 [00:59<05:51, 29.26s/it]
+Multi-thread loading shards:  21% Completed | 3/14 [01:27<05:16, 28.81s/it]
+Multi-thread loading shards:  29% Completed | 4/14 [01:56<04:49, 28.95s/it]
+Multi-thread loading shards:  36% Completed | 5/14 [02:24<04:17, 28.61s/it]
+Multi-thread loading shards:  43% Completed | 6/14 [02:51<03:44, 28.10s/it]
+Multi-thread loading shards:  50% Completed | 7/14 [03:21<03:20, 28.61s/it]
+Multi-thread loading shards:  57% Completed | 8/14 [03:49<02:51, 28.58s/it]
+Multi-thread loading shards:  64% Completed | 9/14 [04:18<02:22, 28.50s/it]
+Multi-thread loading shards:  71% Completed | 10/14 [04:18<01:19, 19.78s/it]
+Multi-thread loading shards:  79% Completed | 11/14 [04:27<00:49, 16.38s/it]
+Multi-thread loading shards:  86% Completed | 12/14 [04:56<00:40, 20.43s/it]
+Multi-thread loading shards:  93% Completed | 13/14 [04:56<00:14, 14.30s/it]
+Multi-thread loading shards: 100% Completed | 14/14 [05:08<00:00, 13.57s/it]
+Multi-thread loading shards: 100% Completed | 14/14 [05:08<00:00, 22.06s/it]
+
+  0%|          | 0/2 [00:00<?, ?it/s] 50%|█████     | 1/2 [00:00<00:00,  1.77it/s]100%|██████████| 2/2 [00:00<00:00,  3.24it/s]
+/home/linchaoying6/gpu_opt_1205/e2e_pr2_gpu.py:101: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+  vaes = [obj for obj in gc.get_objects() if isinstance(obj, MiniMaxH3ImageVAE)]
+<frozen abc>:119: FutureWarning: `torch.distributed.reduce_op` is deprecated, please use `torch.distributed.ReduceOp` instead
+VAE instances: 1 | encoder_mode set through additional_config: ['conv2d_batched'] | pipelines: 1 | text prep overlap default: [True]
+engine ready in 859.9 s
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.48it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.05it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.08s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.21s/it][A100%|██████████| 6/6 [00:06<00:00,  1.10s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.86s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.86s/it]
+{"label": "warmup", "seed": 1, "encoder_mode": null, "overlap": true, "wall_s": 9.869226023554802, "output_size": [2368, 1760], "sha256": "bd7319a8a07d9ee8", "denoise_s": 7.833450980484486, "encode_stage_s": 1.7104805558919907, "pipeline_s": 9.845012594014406, "text_encode_s": 0.7700621038675308, "text_prep_start_s": 0.0016937516629695892, "vae_decode_s": 0.22142015025019646, "vae_encode_s": 0.8790888041257858, "other_s": -11.390289165079594}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.49it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:10<00:00, 10.31s/it]Processed prompts: 100%|██████████| 1/1 [00:10<00:00, 10.31s/it]
+{"label": "released_s1", "seed": 1, "encoder_mode": "conv3d", "overlap": false, "wall_s": 10.316480953246355, "output_size": [2368, 1760], "sha256": "de804fa5bde9a0cc", "denoise_s": 7.8109321519732475, "encode_stage_s": 2.223206017166376, "pipeline_s": 10.30093203485012, "text_encode_s": 0.5819943845272064, "text_prep_start_s": 0.2920393645763397, "vae_decode_s": 0.22592171654105186, "vae_encode_s": 1.2991384789347649, "other_s": -12.125643830746412}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.50it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.83s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.83s/it]
+{"label": "encoder_s1", "seed": 1, "encoder_mode": "conv2d", "overlap": false, "wall_s": 9.836641672998667, "output_size": [2368, 1760], "sha256": "bd7319a8a07d9ee8", "denoise_s": 7.78601448237896, "encode_stage_s": 1.7664207443594933, "pipeline_s": 9.821108516305685, "text_encode_s": 0.5766974240541458, "text_prep_start_s": 0.2869127579033375, "vae_decode_s": 0.22562242671847343, "vae_encode_s": 0.8509932458400726, "other_s": -11.190215166658163}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.50it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.08it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.97s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.97s/it]
+{"label": "overlap_s1", "seed": 1, "encoder_mode": "conv3d", "overlap": true, "wall_s": 9.971884578466415, "output_size": [2368, 1760], "sha256": "de804fa5bde9a0cc", "denoise_s": 7.781941037625074, "encode_stage_s": 1.9139440581202507, "pipeline_s": 9.9570207670331, "text_encode_s": 0.5819536335766315, "text_prep_start_s": 0.0011124424636363983, "vae_decode_s": 0.22093846648931503, "vae_encode_s": 1.2801911123096943, "other_s": -11.76410449668765}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.50it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.08it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.54s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.54s/it]
+{"label": "default_s1", "seed": 1, "encoder_mode": null, "overlap": true, "wall_s": 9.54416324943304, "output_size": [2368, 1760], "sha256": "bd7319a8a07d9ee8", "denoise_s": 7.785839859396219, "encode_stage_s": 1.4783635959029198, "pipeline_s": 9.528355728834867, "text_encode_s": 0.5795384608209133, "text_prep_start_s": 0.0011961422860622406, "vae_decode_s": 0.2222459316253662, "vae_encode_s": 0.8434963785111904, "other_s": -10.893676705658436}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.50it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.09s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.09s/it]
+{"label": "batched_s1", "seed": 1, "encoder_mode": "conv2d_batched", "overlap": true, "wall_s": 9.092546705156565, "output_size": [2368, 1760], "sha256": "d7e52a3f87faba6d", "denoise_s": 7.782845452427864, "encode_stage_s": 1.0273556523025036, "pipeline_s": 9.078368186950684, "text_encode_s": 0.57649140432477, "text_prep_start_s": 0.001127440482378006, "vae_decode_s": 0.22715060785412788, "vae_encode_s": 0.3983125537633896, "other_s": -9.997977152466774}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.47it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:10<00:00, 10.25s/it]Processed prompts: 100%|██████████| 1/1 [00:10<00:00, 10.25s/it]
+{"label": "released_s2", "seed": 2, "encoder_mode": "conv3d", "overlap": false, "wall_s": 10.255062103271484, "output_size": [2368, 1760], "sha256": "25ffd84f5bc289f6", "denoise_s": 7.814096409827471, "encode_stage_s": 2.1675037033855915, "pipeline_s": 10.24282742291689, "text_encode_s": 0.5734598487615585, "text_prep_start_s": 0.2656892389059067, "vae_decode_s": 0.22460032626986504, "vae_encode_s": 1.278352815657854, "other_s": -12.045778423547745}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.50it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.81s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.81s/it]
+{"label": "encoder_s2", "seed": 2, "encoder_mode": "conv2d", "overlap": false, "wall_s": 9.81111991032958, "output_size": [2368, 1760], "sha256": "a37dc0fe98b2f457", "denoise_s": 7.788049306720495, "encode_stage_s": 1.7561949715018272, "pipeline_s": 9.80052436888218, "text_encode_s": 0.5772515758872032, "text_prep_start_s": 0.2812727838754654, "vae_decode_s": 0.2206486240029335, "vae_encode_s": 0.8451623730361462, "other_s": -11.176711309701204}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.50it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.08it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.96s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.96s/it]
+{"label": "overlap_s2", "seed": 2, "encoder_mode": "conv3d", "overlap": true, "wall_s": 9.961506683379412, "output_size": [2368, 1760], "sha256": "25ffd84f5bc289f6", "denoise_s": 7.778265725821257, "encode_stage_s": 1.9058620296418667, "pipeline_s": 9.951530378311872, "text_encode_s": 0.5749627873301506, "text_prep_start_s": 0.001242276281118393, "vae_decode_s": 0.2263333648443222, "vae_encode_s": 1.279890988022089, "other_s": -11.755338590592146}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.49it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.56s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.56s/it]
+{"label": "default_s2", "seed": 2, "encoder_mode": null, "overlap": true, "wall_s": 9.558732129633427, "output_size": [2368, 1760], "sha256": "a37dc0fe98b2f457", "denoise_s": 7.81299401819706, "encode_stage_s": 1.4719044268131256, "pipeline_s": 9.547826986759901, "text_encode_s": 0.5769232697784901, "text_prep_start_s": 0.001154683530330658, "vae_decode_s": 0.2223660722374916, "vae_encode_s": 0.8424137569963932, "other_s": -10.915696401149035}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.50it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.08it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.08s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.08s/it]
+{"label": "batched_s2", "seed": 2, "encoder_mode": "conv2d_batched", "overlap": true, "wall_s": 9.083767365664244, "output_size": [2368, 1760], "sha256": "23e4ca7636be1fb2", "denoise_s": 7.785647209733725, "encode_stage_s": 1.025817658752203, "pipeline_s": 9.073310639709234, "text_encode_s": 0.5787614658474922, "text_prep_start_s": 0.0011004097759723663, "vae_decode_s": 0.22200119495391846, "vae_encode_s": 0.39654238149523735, "other_s": -9.998313184827566}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.49it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:10<00:00, 10.23s/it]Processed prompts: 100%|██████████| 1/1 [00:10<00:00, 10.23s/it]
+{"label": "released_s3", "seed": 3, "encoder_mode": "conv3d", "overlap": false, "wall_s": 10.234046000987291, "output_size": [2368, 1760], "sha256": "8e70936eff6e995e", "denoise_s": 7.793206453323364, "encode_stage_s": 2.1717390194535255, "pipeline_s": 10.224184982478619, "text_encode_s": 0.582187931984663, "text_prep_start_s": 0.25960051268339157, "vae_decode_s": 0.21918555721640587, "vae_encode_s": 1.279498666524887, "other_s": -12.035956609994173}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.50it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.80s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.80s/it]
+{"label": "encoder_s3", "seed": 3, "encoder_mode": "conv2d", "overlap": false, "wall_s": 9.803474202752113, "output_size": [2368, 1760], "sha256": "ad24347dfb3fd27e", "denoise_s": 7.799041207879782, "encode_stage_s": 1.7303417883813381, "pipeline_s": 9.793712638318539, "text_encode_s": 0.5704821608960629, "text_prep_start_s": 0.2673692889511585, "vae_decode_s": 0.22343836352229118, "vae_encode_s": 0.8425016067922115, "other_s": -11.15604356303811}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.50it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.99s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.99s/it]
+{"label": "overlap_s3", "seed": 3, "encoder_mode": "conv3d", "overlap": true, "wall_s": 9.992189548909664, "output_size": [2368, 1760], "sha256": "8e70936eff6e995e", "denoise_s": 7.805881544947624, "encode_stage_s": 1.9155474342405796, "pipeline_s": 9.981558993458748, "text_encode_s": 0.5816897563636303, "text_prep_start_s": 0.0011252276599407196, "vae_decode_s": 0.2200320102274418, "vae_encode_s": 1.2810189798474312, "other_s": -11.79353917017579}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.48it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.16s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.10s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.58s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.58s/it]
+{"label": "default_s3", "seed": 3, "encoder_mode": null, "overlap": true, "wall_s": 9.58093798533082, "output_size": [2368, 1760], "sha256": "ad24347dfb3fd27e", "denoise_s": 7.834495078772306, "encode_stage_s": 1.470997329801321, "pipeline_s": 9.569519028067589, "text_encode_s": 0.5758500695228577, "text_prep_start_s": 0.0011665038764476776, "vae_decode_s": 0.22339452430605888, "vae_encode_s": 0.8421162888407707, "other_s": -10.935434333980083}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.49it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.12s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.12s/it]
+{"label": "batched_s3", "seed": 3, "encoder_mode": "conv2d_batched", "overlap": true, "wall_s": 9.117757394909859, "output_size": [2368, 1760], "sha256": "0f74b84d8f18b23d", "denoise_s": 7.812477733939886, "encode_stage_s": 1.0300364159047604, "pipeline_s": 9.106281097978354, "text_encode_s": 0.5790598876774311, "text_prep_start_s": 0.0010289400815963745, "vae_decode_s": 0.22174042463302612, "vae_encode_s": 0.39822718501091003, "other_s": -10.030065350234509}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.49it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:10<00:00, 10.26s/it]Processed prompts: 100%|██████████| 1/1 [00:10<00:00, 10.26s/it]
+{"label": "released_s4", "seed": 4, "encoder_mode": "conv3d", "overlap": false, "wall_s": 10.263335712254047, "output_size": [2368, 1760], "sha256": "0126547a72080098", "denoise_s": 7.812475893646479, "encode_stage_s": 2.1764670237898827, "pipeline_s": 10.252442315220833, "text_encode_s": 0.577232364565134, "text_prep_start_s": 0.2650867849588394, "vae_decode_s": 0.2230236828327179, "vae_encode_s": 1.281366165727377, "other_s": -12.059671733528376}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.49it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.81s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.81s/it]
+{"label": "encoder_s4", "seed": 4, "encoder_mode": "conv2d", "overlap": false, "wall_s": 9.811041604727507, "output_size": [2368, 1760], "sha256": "5a1a5a832a309a12", "denoise_s": 7.805326778441668, "encode_stage_s": 1.7299637459218502, "pipeline_s": 9.801780425012112, "text_encode_s": 0.5797926895320415, "text_prep_start_s": 0.2578836530447006, "vae_decode_s": 0.2261890508234501, "vae_encode_s": 0.8420539200305939, "other_s": -11.174065005034208}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.49it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.99s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.99s/it]
+{"label": "overlap_s4", "seed": 4, "encoder_mode": "conv3d", "overlap": true, "wall_s": 9.99044281616807, "output_size": [2368, 1760], "sha256": "0126547a72080098", "denoise_s": 7.811830688267946, "encode_stage_s": 1.90592884644866, "pipeline_s": 9.979944352060556, "text_encode_s": 0.5744606703519821, "text_prep_start_s": 0.001218549907207489, "vae_decode_s": 0.22100957483053207, "vae_encode_s": 1.2802849151194096, "other_s": -11.783016230911016}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.49it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.54s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.54s/it]
+{"label": "default_s4", "seed": 4, "encoder_mode": null, "overlap": true, "wall_s": 9.543563637882471, "output_size": [2368, 1760], "sha256": "5a1a5a832a309a12", "denoise_s": 7.803587257862091, "encode_stage_s": 1.4651856124401093, "pipeline_s": 9.53227587044239, "text_encode_s": 0.5735245794057846, "text_prep_start_s": 0.00107651948928833, "vae_decode_s": 0.22303171083331108, "vae_encode_s": 0.842147558927536, "other_s": -10.896188952028751}
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/6 [00:00<?, ?it/s][A
+ 33%|███▎      | 2/6 [00:01<00:02,  1.49it/s][A
+ 50%|█████     | 3/6 [00:02<00:02,  1.07it/s][A
+ 67%|██████▋   | 4/6 [00:03<00:02,  1.07s/it][A
+ 83%|████████▎ | 5/6 [00:05<00:01,  1.15s/it][A
+100%|██████████| 6/6 [00:06<00:00,  1.20s/it][A100%|██████████| 6/6 [00:06<00:00,  1.09s/it]
+Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.12s/it]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.12s/it]
+{"label": "batched_s4", "seed": 4, "encoder_mode": "conv2d_batched", "overlap": true, "wall_s": 9.122163437306881, "output_size": [2368, 1760], "sha256": "e6f1a02258ea83df", "denoise_s": 7.806233610957861, "encode_stage_s": 1.031594455242157, "pipeline_s": 9.108341552317142, "text_encode_s": 0.58058962225914, "text_prep_start_s": 0.0012524984776973724, "vae_decode_s": 0.22921834886074066, "vae_encode_s": 0.3975573517382145, "other_s": -10.031371504068375}
+
+path      encoder_mode    wall s encode st s  denoise s
+released  conv3d           10.27       2.185      7.808
+encoder   conv2d            9.82       1.746      7.795
+overlap   conv3d            9.98       1.910      7.794
+default   platform          9.56       1.472      7.809
+batched   conv2d_batched     9.10       1.029      7.797
