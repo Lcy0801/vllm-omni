@@ -1,4 +1,4 @@
-[W1209 08:02:59.013821990 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+[W1209 10:31:59.834679333 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
 ============================= test session starts ==============================
 platform linux -- Python 3.12.13, pytest-9.1.0, pluggy-1.7.0 -- /home/linchaoying6/omni-npu/venv/bin/python
 cachedir: .pytest_cache
@@ -55,5 +55,5 @@ PASSED
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
 --- Running Summary
-======================== 8 passed, 21 warnings in 0.13s ========================
+======================== 8 passed, 21 warnings in 0.14s ========================
 pytest exit 0

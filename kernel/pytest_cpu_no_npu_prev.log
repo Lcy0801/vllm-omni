@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.2, pytest-7.4.4, pluggy-1.0.0
+rootdir: /private/tmp/dit_pr_ab/no_npu_check
+plugins: typeguard-4.4.4, langsmith-0.4.49, anyio-4.13.0
+collected 0 items / 1 error
+
+==================================== ERRORS ====================================
+_______ ERROR collecting prev/test_indexed_modulation_part_gate_prev.py ________
+prev/test_indexed_modulation_part_gate_prev.py:14: in <module>
+    _DEVICE = torch.device("npu:0")
+E   RuntimeError: Expected one of cpu, cuda, ipu, xpu, mkldnn, opengl, opencl, ideep, hip, ve, fpga, maia, xla, lazy, vulkan, mps, meta, hpu, mtia, privateuseone device type at start of device string: npu
+=============================== warnings summary ===============================
+prev/test_indexed_modulation_part_gate_prev.py:12
+  /private/tmp/dit_pr_ab/no_npu_check/prev/test_indexed_modulation_part_gate_prev.py:12: PytestUnknownMarkWarning: Unknown pytest.mark.core_model - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytestmark = [pytest.mark.core_model, pytest.mark.cpu]
+
+prev/test_indexed_modulation_part_gate_prev.py:12
+  /private/tmp/dit_pr_ab/no_npu_check/prev/test_indexed_modulation_part_gate_prev.py:12: PytestUnknownMarkWarning: Unknown pytest.mark.cpu - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytestmark = [pytest.mark.core_model, pytest.mark.cpu]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+ERROR prev/test_indexed_modulation_part_gate_prev.py - RuntimeError: Expected...
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+========================= 2 warnings, 1 error in 0.88s =========================

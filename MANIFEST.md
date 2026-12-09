@@ -5,17 +5,18 @@
 | | commit | vllm_omni/diffusion/layers/indexed_modulation.py |
 | --- | --- | --- |
 | base | e94eab7ab9ed7ad0734f74c8d0305d8d6433df02 (main) | md5 46bbded5daecbd1568282eb5dbbd9519 |
-| head | dc40937b9bdd78a8e4c199e931884a3b9c5cdaeb | md5 4ef6fdeba5ff77f394171b000ecd34d3 |
+| head | 7bf41a4ea51fc88c981cd5d053e7470fb2b60b24 | md5 4ef6fdeba5ff77f394171b000ecd34d3 |
 
 The two end-to-end servers ran the same vllm_omni package (exported from the base commit) and
 differed only in that one file. The pull request's other files (tests, user guide, Buildkite
 entry) do not affect serving.
 
-The test modules changed after the end-to-end run: two assertions became skips and a CPU test
-module for the part gate was added. The kernel file did not change, so the operator-level A/B and
-the end-to-end A/B remain bound to this head; the pytest logs in kernel/ are from the changed
-modules. e2e/tree_and_md5.txt therefore lists the test module as it was during the end-to-end
-run, while kernel/gated_deployed_md5.txt lists the files as of the latest pytest run.
+The test modules changed after the end-to-end run: two assertions became skips, a CPU test module
+for the part gate was added, and that module's device argument was corrected so it collects
+without torch_npu. The kernel file did not change, so the operator-level A/B and the end-to-end
+A/B remain bound to this head; the pytest logs in kernel/ are from the current modules.
+e2e/tree_and_md5.txt therefore lists the test modules as they were during the end-to-end run,
+while kernel/gated_deployed_md5.txt lists the files as of the latest pytest run.
 
 ## Environment
 
@@ -68,11 +69,12 @@ run, while kernel/gated_deployed_md5.txt lists the files as of the latest pytest
 - kernel/: the operator-level A/B of this head (results_session20.json, bench_session20.log) and of
   earlier heads (session17, session18, session19), the pytest log of the NPU test module
   (pytest_gated.log: 15 passed) and of the CPU part-gate module (pytest_cpu.log: 8 passed), the
-  CPU shim log (cpu_shim.log), the environment probe, the deployed hashes
-  (gated_deployed_md5.txt), and the scripts, including run_session19.sh, run_session20.sh and
-  run_pr_mod_pytest_cpu.sh.
-- kernel/cpu_shim/: the CPU shim (test_segmented_cpu.py), the variant modules it loads, and this
-  head's kernel file as indexed_modulation_exact_live.py. Run it from that directory with
+  CPU-only logs of that module without torch_npu (pytest_cpu_no_npu.log: 8 passed;
+  pytest_cpu_no_npu_prev.log: the revision before the device fix, which fails during collection),
+  the environment probe, the deployed hashes (gated_deployed_md5.txt), and the scripts, including
+  run_session19.sh, run_session20.sh and run_pr_mod_pytest_cpu.sh.
+- kernel/cpu_shim/: the CPU Triton shim (test_segmented_cpu.py), the variant modules it loads, and
+  this head's kernel file as indexed_modulation_exact_live.py. Run it from that directory with
   `SEGMENTED_UPSTREAM=<base checkout>/vllm_omni/diffusion/layers/indexed_modulation.py python test_segmented_cpu.py`;
   kernel/cpu_shim.log was produced that way, and the script itself stamps the log with both file
   hashes and the start time.

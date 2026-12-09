@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.2, pytest-7.4.4, pluggy-1.0.0
+rootdir: /private/tmp/dit_pr_ab/no_npu_check
+plugins: typeguard-4.4.4, langsmith-0.4.49, anyio-4.13.0
+collected 8 items
+
+test_indexed_modulation_part_gate.py ........                            [100%]
+
+=============================== warnings summary ===============================
+test_indexed_modulation_part_gate.py:12
+  /private/tmp/dit_pr_ab/no_npu_check/test_indexed_modulation_part_gate.py:12: PytestUnknownMarkWarning: Unknown pytest.mark.core_model - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytestmark = [pytest.mark.core_model, pytest.mark.cpu]
+
+test_indexed_modulation_part_gate.py:12
+  /private/tmp/dit_pr_ab/no_npu_check/test_indexed_modulation_part_gate.py:12: PytestUnknownMarkWarning: Unknown pytest.mark.cpu - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytestmark = [pytest.mark.core_model, pytest.mark.cpu]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 8 passed, 2 warnings in 1.16s =========================
