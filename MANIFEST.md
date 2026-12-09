@@ -68,12 +68,14 @@ run, while kernel/gated_deployed_md5.txt lists the files as of the latest pytest
 - kernel/: the operator-level A/B of this head (results_session20.json, bench_session20.log) and of
   earlier heads (session17, session18, session19), the pytest log of the NPU test module
   (pytest_gated.log: 15 passed) and of the CPU part-gate module (pytest_cpu.log: 8 passed), the
-  CPU shim log, which the script itself stamps with both file hashes and the start time
-  (cpu_shim.log), the environment probe, the deployed hashes (gated_deployed_md5.txt), and the
-  scripts, including run_session19.sh, run_session20.sh and run_pr_mod_pytest_cpu.sh. The CPU shim
-  is ../test_segmented_cpu.py relative to this manifest; it takes the whole-row reference from
-  `SEGMENTED_UPSTREAM` and loads the tiled kernel from indexed_modulation_exact_live.py in its
-  own directory.
+  CPU shim log (cpu_shim.log), the environment probe, the deployed hashes
+  (gated_deployed_md5.txt), and the scripts, including run_session19.sh, run_session20.sh and
+  run_pr_mod_pytest_cpu.sh.
+- kernel/cpu_shim/: the CPU shim (test_segmented_cpu.py), the variant modules it loads, and this
+  head's kernel file as indexed_modulation_exact_live.py. Run it from that directory with
+  `SEGMENTED_UPSTREAM=<base checkout>/vllm_omni/diffusion/layers/indexed_modulation.py python test_segmented_cpu.py`;
+  kernel/cpu_shim.log was produced that way, and the script itself stamps the log with both file
+  hashes and the start time.
 - kernel/superseded/: records of earlier heads that this head does not rely on.
 
 ## Not collected or not run
