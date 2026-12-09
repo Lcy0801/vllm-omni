@@ -1,0 +1,59 @@
+[W1209 08:02:59.013821990 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-9.1.0, pluggy-1.7.0 -- /home/linchaoying6/omni-npu/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/linchaoying6/omni-npu/pr_mod/pytest_tree_gated
+configfile: pyproject.toml
+plugins: anyio-4.16.0, platformdirs-4.14.8, asyncio-1.4.0, cov-6.3.0, mock-3.14.0, shard-0.1.2, xdist-3.8.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 8 items
+Running 8 items in this shard: tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_accepts_the_measured_part_and_reads_it_once, tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_matches_the_measured_name_as_a_prefix, tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_rejects_every_other_part[Ascend910C], tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_rejects_every_other_part[Ascend910_93], tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_rejects_every_other_part[Ascend910B3], tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_rejects_every_other_part[Ascend310P3], tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_rejects_every_other_part[], tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_fails_closed_and_retries_when_the_name_cannot_be_read
+
+tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_accepts_the_measured_part_and_reads_it_once --- Running test: test_gate_accepts_the_measured_part_and_reads_it_once
+PASSED
+tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_matches_the_measured_name_as_a_prefix --- Running test: test_gate_matches_the_measured_name_as_a_prefix
+PASSED
+tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_rejects_every_other_part[Ascend910C] --- Running test: test_gate_rejects_every_other_part[Ascend910C]
+PASSED
+tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_rejects_every_other_part[Ascend910_93] --- Running test: test_gate_rejects_every_other_part[Ascend910_93]
+PASSED
+tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_rejects_every_other_part[Ascend910B3] --- Running test: test_gate_rejects_every_other_part[Ascend910B3]
+PASSED
+tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_rejects_every_other_part[Ascend310P3] --- Running test: test_gate_rejects_every_other_part[Ascend310P3]
+PASSED
+tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_rejects_every_other_part[] --- Running test: test_gate_rejects_every_other_part[]
+PASSED
+tests/diffusion/layers/test_indexed_modulation_part_gate.py::test_gate_fails_closed_and_retries_when_the_name_cannot_be_read --- Running test: test_gate_fails_closed_and_retries_when_the_name_cannot_be_read
+PASSED
+
+=============================== warnings summary ===============================
+../../venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+
+../../venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+
+../../venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+    @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
+    warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+    warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+
+../../venv/lib/python3.12/site-packages/torch/jit/_script.py:362: 14 warnings
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch/jit/_script.py:362: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+======================== 8 passed, 21 warnings in 0.13s ========================
+pytest exit 0

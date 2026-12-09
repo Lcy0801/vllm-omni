@@ -5,12 +5,17 @@
 | | commit | vllm_omni/diffusion/layers/indexed_modulation.py |
 | --- | --- | --- |
 | base | e94eab7ab9ed7ad0734f74c8d0305d8d6433df02 (main) | md5 46bbded5daecbd1568282eb5dbbd9519 |
-| head | e79a644dd07650538d430f3402ddac5dfb5277c7 | md5 4ef6fdeba5ff77f394171b000ecd34d3 |
+| head | dc40937b9bdd78a8e4c199e931884a3b9c5cdaeb | md5 4ef6fdeba5ff77f394171b000ecd34d3 |
 
 The two end-to-end servers ran the same vllm_omni package (exported from the base commit) and
-differed only in that one file. The pull request's other three files (test, user guide, Buildkite
-entry) do not affect serving. The pytest tree and the operator-level A/B used the same head file;
-their hashes are in e2e/tree_and_md5.txt.
+differed only in that one file. The pull request's other files (tests, user guide, Buildkite
+entry) do not affect serving.
+
+The test modules changed after the end-to-end run: two assertions became skips and a CPU test
+module for the part gate was added. The kernel file did not change, so the operator-level A/B and
+the end-to-end A/B remain bound to this head; the pytest logs in kernel/ are from the changed
+modules. e2e/tree_and_md5.txt therefore lists the test module as it was during the end-to-end
+run, while kernel/gated_deployed_md5.txt lists the files as of the latest pytest run.
 
 ## Environment
 
@@ -58,15 +63,17 @@ their hashes are in e2e/tree_and_md5.txt.
   7_1_0888c026, 8_1_01b52342, 13_1_09c30085 and 18_2_0a9f1b0d.
 - e2e_first_head/: the same A/B of the first head e41f2421 (kernel md5 2053fcc4…), superseded by
   e2e/. It is kept because the pull request's first review referred to it.
-- inputs/: cases.json and the conditioning images. The evidence branch carries all 28 cases; the
-  workspace copy carries the six above.
+- inputs/: cases.json, which carries all 28 case records. The evidence branch carries the
+  conditioning images of all 28 cases; the workspace copy carries those of the six above.
 - kernel/: the operator-level A/B of this head (results_session20.json, bench_session20.log) and of
-  earlier heads (session17, session18, session19), the pytest log of this head (pytest_gated.log:
-  15 passed), the CPU shim log, which the script itself stamps with both file hashes and the start
-  time (cpu_shim.log), the environment probe, the deployed hashes (gated_deployed_md5.txt), and
-  the scripts. The CPU shim is ../test_segmented_cpu.py relative to this manifest; it takes the
-  whole-row reference from `SEGMENTED_UPSTREAM` and loads the tiled kernel from
-  indexed_modulation_exact_live.py in its own directory.
+  earlier heads (session17, session18, session19), the pytest log of the NPU test module
+  (pytest_gated.log: 15 passed) and of the CPU part-gate module (pytest_cpu.log: 8 passed), the
+  CPU shim log, which the script itself stamps with both file hashes and the start time
+  (cpu_shim.log), the environment probe, the deployed hashes (gated_deployed_md5.txt), and the
+  scripts, including run_session19.sh, run_session20.sh and run_pr_mod_pytest_cpu.sh. The CPU shim
+  is ../test_segmented_cpu.py relative to this manifest; it takes the whole-row reference from
+  `SEGMENTED_UPSTREAM` and loads the tiled kernel from indexed_modulation_exact_live.py in its
+  own directory.
 - kernel/superseded/: records of earlier heads that this head does not rely on.
 
 ## Not collected or not run

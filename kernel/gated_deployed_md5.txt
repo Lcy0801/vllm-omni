@@ -1,9 +1,8 @@
-=== tree diff before/after ===
-Files pr_mod_gated_e2e/before/vllm_omni/diffusion/layers/indexed_modulation.py and pr_mod_gated_e2e/after/vllm_omni/diffusion/layers/indexed_modulation.py differ
-=== deployed md5 ===
+# Files deployed for the runs of head dc40937b9bdd78a8e4c199e931884a3b9c5cdaeb, as of the latest pytest run.
 46bbded5daecbd1568282eb5dbbd9519  pr_mod_gated_e2e/before/vllm_omni/diffusion/layers/indexed_modulation.py
-6a750eb2154ba461d44702d921bdaa47  pr_mod_gated_e2e/after/vllm_omni/diffusion/layers/indexed_modulation.py
-6a750eb2154ba461d44702d921bdaa47  pr_mod/pytest_tree_gated/vllm_omni/diffusion/layers/indexed_modulation.py
-767c132e03eff3b32a2fa2ee662e556d  pr_mod/pytest_tree_gated/tests/diffusion/layers/test_indexed_modulation_npu.py
-6a750eb2154ba461d44702d921bdaa47  pr_kernel_ab/pr_final/indexed_modulation.py
+4ef6fdeba5ff77f394171b000ecd34d3  pr_mod_gated_e2e/after/vllm_omni/diffusion/layers/indexed_modulation.py
+4ef6fdeba5ff77f394171b000ecd34d3  pr_mod/pytest_tree_gated/vllm_omni/diffusion/layers/indexed_modulation.py
+cf14542ae60d8e5ce6f3fc90c1a35f2e  pr_mod/pytest_tree_gated/tests/diffusion/layers/test_indexed_modulation_npu.py
+a585f7c3dfc2fb107d4c1d908a09dfaa  pr_mod/pytest_tree_gated/tests/diffusion/layers/test_indexed_modulation_part_gate.py
+4ef6fdeba5ff77f394171b000ecd34d3  pr_kernel_ab/pr_final/indexed_modulation.py
 46bbded5daecbd1568282eb5dbbd9519  pr_kernel_ab/upstream/indexed_modulation.py
