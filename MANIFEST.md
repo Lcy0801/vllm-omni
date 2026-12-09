@@ -33,7 +33,7 @@ while kernel/gated_deployed_md5.txt lists the files as of the latest pytest run.
 ## Workload
 
 - 136 edit cases in h3_cases_full.json; every 5th case runs (28 cases), after 3 uncounted warm-up
-  requests that are the first three cases.
+  requests that are the first three cases of the full list, not of the measured set.
 - Per-case prompt, width, height and seed: inputs/cases.json. Conditioning images:
   inputs/<caseId>/.
 - Request: POST /v1/images/edits with `response_format=b64_json`, `output_format=png`,
