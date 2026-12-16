@@ -1,0 +1,48 @@
+=== patched ===
+
+../../venv/lib/python3.12/site-packages/torch/jit/_script.py:362: 14 warnings
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch/jit/_script.py:362: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+test_lora_manager_tp.py:24
+  /home/linchaoying6/omni-npu/op_verify/tests_run/test_lora_manager_tp.py:24: PytestUnknownMarkWarning: Unknown pytest.mark.core_model - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytestmark = [pytest.mark.core_model, pytest.mark.cpu]
+
+test_lora_manager_tp.py:24
+  /home/linchaoying6/omni-npu/op_verify/tests_run/test_lora_manager_tp.py:24: PytestUnknownMarkWarning: Unknown pytest.mark.cpu - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytestmark = [pytest.mark.core_model, pytest.mark.cpu]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+9 passed, 23 warnings in 141.14s (0:02:21)
+=== unpatched ===
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0 owner does not match the current owner.
+    warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+    warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+
+../../venv/lib/python3.12/site-packages/torch/jit/_script.py:362: 14 warnings
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch/jit/_script.py:362: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+test_lora_manager_tp.py:24
+  /home/linchaoying6/omni-npu/op_verify/tests_run/test_lora_manager_tp.py:24: PytestUnknownMarkWarning: Unknown pytest.mark.core_model - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytestmark = [pytest.mark.core_model, pytest.mark.cpu]
+
+test_lora_manager_tp.py:24
+  /home/linchaoying6/omni-npu/op_verify/tests_run/test_lora_manager_tp.py:24: PytestUnknownMarkWarning: Unknown pytest.mark.cpu - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytestmark = [pytest.mark.core_model, pytest.mark.cpu]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED test_lora_manager_tp.py::test_qkv_fused_lora_global_b_shards_per_rank[h3-mha-tp4]
+FAILED test_lora_manager_tp.py::test_qkv_fused_lora_global_b_shards_per_rank[gqa-replicated-kv-tp4]
+FAILED test_lora_manager_tp.py::test_qkv_fused_lora_global_b_shards_per_rank[mha-tp2]
+FAILED test_lora_manager_tp.py::test_qkv_rejects_divergent_v_head_size - Asse...
+FAILED test_lora_manager_tp.py::test_qkv_rejects_rank_local_adapter_rows - Fa...
+5 failed, 4 passed, 23 warnings in 140.01s (0:02:20)
+=== done ===
