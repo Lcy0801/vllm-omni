@@ -1,0 +1,29 @@
+=== head manager (repo pytest config) ===
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+../../venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch_npu/utils/collect_env.py:58: UserWarning: Warning: The /home/ea-techdata-yyjs-arvr-offline-1/Ascend/cann-9.1.0/aarch64-linux/ascend_ops_install.info owner does not match the current owner.
+    warnings.warn(f"Warning: The {path} owner does not match the current owner.")
+
+../../venv/lib/python3.12/site-packages/torch/jit/_script.py:362: 14 warnings
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch/jit/_script.py:362: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+9 passed, 21 warnings in 1.83s
+=== main manager (repo pytest config) ===
+  /home/linchaoying6/omni-npu/venv/lib/python3.12/site-packages/torch/jit/_script.py:362: DeprecationWarning: `torch.jit.script_method` is deprecated. Please switch to `torch.compile` or `torch.export`.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--- Running Summary
+=========================== short test summary info ============================
+FAILED tests/diffusion/lora/test_lora_manager_tp.py::test_qkv_fused_lora_global_b_shards_per_rank[h3-mha-tp4]
+FAILED tests/diffusion/lora/test_lora_manager_tp.py::test_qkv_fused_lora_global_b_shards_per_rank[gqa-replicated-kv-tp4]
+FAILED tests/diffusion/lora/test_lora_manager_tp.py::test_qkv_fused_lora_global_b_shards_per_rank[mha-tp2]
+FAILED tests/diffusion/lora/test_lora_manager_tp.py::test_qkv_rejects_divergent_v_head_size
+FAILED tests/diffusion/lora/test_lora_manager_tp.py::test_qkv_rejects_rank_local_adapter_rows
+5 failed, 4 passed, 21 warnings in 0.94s
+c84316bf2129c93e53bc2edc97b7485f
+c84316bf2129c93e53bc2edc97b7485f
+=== done ===

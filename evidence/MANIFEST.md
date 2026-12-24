@@ -55,6 +55,8 @@ Conditioning inputs: `inputs/ref_1.png`, `inputs/ref_2.png`, `inputs/ref_3.png` 
 
 `logs/pytest_main_base_vs_patched.log`: with the final test file on `main` `945e8d0bd`: 5 failed and 4 passed against the unpatched manager, 9 passed with the change.
 
+`logs/pytest_repo_config_base_vs_patched.log`: the same test file inside a full `git archive HEAD` checkout (pytest 9.1.0, the repo's `pyproject.toml` and `tests/conftest.py`): 9 passed in 1.83s with the head manager; 5 failed and 4 passed in 0.94s with the main manager. The head run reports no `PytestUnknownMarkWarning`, so `--strict-markers` accepts the `core_model` and `cpu` marks.
+
 ## Not covered
 
 - The full test suite and GPU/NPU CI.
