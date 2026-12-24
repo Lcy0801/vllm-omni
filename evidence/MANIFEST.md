@@ -51,7 +51,9 @@ Conditioning inputs: `inputs/ref_1.png`, `inputs/ref_2.png`, `inputs/ref_3.png` 
 
 ## Regression test
 
-`logs/pytest_patched_and_unpatched.log`: 9 passed with the change; 5 failed and 4 passed against the previous manager.
+`logs/pytest_patched_and_unpatched.log`: 9 passed with the change; 5 failed and 4 passed against the previous manager (integrated branch `e149fa958`).
+
+`logs/pytest_main_base_vs_patched.log`: with the final test file on `main` `945e8d0bd`: 5 failed and 4 passed against the unpatched manager, 9 passed with the change.
 
 ## Not covered
 
